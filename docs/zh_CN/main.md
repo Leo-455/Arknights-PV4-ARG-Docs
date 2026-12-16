@@ -166,7 +166,6 @@ ITA2 码表：[^ITA2]
 
 按照[画师在微博上的说法](https://weibo.com/2103451920/On4PFhObE)，可能使用的是这张图的早期版本。
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 线索二
 
@@ -194,14 +193,13 @@ ITA2 码表：[^ITA2]
 
 与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。
 
-我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过黄道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
+我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
 
 ---
 </details>
 
 将坐标输入到 [Stellarium](https://stellarium.org/zh_CN/) 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 线索三
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-3.640b28.png)
@@ -234,8 +232,6 @@ ITA2 码表：[^ITA2]
 
 然而线索中还有一个`new branch`没用到。经过寻找，在[《明日方舟》五周年庆典活动宣传PV](https://www.bilibili.com/video/BV1J1421R76R/?t=149)中缪尔赛思皮肤新枝的右上角可以找到一些[萨卡兹文字](https://prts.wiki/w/泰拉文字#萨卡兹古文字)（升变文字）：
 
-<!-- <font face='EndfieldByButan'>ib ahbyp</font> -->
-<!-- GitHub 目前好像用不了自定义字体-->
 
 ![](../img/new%20branch.png)
 
@@ -270,7 +266,6 @@ ib ahbyp
 ```
 搜索后可知后者是[昴宿增十二](https://en.wikipedia.org/wiki/Pleione_(star))的变星名称。因此我们可以进一步确定线索3的答案。
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 线索四
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-4.fcd1aa.png)
@@ -282,7 +277,6 @@ ib ahbyp
 
 而将图片左边的71/89视为16进制，将其转换为10进制后为113/137。因为在[YouTube电脑版](https://youtu.be/DTd5j6S337s?si=DLlYCh-kFGzYefnR&t=73)上这首歌总长为1:37，左侧的数字提示我们应该到1:13附近寻找答案。正好是我们上面找到的Antares附近。
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 线索五
 线索五是一段[音频](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/audios/hint-5.8891a7.mp3)。
@@ -304,7 +298,6 @@ ib ahbyp
 >`deco.e59de0.png`  
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png)
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 线索六
 根据线索6的格式可以看出这是HTML码，实际上这部分的HTML码与ASCII相同，按照前文的方法可以解出[GG01](https://prts.wiki/w/CHAR#?_s=GG01)，推进之王的干员编号。回到PV中，在 1:57 附近推进之王的背影这里，闪过了一帧画面，画面最底部有一条横线，右下角写着 Ecliptic，即我们前面提到过的黄道。
@@ -316,7 +309,6 @@ ib ahbyp
 
 顺着黄道寻找，我们可以找到这颗位于狮子座的恒星，即轩辕十四，Regulus
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 线索七
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-7.154c9a.png)
@@ -330,7 +322,6 @@ ib ahbyp
 
 随后我们可以直接搜索，也可以使用 [SIMBAD](http://simbad.cds.unistra.fr/simbad/sim-basic?Ident=BD%2B16+1223&submit=SIMBAD+search) 数据库查询。可得到答案为：gam(γ) Gem(Gemini) 即双子座γ星/井宿三，Alhena
 
-<div STYLE="page-break-after: always;"></div>
 
 # 用户名与密码
 到现在，我们已经解出了全部的七条线索，可以将答案填写到表格中了：
@@ -414,7 +405,6 @@ ib ahbyp
 伤心 :-(
 ```
 
-<div STYLE="page-break-after: always;"></div>
 
 # 包裹
 经过漫长的等待，2024年5月10号开始有部分填写了收件信息的博士收到快递确认的短信。16号，快递逐渐到货，邮件内有一盘磁带和一张蓝色纸片。
@@ -491,7 +481,6 @@ TT
 警惕你自己源石目标已经改变相信ＡＭａ—１０
 ```
 
-<div STYLE="page-break-after: always;"></div>
 
 ## 纸片
 纸片分为两组，一组图案为黑底，另一组为白底。每组7种，共14种。
@@ -882,7 +871,7 @@ overcontact binary
 显然，这张新图片中也隐藏着一些信息。
 
 仔细观察这张图片，图中似乎是PV4中的一段。而Thank you for your support这段文字下面隐约能看到一些符号，处理后可以看出，是我们前面提到过的盲文。
-![](../img/all_clear_2025-提亮.jpg)
+![](../img/all_clear_2025_提亮.png)
 
 中间的第三四个符号难以看清，但可根据前后文猜测：
 ![](../img/all_clear_2025_提亮+打格.png)
@@ -1183,7 +1172,7 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 
 结果为[蓝](#结果为蓝的剧情)的是`lynchpin_reject`和`I_REFUSE.PRIESTESS`
 
-这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯。
+这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。
 
 ---
 
