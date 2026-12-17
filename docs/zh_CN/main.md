@@ -1,47 +1,10 @@
-# 目录
+# Arknights PV4 ARG 文档
 
 **本项目地址：https://github.com/Leo-455/Arknights-PV4-ARG-Docs**
 
-- [目录](#目录)
-- [谜题的入口](#谜题的入口)
-- [线索](#线索)
-  - [线索一](#线索一)
-  - [线索二](#线索二)
-  - [线索三](#线索三)
-  - [线索四](#线索四)
-  - [线索五](#线索五)
-  - [线索六](#线索六)
-  - [线索七](#线索七)
-- [用户名与密码](#用户名与密码)
-- [包裹](#包裹)
-  - [彩蛋](#彩蛋)
-  - [磁带](#磁带)
-  - [纸片](#纸片)
-- [Lynchpin 网站](#lynchpin-网站)
-- [Code49](#code49)
-  - [手动解码](#手动解码)
-  - [其他起始模式](#其他起始模式)
-  - [使用程序解码](#使用程序解码)
-- [迷茫与等待](#迷茫与等待)
-- [bymyside](#bymyside)
-- [网页测试](#网页测试)
-  - [日服](#日服)
-  - [国际服](#国际服)
-  - [韩服](#韩服)
-- [分支剧情](#分支剧情)
-    - [结果为白（分支01）的剧情](#结果为白分支01的剧情)
-    - [结果为蓝（分支02）的剧情](#结果为蓝分支02的剧情)
-  - [其它服务器分支剧情](#其它服务器分支剧情)
-- [结尾](#结尾)
-- [推荐阅读](#推荐阅读)
-- [时间线](#时间线)
-- [其它](#其它)
-    - [一阶段中的恒星](#一阶段中的恒星)
-    - [分支剧情中一些值得注意的部分](#分支剧情中一些值得注意的部分)
+[TOC]
 
-<div STYLE="page-break-after: always;"></div>
-
-# 谜题的入口
+## 谜题的入口
 2024年4月27日，明日方舟发布了[游戏概念宣传PV-4](https://www.bilibili.com/video/BV1VC411H78i/)，由于有在PV中藏解谜的传统，大家立刻开始在视频中寻找蛛丝马迹，一些明显的线索很快就被发现，但谜题的入口仍然未知。
 
 直到第二天，有人在[森空岛版](https://www.skland.com/article?id=1791684)的3:08附近，发现了一些非常暗淡的点状图案。
@@ -150,11 +113,10 @@ ITA2 码表：[^ITA2]
 
 但我们现在知道，实际上这时字谜是有误的，因此在当时解出用户名的过程有很多猜测的成分。关于这一点会在后面详细说明，现在我们先来看看这七条线索。
 
-<div STYLE="page-break-after: always;"></div>
 
-# 线索
+## 线索
 
-## 线索一
+### 线索一
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-1.b8e281.png)
 
 线索1是一张图片，图片的左下角有一段代码，而中心似乎是一个代表恒星的图案。将这段代码抄下来然后进行搜索，就能发现这是[ALGOL语言打印Hello World的方式](https://en.wikipedia.org/wiki/ALGOL#ALGOL_68_2)，而这里的World被替换成了[DWDB-221E](https://prts.wiki/w/阿米娅#模组)，“文明的存续”的项目编号。而且单词的长度正好与格子的长度一致，因此，我们可以将Algol填入其中。
@@ -167,8 +129,7 @@ ITA2 码表：[^ITA2]
 按照[画师在微博上的说法](https://weibo.com/2103451920/On4PFhObE)，可能使用的是这张图的早期版本。
 
 
-## 线索二
-
+### 线索二
 ![](../img/线索2.png)
 
 “the spine”，意思是脊髓、脊柱。而下面显然指的是视频中的一个时间点，因此我们回到视频中寻找。需要注意的是，这个时间点是B站版的时间，由于多了个片头，所以实际上是在微博版视频的1:53左右。
@@ -201,7 +162,7 @@ ITA2 码表：[^ITA2]
 将坐标输入到 [Stellarium](https://stellarium.org/zh_CN/) 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。
 
 
-## 线索三
+### 线索三
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-3.640b28.png)
 
 提亮后可以看到一些用分号隔开的数字。
@@ -267,7 +228,7 @@ ib ahbyp
 搜索后可知后者是[昴宿增十二](https://en.wikipedia.org/wiki/Pleione_(star))的变星名称。因此我们可以进一步确定线索3的答案。
 
 
-## 线索四
+### 线索四
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-4.fcd1aa.png)
 
 将盒子侧面的数字`7243 8 29194 2 1`抄下来进行搜索，可以发现这是Blur乐队专辑Parklife的编号，专辑中共有16首歌曲。我们发现，之前几条线索的答案都是恒星，而这张专辑中恰好有一首名叫 [Far out](https://163cn.tv/Mu0LyXy) 的歌中提到了许多星星。根据线索3的答案我们可以知道线索4的第二位应该是n，歌词中的 Antares 心宿二正好符合条件。
@@ -278,7 +239,8 @@ ib ahbyp
 而将图片左边的71/89视为16进制，将其转换为10进制后为113/137。因为在[YouTube电脑版](https://youtu.be/DTd5j6S337s?si=DLlYCh-kFGzYefnR&t=73)上这首歌总长为1:37，左侧的数字提示我们应该到1:13附近寻找答案。正好是我们上面找到的Antares附近。
 
 
-## 线索五
+### 线索五
+
 线索五是一段[音频](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/audios/hint-5.8891a7.mp3)。
 
 经过对比，与PV4 2:04附近的音频类似。逐帧查看这段视频，可以发现左下角的电视机上闪过一个红三角：
@@ -299,7 +261,8 @@ ib ahbyp
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png)
 
 
-## 线索六
+### 线索六
+
 根据线索6的格式可以看出这是HTML码，实际上这部分的HTML码与ASCII相同，按照前文的方法可以解出[GG01](https://prts.wiki/w/CHAR#?_s=GG01)，推进之王的干员编号。回到PV中，在 1:57 附近推进之王的背影这里，闪过了一帧画面，画面最底部有一条横线，右下角写着 Ecliptic，即我们前面提到过的黄道。
 ![](../img/@明日方舟Arknights%20的个人主页%20-%20微博.mp4_20251002_135251.708.jpg)
 
@@ -310,7 +273,8 @@ ib ahbyp
 顺着黄道寻找，我们可以找到这颗位于狮子座的恒星，即轩辕十四，Regulus
 
 
-## 线索七
+### 线索七
+
 ![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-7.154c9a.png)
 左上角可见索书号`SCI QB 6 .B7215 1993 v.2`在谷歌图书上搜索即可找到[这本书](https://www.google.com.hk/books/edition/Bonner_Durchmusterung/13TvAAAAMAAJ?hl=zh-CN&gbpv=1&dq=SCI+QB+6+.B7215+1993+v.2&pg=PP1&printsec=frontcover)。
 
@@ -323,7 +287,8 @@ ib ahbyp
 随后我们可以直接搜索，也可以使用 [SIMBAD](http://simbad.cds.unistra.fr/simbad/sim-basic?Ident=BD%2B16+1223&submit=SIMBAD+search) 数据库查询。可得到答案为：gam(γ) Gem(Gemini) 即双子座γ星/井宿三，Alhena
 
 
-# 用户名与密码
+## 用户名与密码
+
 到现在，我们已经解出了全部的七条线索，可以将答案填写到表格中了：
 ```
 1: Algol
@@ -406,7 +371,8 @@ ib ahbyp
 ```
 
 
-# 包裹
+## 包裹
+
 经过漫长的等待，2024年5月10号开始有部分填写了收件信息的博士收到快递确认的短信。16号，快递逐渐到货，邮件内有一盘磁带和一张蓝色纸片。
 
 然而，似乎并不是所有进入了网站并填写信息的人都收到了包裹（来源请求），鹰角根据什么因素来选择尚不明确。FUTURE攻坚组解出用户名和密码的时间应该比 NGA 上早，然而同样在F组的森空岛动态[^future-skd-msg]下，有人回复证实只有一人收到了包裹。表明鹰角并不是单纯的按照进入网站的顺序发包裹的。
@@ -417,11 +383,13 @@ ib ahbyp
 
 包裹及卡片上并没有明显的荧光标记存在。[^mark]
 
-## 彩蛋
+### 彩蛋
+
 在全部包裹中，有一个特殊包裹由森空岛用户 Carbon_Dioxide 收到，包裹内除了与其他包裹相同的卡片及磁带外，还有一盘皇后乐队的《'39》磁带。  
 原始内容可以在[这里](https://www.skland.com/article?id=1949572)找到。
 
-## 磁带
+### 磁带
+
 包裹中的磁带中有一段录音，A面与B面的内容相同。一开始由磁带机转录的音频可以在[F组的视频](https://www.bilibili.com/video/BV1fM4m1C7jz/)或[这里](https://www.bilibili.com/video/BV1dM4m1k7TK/)找到。此外，在24年6月6号后登录一阶段网站就可以听到[录音](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/audios/memo_oracle.b9bb9d.wav)。
 
 录音的文件名为`memo_oracle.b9bb9d.wav`因此可推测录音的内容为预言家的回忆/备忘录。
@@ -482,7 +450,8 @@ TT
 ```
 
 
-## 纸片
+### 纸片
+
 纸片分为两组，一组图案为黑底，另一组为白底。每组7种，共14种。
 
 >黑底
@@ -553,9 +522,8 @@ la noche arrolladora, el universo.
 卡片上同样没有明显的荧光标记内容。[^mark]  
 [^mark]: NGA解谜楼 [#4983](https://ngabbs.com/read.php?tid=40003975&page=250#4983)   [#5126](https://ngabbs.com/read.php?tid=40003975&page=257#5126)
 
-<div STYLE="page-break-after: always;"></div>
 
-# Lynchpin 网站
+## Lynchpin 网站
 
 同样，将上文中的文章标题 lynchpin 加到明日方舟官网后面，可以得到[第二个网站](https://ak.hypergryph.com/lynchpin)。网站中有一个圆和一个进度条，还播放着一段奇怪的背景音。
 
@@ -587,9 +555,8 @@ la noche arrolladora, el universo.
 >现在我们知道了数字是循环的，随之而来的问题是，循环究竟是从哪里开始的？  
 >我个人认为就是从 0% 开始的，因为。1.在后面解三阶段的密码时，是从 0%开始算的。2.三阶段网站更新后的第二天，循环被重置回了 0%
 
-<div STYLE="page-break-after: always;"></div>
 
-# Code49
+## Code49
 
 > 本章参考资料[^uss-49] [^barcode-book]
 
@@ -613,7 +580,7 @@ la noche arrolladora, el universo.
 ![](../img/Code49结构示意图.jpg)
 ![](../img/Code49结构示意图2.jpg)
 
-## 手动解码
+### 手动解码
 
 解码的第一步是将条码读取为数据。我们要做的是数出每个黑条和空白的宽度，也就是占用多少个单位长度。以第一行第一个词为例，首先是一个单位长度的黑条，记为1；接下来是4个单位长度的空白，记为4；之后是3个单位长度的黑条，记为3；1个单位长度的空白，记为1；2个单位长度的黑条，记为2；1个单位长度的空白，记为1；3个单位长度的黑条，记为3；一个单位长度的空白，记为1：
 
@@ -674,9 +641,17 @@ $$
 
 第三步，将得到的值除以49，分别求得商和余数。同样以第一行为例，第一个词的值为1220，除以49之后的商为24，余数为44：
 
-$$ 1220 $$
-$$ C_{11} = 1220 \div 49 = 24 $$
-$$ C_{12} = 1220 \bmod 49 = 44 $$
+$$
+1220
+$$
+
+$$
+C_{11} = 1220 \div 49 = 24
+$$
+
+$$
+C_{12} = 1220 \bmod 49 = 44
+$$
 
 第二个词为1563，除以49的商为31，余数为44：
 
@@ -705,7 +680,9 @@ $$ (24 + 44 + 31 + 44 + 14 + 44 + 27)\bmod49 = 228\bmod49 = 32 $$
 此外，Code49还有包含整个条码的校验词。在行数小于等于6的Code49中，最后一行的第二个词 $W_{r2}$、第三个词 $W_{r3}$ 为整个条码的校验词，在行数为7或8的条码中，最后一行的前三个词 $W_{r1} W_{r2} W_{r3}$ 都是校验词。其计算方法由这三条公式定义：
 
 $$ W_{r1} = (Z_{00}C_{r7} + \sum_{i=1}^{r-1}\sum_{j=1}^{4}Z_{ij}W_{ij})\bmod 2401 $$
+
 $$ W_{r2} = (Y_{00}C_{r7} + \sum_{i=1}^{r-1}\sum_{j=1}^{4}Y_{ij}W_{ij} + Y_{r1}W_{r1})\bmod 2401 $$
+
 $$ W_{r3} = (X_{00}C_{r7} + \sum_{i=1}^{r-1}\sum_{j=1}^{4}X_{ij}W_{ij} + X_{r1}W_{r1} + X_{r2}W_{r2})\bmod 2401 $$
 
 其将条码中的词按权重表进行加权后求和并与2401求余后得到。
@@ -782,7 +759,7 @@ $$
 
 >`overcontact binary` 在网上可以找到多种翻译，不过在[国家天文数据中心](https://nadc.china-vo.org/astrodict/termdetails?id=21108)的网站上查询到的中文是“过接双星”，因此本文中统一使用这一翻译。
 
-## 其他起始模式
+### 其他起始模式
 
 除上文介绍的模式5外，Code49还有其它5种模式：
 
@@ -805,7 +782,7 @@ $$
 
 > 组模式与数字模式的编码方式本文不涉及，若有需要可参考原始资料
 
-## 使用程序解码
+### 使用程序解码
 
 上述 Code49 的解码过程较为复杂，所以我们可以使用程序进行辅助。  
 在收到包裹的当天，FUTURE 攻坚组就基于[lukecyca/code49](https://github.com/lukecyca/code49)编写了[theTeamFuture/code49-decoder](https://github.com/theTeamFuture/code49-decoder)用于 Code49 解码。不过 FUTURE 攻坚组的程序是以模式0进行解码的，因此解码的结果是全大写的。此外解码的过程中忽略了校验词等，因此解码下文中的第三阶段条码时会出现数据缺失的问题。
@@ -848,14 +825,14 @@ overcontact binary
 
 上文中提到将数据转化为值的表由于过长难以手动查找，在[这里](https://github.com/lukecyca/code49/blob/master/code49/__init__.py)可以找到其数字化版本。数据的值就是其在相应列表中的索引。
 
-<div STYLE="page-break-after: always;"></div>
 
-# 迷茫与等待
+## 迷茫与等待
+
 到这里，我们虽然解出了很多信息，但整场解谜还有太多的疑问没能得到解答，没人知道解谜是否结束。在之后的时间里，大家提出了很多猜想，从木星幻方到脑电波，pv4的几乎每一帧都被分析过了，但都没有什么进展。时间一天天的过去，除了偶尔有新PV发布的时候，大家逐渐的将解谜忘在脑后了，只有lynchpin页面的数字仍然在一天一天不停的循环着。
 
-<div STYLE="page-break-after: always;"></div>
 
-# bymyside
+## bymyside
+
 2025年2月14日，游戏[热更新](https://www.bilibili.com/opus/1033650228486471687)之后，主线任务完成后的图片被替换了。
 
 >图片路径 `Android\spritepack\ui_main_mission_bg_0`  
@@ -928,9 +905,8 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 >[!note]
 > 跳转后会附带一个名为`puzzle`的 Cookie 。清除 Cookie 后即可回到原来的 lynchpin 页面。
 
-<div STYLE="page-break-after: always;"></div>
 
-# 网页测试
+## 网页测试
 
 网页测试的全部内容如下：
 
@@ -1053,9 +1029,8 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 
 页面中间的单词`synchronized`意为“已同步”。
 
-<div STYLE="page-break-after: always;"></div>
 
-## 日服
+### 日服
 
 2025年8月7日，日服X（推特）官号发布了一条[推文](https://x.com/ArknightsStaff/status/1953361577669013973?s=20)：
 
@@ -1076,7 +1051,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 
 题目内容[见此](https://www.bilibili.com/video/BV1EuKKeXE9Z?p=2)
 
-## 国际服
+### 国际服
 
 2025年8月8日 (UTC +8)，国际服的X（推特）官号发布了一条类似的的[推文](https://x.com/ArknightsEN/status/1953667488258142458?s=20)：
 
@@ -1097,7 +1072,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 
 题目内容[见此](https://www.bilibili.com/video/BV1EuKKeXE9Z?p=3)
 
-## 韩服
+### 韩服
 
 韩服的[推文](https://x.com/ArknightsKorea/status/1953367403024531609?s=20)也与2025年8月7日发布：
 
@@ -1119,9 +1094,9 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 甚至官方直接下场发了答案  
 ![](../img/禁止自导自演.png)
 
-<div STYLE="page-break-after: always;"></div>
 
-# 分支剧情
+## 分支剧情
+
 <details>
 
 <summary>该剧情分支的选择逻辑</summary>
@@ -1185,7 +1160,8 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 
 首先是没有做过测试的剧情，将会直接进入到甲板上与普瑞塞斯交战。（原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end.txt)找到）
 
-### 结果为白（分支01）的剧情
+#### 结果为白（分支01）的剧情
+
 >原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation01.txt)找到
 ```
 [name="普瑞赛斯"]你看上去有些低落，{@nickname}。
@@ -1227,7 +1203,8 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 ```
 
 
-### 结果为蓝（分支02）的剧情
+#### 结果为蓝（分支02）的剧情
+
 >原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation02.txt)找到
 ```
 [name="预言家"]我们已经走出去很远了，恐怕再继续探索，也没有太大的意义了。
@@ -1280,22 +1257,21 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 [Subtitle(text="你已经寻找到自己生命的意义了吗？", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
 ```
 
-<div STYLE="page-break-after: always;"></div>
 
-## 其它服务器分支剧情
+### 其它服务器分支剧情
+
 > 原始文本链接：
 
 - 国际服：[原始](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end.txt) / [蓝色](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end_variation01.txt) / [白色](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end_variation02.txt)  
 - 日服：[原始](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end.txt) / [蓝色](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end_variation01.txt) / [白色](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end_variation02.txt)  
 - 韩服：[原始](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end.txt) / [蓝色](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end_variation01.txt) / [白色](https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end_variation02.txt)  
 
-<div STYLE="page-break-after: always;"></div>
 
-# 结尾
+## 结尾
 
 到这里，PV4解谜的大部分内容都有了答案，这场耗时将近一年的解谜活动落下了帷幕。这次解谜算是迄今为止明日方舟规模最大的一次解谜活动，乐趣与难度并存，可以说是十分成功的。这也是第一次解谜的内容对游戏中出现的剧情产生影响。除此之外，解谜中仍然存在一些无法解释的内容，比如[上文](#lynchpin-网站)提到过lynchpin网页背景噪声中疑似隐藏的信息等等。至于PV4本身也有很多很有意思的内容，比如开头电视机上的文字等等。
 
-# 推荐阅读
+## 推荐阅读
 
 > 推荐不分先后顺序
 
@@ -1308,7 +1284,8 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 - [[条形码氵] 教你肉眼扫描条形码——大解码表计划 (Code39篇)](https://ngabbs.com/read.php?tid=25356636) 关于 Code39 条码的介绍，尽管这次解谜中没出现，但在之前的一些彩蛋中出现过。
 - [PV4解密假说收集](https://docs.qq.com/sheet/DZmFvZkpPUGtVR1Fl) / [PV4解密包裹图片+录音汇总.](https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw) 社区共享文档
 
-# 时间线
+## 时间线
+
 本章会简要介绍上文 PV4 解谜中主要节点的**大致**时间点
 
 - `2024-04-27 21:20` PV4 视频发布
@@ -1328,13 +1305,14 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 - `2025-02-14 17:45` 进入问卷网站
 - `2025-08-07` 外服[推文](#日服)发布
 
-<div STYLE="page-break-after: always;"></div>
 
-# 其它
+## 其它
+
 这部分收录了一些附加信息和无法被证实的内容与猜想。
 
 
-### 一阶段中的恒星
+#### 一阶段中的恒星
+
 一阶段线索中的恒星全部是双星系统，在整场解密中“双星”这一意象出现了很多次。当然，这也有可能仅仅是巧合，毕竟双星系统是宇宙中最常见的恒星系统。
 
 
