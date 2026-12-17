@@ -117,7 +117,9 @@ ITA2 码表：[^ITA2]
 ## 线索
 
 ### 线索一
-![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-1.b8e281.png)
+![](../img//hint/hint-1.b8e281.png)
+
+[原始图片链接](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-1.b8e281.png)
 
 线索1是一张图片，图片的左下角有一段代码，而中心似乎是一个代表恒星的图案。将这段代码抄下来然后进行搜索，就能发现这是[ALGOL语言打印Hello World的方式](https://en.wikipedia.org/wiki/ALGOL#ALGOL_68_2)，而这里的World被替换成了[DWDB-221E](https://prts.wiki/w/阿米娅#模组)，“文明的存续”的项目编号。而且单词的长度正好与格子的长度一致，因此，我们可以将Algol填入其中。
 
@@ -130,7 +132,7 @@ ITA2 码表：[^ITA2]
 
 
 ### 线索二
-![](../img/线索2.png)
+![](../img/hint/hint-2.png)
 
 “the spine”，意思是脊髓、脊柱。而下面显然指的是视频中的一个时间点，因此我们回到视频中寻找。需要注意的是，这个时间点是B站版的时间，由于多了个片头，所以实际上是在微博版视频的1:53左右。
 
@@ -156,14 +158,15 @@ ITA2 码表：[^ITA2]
 
 我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
 
----
 </details>
 
 将坐标输入到 [Stellarium](https://stellarium.org/zh_CN/) 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。
 
 
 ### 线索三
-![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-3.640b28.png)
+![](../img/hint/hint-3.640b28.png)
+
+[原始图片链接](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-3.640b28.png)
 
 提亮后可以看到一些用分号隔开的数字。
 
@@ -229,7 +232,9 @@ ib ahbyp
 
 
 ### 线索四
-![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-4.fcd1aa.png)
+![](../img/hint/hint-4.fcd1aa.png)
+
+[原始图片链接](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-4.fcd1aa.png)
 
 将盒子侧面的数字`7243 8 29194 2 1`抄下来进行搜索，可以发现这是Blur乐队专辑Parklife的编号，专辑中共有16首歌曲。我们发现，之前几条线索的答案都是恒星，而这张专辑中恰好有一首名叫 [Far out](https://163cn.tv/Mu0LyXy) 的歌中提到了许多星星。根据线索3的答案我们可以知道线索4的第二位应该是n，歌词中的 Antares 心宿二正好符合条件。
 
@@ -274,8 +279,10 @@ ib ahbyp
 
 
 ### 线索七
+![](../img/hint/hint-7.154c9a.png)
 
-![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-7.154c9a.png)
+[原始图片链接](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-7.154c9a.png)
+
 左上角可见索书号`SCI QB 6 .B7215 1993 v.2`在谷歌图书上搜索即可找到[这本书](https://www.google.com.hk/books/edition/Bonner_Durchmusterung/13TvAAAAMAAJ?hl=zh-CN&gbpv=1&dq=SCI+QB+6+.B7215+1993+v.2&pg=PP1&printsec=frontcover)。
 
 根据介绍我们可以发现这是由NASA修正后的波恩星表。线索中被高亮的这颗恒星位于第185页，左上角的+16代表这页星表为赤纬+16°到+17°之间的恒星，被高亮恒星前的1223为序号，即这颗恒星是位于赤纬+16°到+17°之间按照赤经从小到大排序的第1223颗恒星。
