@@ -145,20 +145,19 @@ ITA2 码表：[^ITA2]
 ```
 从格式可以看出这是天球坐标。
 
-<details>
 
-<summary>这里有一个关于天球与赤道坐标系的简单介绍：</summary>
+??? abstract "这里有一个关于天球与赤道坐标系的简单介绍："
 
-[^Equatorial-coordinate-system]
-![](../img/赤道坐标系-示意图.png)
+    ![](../img/赤道坐标系-示意图.png)
+    [^Equatorial-coordinate-system]
 
-[^Equatorial-coordinate-system]: Equatorial coordinate system-wikipedia https://en.wikipedia.org/wiki/Equatorial_coordinate_system
+    [^Equatorial-coordinate-system]: Equatorial coordinate system-wikipedia https://en.wikipedia.org/wiki/Equatorial_coordinate_system
 
-与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。
+    与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。
 
-我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
+    我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
 
-</details>
+
 
 将坐标输入到 [Stellarium](https://stellarium.org/zh_CN/) 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。
 
@@ -1113,61 +1112,55 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 
 ## 分支剧情
 
-<details>
+??? info "该剧情分支的选择逻辑"
+    在[这里](https://prts.wiki/w/15-17_“她”/END/SP1)可以找到部分源码：
 
-<summary>该剧情分支的选择逻辑</summary>
+    ```
+    #FUNCTION story_lynchpin:
+      INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+      IF date_flag == TRUE:
+        SUSPEND
+      INIT test_result = #_Lynchpin_Get_Test_Result()
+      IF test_result == VOID:
+        SUSPEND
+      
+      
+      IF test_result == "ACCEPT":
+        INIT lynchpin_accept
+        lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+        #Set_Current_Story(lynchpin_accept)
+      ELSE IF test_result == "REJECT":
+        INIT lynchpin_reject
+        lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+        #Set_Current_Story(lynchpin_reject)
+    EXPORT_CHUNK story_lynchpin TO _story -> story_content 
+    ```
 
-在[这里](https://prts.wiki/w/15-17_“她”/END/SP1)可以找到部分源码：
+    其中
+    ```
+      INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+      IF date_flag == TRUE:
+        SUSPEND
+    ```
+    似乎表明这一分支剧情仅在`2025-4-21 4:00`前展示，但不知为何，此时我们打开明日方舟仍能看到分支剧情。
 
-```
-#FUNCTION story_lynchpin:
-  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
-  IF date_flag == TRUE:
-    SUSPEND
-  INIT test_result = #_Lynchpin_Get_Test_Result()
-  IF test_result == VOID:
-    SUSPEND
-  
-  
-  IF test_result == "ACCEPT":
-    INIT lynchpin_accept
-    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
-    #Set_Current_Story(lynchpin_accept)
-  ELSE IF test_result == "REJECT":
-    INIT lynchpin_reject
-    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
-    #Set_Current_Story(lynchpin_reject)
-EXPORT_CHUNK story_lynchpin TO _story -> story_content 
-```
+    在下面这段中：
+    ```
+      IF test_result == "ACCEPT":
+        INIT lynchpin_accept
+        lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+        #Set_Current_Story(lynchpin_accept)
+      ELSE IF test_result == "REJECT":
+        INIT lynchpin_reject
+        lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+        #Set_Current_Story(lynchpin_reject)
+    ```
+    结果为[白](#结果为白的剧情)的是`lynchpin_accept`和`I_BELIEVE.PRIESTESS`
 
-其中
-```
-  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
-  IF date_flag == TRUE:
-    SUSPEND
-```
-似乎表明这一分支剧情仅在`2025-4-21 4:00`前展示，但不知为何，此时我们打开明日方舟仍能看到分支剧情。
+    结果为[蓝](#结果为蓝的剧情)的是`lynchpin_reject`和`I_REFUSE.PRIESTESS`
 
-在下面这段中：
-```
-  IF test_result == "ACCEPT":
-    INIT lynchpin_accept
-    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
-    #Set_Current_Story(lynchpin_accept)
-  ELSE IF test_result == "REJECT":
-    INIT lynchpin_reject
-    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
-    #Set_Current_Story(lynchpin_reject)
-```
-结果为[白](#结果为白的剧情)的是`lynchpin_accept`和`I_BELIEVE.PRIESTESS`
+    这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。
 
-结果为[蓝](#结果为蓝的剧情)的是`lynchpin_reject`和`I_REFUSE.PRIESTESS`
-
-这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。
-
----
-
-</details>
 
 下面我们就分别看看这三种剧情：
 
@@ -1327,7 +1320,7 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 这部分收录了一些附加信息和无法被证实的内容与猜想。
 
 
-#### 一阶段中的恒星
+### 一阶段中的恒星
 
 一阶段线索中的恒星全部是双星系统，在整场解密中“双星”这一意象出现了很多次。当然，这也有可能仅仅是巧合，毕竟双星系统是宇宙中最常见的恒星系统。
 
