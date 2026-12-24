@@ -1,4 +1,4 @@
-site_name: Arknights PV4 ARG Docs
+site_name: Arknights PV4 解谜解析文档
 site_description: Arknights PV4 解谜解析文档
 
 theme:
@@ -6,6 +6,27 @@ theme:
   language: zh
   features:
     - content.footnote.tooltips
+  logo: logo.png
+  palette:
+    # 自动模式的调色板切换
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: 切换到明亮模式
+
+    # 明亮模式的调色板切换
+    - media: "(prefers-color-scheme: light)"
+      scheme: default 
+      toggle:
+        icon: material/brightness-7
+        name: 切换到黑暗模式
+
+    # 黑暗模式的调色板切换
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: 切换到系统偏好
 
 nav:
   - README: index.md
