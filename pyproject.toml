@@ -1,0 +1,10 @@
+[project]
+name = "arknights-pv4-arg-docs"
+version = "0.0.3"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+docs = [
+    "mkdocs-material>=9.7.7",
+]

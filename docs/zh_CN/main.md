@@ -1,4 +1,4 @@
-# Arknights PV4 ARG 文档
+# 明日方舟 PV4 解谜文档
 
 **本项目地址：https://github.com/Leo-455/Arknights-PV4-ARG-Docs**
 
@@ -107,7 +107,7 @@ ITA2 码表：[^ITA2]
 
 一开始的字谜如下所示：
 
-![](https://img.nga.178.com/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
+![](https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
 
 原始页面存档[见此](https://web.archive.org/web/20240428044227/https://ak.hypergryph.com/standbyherside/)
 
@@ -145,20 +145,19 @@ ITA2 码表：[^ITA2]
 ```
 从格式可以看出这是天球坐标。
 
-<details>
 
-<summary>这里有一个关于天球与赤道坐标系的简单介绍：</summary>
+??? abstract "这里有一个关于天球与赤道坐标系的简单介绍："
 
-[^Equatorial-coordinate-system]
-![](../img/赤道坐标系-示意图.png)
+    ![](../img/赤道坐标系-示意图.png)
+    [^Equatorial-coordinate-system]
 
-[^Equatorial-coordinate-system]: Equatorial coordinate system-wikipedia https://en.wikipedia.org/wiki/Equatorial_coordinate_system
+    [^Equatorial-coordinate-system]: Equatorial coordinate system-wikipedia https://en.wikipedia.org/wiki/Equatorial_coordinate_system
 
-与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。
+    与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。
 
-我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
+    我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。
 
-</details>
+
 
 将坐标输入到 [Stellarium](https://stellarium.org/zh_CN/) 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。
 
@@ -218,7 +217,7 @@ ITA2 码表：[^ITA2]
 
 同样，谜面中的这些符号也是盲文。
 
-![](https://img.nga.178.com/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
+![](https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
 
 >与上文的ITA2码类似，盲文在表示字母或数字时需要一个换档码在字母模式与数字模式间切换。然而这里只有一个盲文，我们无法直接得知表示的是哪个。
 
@@ -263,7 +262,8 @@ ib ahbyp
 另外，网站中不断出现的这个小标志也是我们上文提到过的萨卡兹文字的D和M，右下角写着一个01。即频道名 `DM01Luk` 中的 DM01。
 
 >`deco.e59de0.png`  
-![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png)
+![](../img/deco.e59de0.png)  
+[原始图片链接](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png)
 
 
 ### 线索六
@@ -311,7 +311,8 @@ ib ahbyp
 但如果你还记得，此时的题目还是错误的，按照当前的题目解出的`NUCARO`不是正确的答案。
 
 但好在很快有人猜到了用户名是`elcaro`，`oracle`的倒写。
->这个输用户名的地方只填一个的话会提示错误，必须两个都填上（随便填一个密码）才能正确显示。
+!!! tip
+    这个输用户名的地方单独填用户名或密码，另一个留空的话会都提示错误，必须两个都填上（随便填一个密码）才能正确显示用户名或密码正确与否。
 
 通过对比[国际服](https://github.com/Kengxxiao/ArknightsGameData_YoStar)与[国服](https://github.com/Kengxxiao/ArknightsGameData)的剧情文本，可以确认`Oracle`为`预言家`的英文翻译。
 >通过对比[《明日方舟：终末地》技术测试PV](https://www.bilibili.com/video/BV1ph4y1i7Ua/)中英文版本02:50的字幕可得到同样的结果    
@@ -347,7 +348,7 @@ ib ahbyp
 ![](../img/一阶段网站忘记密码提示.png)
 
 > 网站刚更新时这个弹窗的样式有些问题，导致文字会被挤到左边。[^forget-password]  
-> ![](https://img.nga.178.com/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg)
+> ![](https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg)
 
 [^forget-password]: 图片来自 NGA 解谜主贴[#767](https://ngabbs.com/read.php?tid=40003975&page=39#767)
 
@@ -530,7 +531,7 @@ la noche arrolladora, el universo.
 [^mark]: NGA解谜楼 [#4983](https://ngabbs.com/read.php?tid=40003975&page=250#4983)   [#5126](https://ngabbs.com/read.php?tid=40003975&page=257#5126)
 
 
-## Lynchpin 网站
+## Lynchpin 网站 {#lynchpin-网站}
 
 同样，将上文中的文章标题 lynchpin 加到明日方舟官网后面，可以得到[第二个网站](https://ak.hypergryph.com/lynchpin)。网站中有一个圆和一个进度条，还播放着一段奇怪的背景音。
 
@@ -587,7 +588,7 @@ la noche arrolladora, el universo.
 ![](../img/Code49结构示意图.jpg)
 ![](../img/Code49结构示意图2.jpg)
 
-### 手动解码
+### 手动解码 {#手动解码}
 
 解码的第一步是将条码读取为数据。我们要做的是数出每个黑条和空白的宽度，也就是占用多少个单位长度。以第一行第一个词为例，首先是一个单位长度的黑条，记为1；接下来是4个单位长度的空白，记为4；之后是3个单位长度的黑条，记为3；1个单位长度的空白，记为1；2个单位长度的黑条，记为2；1个单位长度的空白，记为1；3个单位长度的黑条，记为3；一个单位长度的空白，记为1：
 
@@ -762,6 +763,7 @@ $$
 `'S2', 'O', 'S2', 'V', 'S2', 'E', 'S2', 'R', 'S2', 'C', 'S2', 'O', 'S2', 'N', 'S2', 'T', 'S2', 'A', 'S2', 'C', 'S2', 'T', 'Sp', 'S2', 'B', 'S2', 'I', 'S2', 'N', 'S2', 'A', 'S2', 'R', 'S2', 'Y', '<NS>', '<NS>', '<NS>'`
 
 其中的`<NS>` (numeric shift) 即数字切换符有两个作用：
+
 - 与文章中提到的其它换挡码类似，用于在字符模式与数字模式间切换
 - 当不少于一个的`<NS>`紧跟着校验词时，其作用为占位符，不编码数据
 
@@ -797,14 +799,14 @@ $$
 
 > 组模式与数字模式的编码方式本文不涉及，若有需要可参考原始资料
 
-### 使用程序解码
+### 使用程序解码 {#使用程序解码}
 
 上述 Code49 的解码过程较为复杂，所以我们可以使用程序进行辅助。  
 在收到包裹的当天，FUTURE 攻坚组就基于[lukecyca/code49](https://github.com/lukecyca/code49)编写了[theTeamFuture/code49-decoder](https://github.com/theTeamFuture/code49-decoder)用于 Code49 解码。不过 FUTURE 攻坚组的程序是以模式0进行解码的，因此解码的结果是全大写的。此外解码的过程中忽略了校验词等，因此解码下文中的第三阶段条码时会出现数据缺失的问题。
 
 基于以上原因，我在 FUTURE 攻坚组程序的基础上继续开发了[Leo-455/code49-decoder](https://github.com/Leo-455/code49-decoder)，加入了对模式5的支持和校验词检查。
 
-首先我们仍需要手动将条码读取为数据并填写仅程序内，运行程序后，将会按照上文手动解码的步骤输出过程和结果：
+首先我们仍需要手动将条码读取为数据并输入进`txt`文件中，运行程序后，将会按照上文手动解码的步骤输出过程和结果：
 
 ```
 Value:
@@ -836,6 +838,7 @@ overcontact binary
 ```
 
 !!! warning
+    程序的具体用法请参考[文档](https://github.com/Leo-455/code49-decoder)  
     需要注意的是这个程序还目前还很不完善，仅支持字母编码，不支持数字编码，因此仅部分支持模式0、4、5，其它模式均不支持。
 
 上文中提到将数据转化为值的表由于过长难以手动查找，在[这里](https://github.com/lukecyca/code49/blob/master/code49/__init__.py)可以找到其数字化版本。数据的值就是其在相应列表中的索引。
@@ -1045,7 +1048,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 页面中间的单词`synchronized`意为“已同步”。
 
 
-### 日服
+### 日服 {#日服}
 
 2025年8月7日，日服X（推特）官号发布了一条[推文](https://x.com/ArknightsStaff/status/1953361577669013973?s=20)：
 
@@ -1112,61 +1115,55 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 
 ## 分支剧情
 
-<details>
+??? info "该剧情分支的选择逻辑"
+    在[这里](https://prts.wiki/w/15-17_“她”/END/SP1)可以找到部分源码：
 
-<summary>该剧情分支的选择逻辑</summary>
+    ```
+    #FUNCTION story_lynchpin:
+      INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+      IF date_flag == TRUE:
+        SUSPEND
+      INIT test_result = #_Lynchpin_Get_Test_Result()
+      IF test_result == VOID:
+        SUSPEND
+      
+      
+      IF test_result == "ACCEPT":
+        INIT lynchpin_accept
+        lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+        #Set_Current_Story(lynchpin_accept)
+      ELSE IF test_result == "REJECT":
+        INIT lynchpin_reject
+        lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+        #Set_Current_Story(lynchpin_reject)
+    EXPORT_CHUNK story_lynchpin TO _story -> story_content 
+    ```
 
-在[这里](https://prts.wiki/w/15-17_“她”/END/SP1)可以找到部分源码：
+    其中
+    ```
+      INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+      IF date_flag == TRUE:
+        SUSPEND
+    ```
+    似乎表明这一分支剧情仅在`2025-4-21 4:00`前展示，但不知为何，此时我们打开明日方舟仍能看到分支剧情。
 
-```
-#FUNCTION story_lynchpin:
-  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
-  IF date_flag == TRUE:
-    SUSPEND
-  INIT test_result = #_Lynchpin_Get_Test_Result()
-  IF test_result == VOID:
-    SUSPEND
-  
-  
-  IF test_result == "ACCEPT":
-    INIT lynchpin_accept
-    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
-    #Set_Current_Story(lynchpin_accept)
-  ELSE IF test_result == "REJECT":
-    INIT lynchpin_reject
-    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
-    #Set_Current_Story(lynchpin_reject)
-EXPORT_CHUNK story_lynchpin TO _story -> story_content 
-```
+    在下面这段中：
+    ```
+      IF test_result == "ACCEPT":
+        INIT lynchpin_accept
+        lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+        #Set_Current_Story(lynchpin_accept)
+      ELSE IF test_result == "REJECT":
+        INIT lynchpin_reject
+        lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+        #Set_Current_Story(lynchpin_reject)
+    ```
+    结果为[白](#结果为白的剧情)的是`lynchpin_accept`和`I_BELIEVE.PRIESTESS`
 
-其中
-```
-  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
-  IF date_flag == TRUE:
-    SUSPEND
-```
-似乎表明这一分支剧情仅在`2025-4-21 4:00`前展示，但不知为何，此时我们打开明日方舟仍能看到分支剧情。
+    结果为[蓝](#结果为蓝的剧情)的是`lynchpin_reject`和`I_REFUSE.PRIESTESS`
 
-在下面这段中：
-```
-  IF test_result == "ACCEPT":
-    INIT lynchpin_accept
-    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
-    #Set_Current_Story(lynchpin_accept)
-  ELSE IF test_result == "REJECT":
-    INIT lynchpin_reject
-    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
-    #Set_Current_Story(lynchpin_reject)
-```
-结果为[白](#结果为白的剧情)的是`lynchpin_accept`和`I_BELIEVE.PRIESTESS`
+    这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。
 
-结果为[蓝](#结果为蓝的剧情)的是`lynchpin_reject`和`I_REFUSE.PRIESTESS`
-
-这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。
-
----
-
-</details>
 
 下面我们就分别看看这三种剧情：
 
@@ -1175,7 +1172,7 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 
 首先是没有做过测试的剧情，将会直接进入到甲板上与普瑞塞斯交战。（原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end.txt)找到）
 
-#### 结果为白（分支01）的剧情
+#### 结果为白（分支01）的剧情 {#结果为白的剧情}
 
 >原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation01.txt)找到
 ```
@@ -1218,7 +1215,7 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 ```
 
 
-#### 结果为蓝（分支02）的剧情
+#### 结果为蓝（分支02）的剧情 {#结果为蓝的剧情}
 
 >原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation02.txt)找到
 ```
@@ -1299,7 +1296,7 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 - [[条形码氵] 教你肉眼扫描条形码——大解码表计划 (Code39篇)](https://ngabbs.com/read.php?tid=25356636) 关于 Code39 条码的介绍，尽管这次解谜中没出现，但在之前的一些彩蛋中出现过。
 - [PV4解密假说收集](https://docs.qq.com/sheet/DZmFvZkpPUGtVR1Fl) / [PV4解密包裹图片+录音汇总.](https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw) 社区共享文档
 
-## 时间线
+## 时间线 {#时间线}
 
 本章会简要介绍上文 PV4 解谜中主要节点的**大致**时间点
 
@@ -1326,7 +1323,7 @@ EXPORT_CHUNK story_lynchpin TO _story -> story_content
 这部分收录了一些附加信息和无法被证实的内容与猜想。
 
 
-#### 一阶段中的恒星
+### 一阶段中的恒星
 
 一阶段线索中的恒星全部是双星系统，在整场解密中“双星”这一意象出现了很多次。当然，这也有可能仅仅是巧合，毕竟双星系统是宇宙中最常见的恒星系统。
 
