@@ -107,7 +107,7 @@ ITA2 码表：[^ITA2]
 
 一开始的字谜如下所示：
 
-![](https://img.nga.178.com/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
+![](https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
 
 原始页面存档[见此](https://web.archive.org/web/20240428044227/https://ak.hypergryph.com/standbyherside/)
 
@@ -218,7 +218,7 @@ ITA2 码表：[^ITA2]
 
 同样，谜面中的这些符号也是盲文。
 
-![](https://img.nga.178.com/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
+![](https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png)
 
 >与上文的ITA2码类似，盲文在表示字母或数字时需要一个换档码在字母模式与数字模式间切换。然而这里只有一个盲文，我们无法直接得知表示的是哪个。
 
@@ -263,7 +263,8 @@ ib ahbyp
 另外，网站中不断出现的这个小标志也是我们上文提到过的萨卡兹文字的D和M，右下角写着一个01。即频道名 `DM01Luk` 中的 DM01。
 
 >`deco.e59de0.png`  
-![](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png)
+![](../img/deco.e59de0.png)  
+[原始图片链接](https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png)
 
 
 ### 线索六
@@ -347,7 +348,7 @@ ib ahbyp
 ![](../img/一阶段网站忘记密码提示.png)
 
 > 网站刚更新时这个弹窗的样式有些问题，导致文字会被挤到左边。[^forget-password]  
-> ![](https://img.nga.178.com/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg)
+> ![](https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg)
 
 [^forget-password]: 图片来自 NGA 解谜主贴[#767](https://ngabbs.com/read.php?tid=40003975&page=39#767)
 
