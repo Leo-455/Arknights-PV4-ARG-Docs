@@ -13,7 +13,7 @@
 
 本文档仍在施工中. . .
 
-# [**开始阅读**](./docs/zh_CN/main.md) 
+# [**开始阅读**](https://leo-455.github.io/Arknights-PV4-ARG-Docs/) 
 
 推荐使用网页浏览器阅读
 
