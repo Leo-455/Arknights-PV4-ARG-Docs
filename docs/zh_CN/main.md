@@ -531,7 +531,7 @@ la noche arrolladora, el universo.
 [^mark]: NGA解谜楼 [#4983](https://ngabbs.com/read.php?tid=40003975&page=250#4983)   [#5126](https://ngabbs.com/read.php?tid=40003975&page=257#5126)
 
 
-## Lynchpin 网站
+## Lynchpin 网站 {#lynchpin-网站}
 
 同样，将上文中的文章标题 lynchpin 加到明日方舟官网后面，可以得到[第二个网站](https://ak.hypergryph.com/lynchpin)。网站中有一个圆和一个进度条，还播放着一段奇怪的背景音。
 
@@ -588,7 +588,7 @@ la noche arrolladora, el universo.
 ![](../img/Code49结构示意图.jpg)
 ![](../img/Code49结构示意图2.jpg)
 
-### 手动解码
+### 手动解码 {#手动解码}
 
 解码的第一步是将条码读取为数据。我们要做的是数出每个黑条和空白的宽度，也就是占用多少个单位长度。以第一行第一个词为例，首先是一个单位长度的黑条，记为1；接下来是4个单位长度的空白，记为4；之后是3个单位长度的黑条，记为3；1个单位长度的空白，记为1；2个单位长度的黑条，记为2；1个单位长度的空白，记为1；3个单位长度的黑条，记为3；一个单位长度的空白，记为1：
 
@@ -799,7 +799,7 @@ $$
 
 > 组模式与数字模式的编码方式本文不涉及，若有需要可参考原始资料
 
-### 使用程序解码
+### 使用程序解码 {#使用程序解码}
 
 上述 Code49 的解码过程较为复杂，所以我们可以使用程序进行辅助。  
 在收到包裹的当天，FUTURE 攻坚组就基于[lukecyca/code49](https://github.com/lukecyca/code49)编写了[theTeamFuture/code49-decoder](https://github.com/theTeamFuture/code49-decoder)用于 Code49 解码。不过 FUTURE 攻坚组的程序是以模式0进行解码的，因此解码的结果是全大写的。此外解码的过程中忽略了校验词等，因此解码下文中的第三阶段条码时会出现数据缺失的问题。
@@ -1048,7 +1048,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 页面中间的单词`synchronized`意为“已同步”。
 
 
-### 日服
+### 日服 {#日服}
 
 2025年8月7日，日服X（推特）官号发布了一条[推文](https://x.com/ArknightsStaff/status/1953361577669013973?s=20)：
 
@@ -1172,7 +1172,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 
 首先是没有做过测试的剧情，将会直接进入到甲板上与普瑞塞斯交战。（原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end.txt)找到）
 
-#### 结果为白（分支01）的剧情
+#### 结果为白（分支01）的剧情 {#结果为白的剧情}
 
 >原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation01.txt)找到
 ```
@@ -1215,7 +1215,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 ```
 
 
-#### 结果为蓝（分支02）的剧情
+#### 结果为蓝（分支02）的剧情 {#结果为蓝的剧情}
 
 >原始文件可以在[这里](https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation02.txt)找到
 ```
@@ -1296,7 +1296,7 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 - [[条形码氵] 教你肉眼扫描条形码——大解码表计划 (Code39篇)](https://ngabbs.com/read.php?tid=25356636) 关于 Code39 条码的介绍，尽管这次解谜中没出现，但在之前的一些彩蛋中出现过。
 - [PV4解密假说收集](https://docs.qq.com/sheet/DZmFvZkpPUGtVR1Fl) / [PV4解密包裹图片+录音汇总.](https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw) 社区共享文档
 
-## 时间线
+## 时间线 {#时间线}
 
 本章会简要介绍上文 PV4 解谜中主要节点的**大致**时间点
 
