@@ -8,6 +8,7 @@ theme:
     - content.footnote.tooltips
 
 nav:
+  - README: index.md
   - 文档: zh_CN/main.md
 
 markdown_extensions:
