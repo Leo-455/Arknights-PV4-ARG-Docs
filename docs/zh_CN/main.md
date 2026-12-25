@@ -50,7 +50,7 @@ ITA2 码有一共五位，中间用一个 · 隔开。通常来说最低为 1 �
 
 ITA2 码表：[^ITA2]
 
-[^ITA2]: Baudot code-wikipedia https://en.wikipedia.org/wiki/Baudot_code#ITA2
+[^ITA2]: [Baudot code-wikipedia](https://en.wikipedia.org/wiki/Baudot_code#ITA2)
 
 | LSB on Right | LSB on Left | ITA2 字母 | ITA2 数字符号 |
 | --- | --- | --- | --- |
@@ -90,7 +90,9 @@ ITA2 码表：[^ITA2]
 
 结合点状信息前面的 http:// 提示以及[之前解谜的经验](https://prts.wiki/w/ORACLE_DATABASE/index/pv3#线索01)，将这段文字加到明日方舟官网链接的后面，即可进入[解谜网站](https://ak.hypergryph.com/standbyherside/)。
 
-而进入网站的第二种方式在几周后被解出，将视频2:30左右电视机上逐渐消失的黑色方块记录下来，将其叠加之后可以发现，其实这也是相同的ITA2码，只不过把点换成了方块。
+而进入网站的第二种方式[^standbyherside-way2]在几周后被解出，将视频2:30左右电视机上逐渐消失的黑色方块记录下来，将其叠加之后可以发现，其实这也是相同的ITA2码，只不过把点换成了方块。
+
+[^standbyherside-way2]: [交叉验证已确认-森空岛-FUTURE攻坚组](https://www.skland.com/article?id=1944750)
 
 >叠加后
 >![](../img/ITA2-电视格子叠加3.jpg)
@@ -149,7 +151,7 @@ ITA2 码表：[^ITA2]
     ![](../img/赤道坐标系-示意图.png)
     [^Equatorial-coordinate-system]
 
-    [^Equatorial-coordinate-system]: Equatorial coordinate system-wikipedia https://en.wikipedia.org/wiki/Equatorial_coordinate_system
+    [^Equatorial-coordinate-system]: [Equatorial coordinate system-wikipedia](https://en.wikipedia.org/wiki/Equatorial_coordinate_system)
 
     与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。
 
@@ -200,7 +202,7 @@ ITA2 码表：[^ITA2]
 
 >萨卡兹文字对照表[^terra-language]
 
-[^terra-language]: 泰拉文字-PRTSwiki https://prts.wiki/w/泰拉文字
+[^terra-language]: [泰拉文字-PRTSwiki](https://prts.wiki/w/泰拉文字)
 
 ![](../img/萨卡兹文字表.png)
 
@@ -211,7 +213,7 @@ ITA2 码表：[^ITA2]
 原文的右上角还有一个盲文，表示的是数字7或者字母g。[^Braille]
 ![](../img/盲文.png)
 
-[^Braille]: 盲文-维基百科 https://zh.wikipedia.org/wiki/盲文
+[^Braille]: [盲文-维基百科](https://zh.wikipedia.org/wiki/盲文)
 
 同样，谜面中的这些符号也是盲文。
 
@@ -353,7 +355,7 @@ ib ahbyp
 
 大家很快就想到了红移与蓝移，即多普勒效应，但一直没有搞清楚密码是如何得出的。不久之后，F组发布谜题梳理，给出了他们解出密码的过程。[^team-future-report#1]
 
-[^team-future-report#1]: 明日方舟五周年PV-4谜题梳理-森空岛-FUTURE攻坚组 https://www.skland.com/article?id=1826960
+[^team-future-report#1]: [明日方舟五周年PV-4谜题梳理-森空岛-FUTURE攻坚组](https://www.skland.com/article?id=1826960)
 
 将PV4 1:43处的光点视为摩尔斯电码，蓝色光点为分割符，将红光与白光分别视作点和划，可以解码出`66253657`或`11708102`：
 
@@ -364,7 +366,7 @@ ib ahbyp
 
 经过尝试，后者是正确的密码，即明日方舟[回声测试微博](https://weibo.com/6279793937/Gpsm9oeUZ)发布时间20180711的倒写。值得一提的是，在回声测试之中同样也有一场非常有意思的解谜活动，预告了可露希尔的登场[^echo-puzzle]。
 
-[^echo-puzzle]: 给博士——一封来自″CLOSURE″的隐秘信件-微博-_GORIE https://weibo.com/ttarticle/p/show?id=2309404301562762634017
+[^echo-puzzle]: [给博士——一封来自″CLOSURE″的隐秘信件-微博-_GORIE](https://weibo.com/ttarticle/p/show?id=2309404301562762634017)
 
 此时再使用正确的用户名与密码登陆只会显示一条消息：
 
@@ -384,7 +386,7 @@ ib ahbyp
 
 然而，似乎并不是所有进入了网站并填写信息的人都收到了包裹（来源请求），鹰角根据什么因素来选择尚不明确。FUTURE攻坚组解出用户名和密码的时间应该比 NGA 上早，然而同样在F组的森空岛动态[^future-skd-msg]下，有人回复证实只有一人收到了包裹。表明鹰角并不是单纯的按照进入网站的顺序发包裹的。
 
-[^future-skd-msg]: 森空岛 https://www.skland.com/article?id=1917285
+[^future-skd-msg]: [邮件-森空岛-FUTURE攻坚组](https://www.skland.com/article?id=1917285)
 
 鹰角一共发出了多少份包裹同样无法完全统计，根据后文中拼接Code49的部分共有14种不同的卡片可以得知，鹰角发出的包裹总数一定在14份以上。根据文档中收录的图片猜测，鹰角可能每种卡片发2个左右，也就是大概有28～30人左右收到了鹰角的包裹。（需要更多信息，希望能有收到的人补充）
 
@@ -406,9 +408,8 @@ ib ahbyp
     录音转录的文字/数字内容并非官方提供，仅供参考。  
     比如一开始大家基本都认为第二段中的人叫“洛”，但根据后来的内容[^lu]我们知道实际上应该是“陆”。区位码可能的朗读错误会在后文说明。
 
-[^lu]: 最早出现是在[集成回顾「潮起潮又起」](https://www.bilibili.com/opus/1035234985480552470) 中，藏品“养育者基因种”中提到：`陆对这一模型很有信心`
-  后来在15-8行动前提到：`[name="预言家"]（未知语言）对了，陆发来了讯息，深蓝之树也难得有了突破。很快她又可以来看我们了。
-`
+[^lu]: 最早出现是在[集成回顾「潮起潮又起」](https://www.bilibili.com/opus/1035234985480552470) 中，藏品“养育者基因种”中提到：`陆对这一模型很有信心`  
+  后来在15-8行动前提到：`[name="预言家"]（未知语言）对了，陆发来了讯息，深蓝之树也难得有了突破。很快她又可以来看我们了。`
 
 ---
 The Custodian  
@@ -469,7 +470,8 @@ TT
 
 ![](../img/纸片/1.2-.jpeg)
 
->纸片照片来自[这里](https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw)，[本仓库](https://github.com/Leo-455/Arknights-PV4-ARG-Docs/tree/master/docs/img/纸片)中仅包含部分较为清晰的14张。文件名命名规则：.1的是黑底 .2的是白底；+为诗词面 -论文面   
+>纸片照片来自[这里](https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw)，[本仓库](https://github.com/Leo-455/Arknights-PV4-ARG-Docs/tree/master/docs/img/纸片)中仅包含部分较为清晰的14张。  
+文件名命名规则：.1的是黑底 .2的是白底；+为诗词面 -论文面   
 >黑底、白底指的是 Code49 码的背景。  
 
 其中一面上印有一段巴勃罗·聂鲁达西班牙语诗句，黑底为单行的版本，白底则是多行的版本：
@@ -524,7 +526,7 @@ la noche arrolladora, el universo.
 
 ![](../img/lynchpin译文.jpg)
 
-[^team-future-report#2]: PV4第二阶段解谜中期报告#1-森空岛-FUTURE攻坚组 https://www.skland.com/article?id=1943793
+[^team-future-report#2]: [PV4第二阶段解谜中期报告#1-森空岛-FUTURE攻坚组](https://www.skland.com/article?id=1943793)
 
 卡片上同样没有明显的荧光标记内容。[^mark]  
 [^mark]: NGA解谜楼 [#4983](https://ngabbs.com/read.php?tid=40003975&page=250#4983)   [#5126](https://ngabbs.com/read.php?tid=40003975&page=257#5126)
@@ -564,7 +566,7 @@ la noche arrolladora, el universo.
 
 > 本章参考资料[^uss-49] [^barcode-book]
 
-[^uss-49]: USS-49 https://www.expresscorp.com/wp-content/uploads/2023/02/USS-49.pdf
+[^uss-49]: [USS-49](https://www.expresscorp.com/wp-content/uploads/2023/02/USS-49.pdf)
 
 [^barcode-book]: 条形码技术应用-李金哲，朱俊英编著-辽宁科学技术出版社，1991. （[资源网盘](https://github.com/Leo-455/Arknights-PV4-ARG-Docs/blob/master/README.md#资源网盘)里有PDF）
 
@@ -573,7 +575,7 @@ la noche arrolladora, el universo.
 >Code49 示意图[^Barcode]  
 ![](../img/Code_49_wikipedia.png)
 
-[^Barcode]: Barcode-wikipedia https://en.wikipedia.org/wiki/Barcode
+[^Barcode]: [Barcode-wikipedia](https://en.wikipedia.org/wiki/Barcode)
 
 在Code49中，最左边有一个单位长度的竖线加一个单位长度的空白作为起始符，在最右边有4个单位长度的竖线作为终止符。 **行（Row）** 与行之间使用一个单位长度的横线隔开，组成2到8行的条码，在这里共有6行。每行共有18个 **黑条（Bar）** 和17个 **空白（Space）**，共有70个单位长度。在每行中，除去起始符与终止符，每16个单位长度为一个 **词（Word）** ，一行共有4个词。每个词以一个黑条起始，以一个空白结束，每个词中黑条和空白加起来共有8个。每个词中包含两个 **字符（Character）** 。
 
@@ -1306,7 +1308,8 @@ VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是
 - `2024-05-16 09:00` 开始收到包裹
 - `2024-05-16 23:00` 解出 `overcontact binary`
 - `2024-05-17 10:00` 卡片基本到齐
-- `2024-05-18` 进入网站的第二种方式被发现
+- `2024-05-18` 进入`standbyherside`网站的第二种方式被发现
+[^standbyherside-way2]
 - `2024-05-19` FUTURE 攻坚组发布《PV4第二阶段解谜中期报告#1》[^team-future-report#2]
 - `2025-02-14 16:10` 主线任务完成图片被替换
 - `2025-02-14 17:00` 解出问卷网站
