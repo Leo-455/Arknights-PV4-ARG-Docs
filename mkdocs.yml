@@ -61,3 +61,4 @@ extra_javascript:
 plugins:
   - search
   - open-in-new-tab
+  - glightbox

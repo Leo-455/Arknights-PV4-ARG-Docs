@@ -15,8 +15,6 @@
 
 # [**开始阅读**](https://leo-455.github.io/Arknights-PV4-ARG-Docs/) 
 
-推荐使用网页浏览器阅读
-
 # 资源网盘
 包括此仓库文档的PDF版本，PV4视频存档，部分参考资料PDF等
 
