@@ -1,12 +1,17 @@
 site_name: Arknights PV4 解谜解析文档
 site_description: Arknights PV4 解谜解析文档
+repo_url: https://github.com/Leo-455/Arknights-PV4-ARG-Docs
 
 theme:
   name: material
   language: zh
   features:
     - content.footnote.tooltips
+    - navigation.footer
+    - content.code.copy
   logo: logo.png
+  icon:
+    repo: fontawesome/brands/github
   palette:
     # 自动模式的调色板切换
     - media: "(prefers-color-scheme)"
@@ -48,3 +53,7 @@ markdown_extensions:
 extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+plugins:
+  - search
+  - open-in-new-tab
