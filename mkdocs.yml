@@ -9,6 +9,7 @@ theme:
     - content.footnote.tooltips
     - navigation.footer
     - content.code.copy
+    - navigation.top
   logo: logo.png
   icon:
     repo: fontawesome/brands/github
@@ -35,7 +36,10 @@ theme:
 
 nav:
   - README: index.md
-  - 文档: zh_CN/main.md
+  # - 文档: zh_CN/main.md
+  - 第一阶段: zh_CN/stage1.md
+  - 第二阶段: zh_CN/stage2.md
+  - 第三阶段: zh_CN/stage3.md
 
 markdown_extensions:
   - tables
