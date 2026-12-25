@@ -1,0 +1,1281 @@
+<!DOCTYPE html><html lang="zh" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Arknights PV4 解谜解析文档">
+      
+      
+      
+      
+        <link rel="prev" href="../..">
+      
+      
+        <link rel="next" href="../stage2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>第一阶段 - Arknights PV4 解谜解析文档</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="Arknights PV4 解谜解析文档" class="md-header__button md-logo" aria-label="Arknights PV4 解谜解析文档" data-md-component="logo">
+      
+  <img src="../../logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Arknights PV4 解谜解析文档
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              第一阶段
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到明亮模式" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到明亮模式" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到黑暗模式" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到黑暗模式" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到系统偏好" type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="切换到系统偏好" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Arknights PV4 解谜解析文档" class="md-nav__button md-logo" aria-label="Arknights PV4 解谜解析文档" data-md-component="logo">
+      
+  <img src="../../logo.png" alt="logo">
+
+    </a>
+    Arknights PV4 解谜解析文档
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    README
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第一阶段
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第一阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        谜题的入口
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="线索">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索一
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索二
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索三
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索四
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索五
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索六
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索七
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户名与密码
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第三阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        谜题的入口
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="线索">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索一
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索二
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索三
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索四
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索五
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索六
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索七
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户名与密码
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">第一阶段<a class="headerlink" href="#_1" title="Permanent link">¶</a></h1>
+<h2 id="_2">谜题的入口<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
+<p>2024年4月27日，明日方舟发布了<a href="https://www.bilibili.com/video/BV1VC411H78i/">游戏概念宣传PV-4</a>，由于有在PV中藏解谜的传统，大家立刻开始在视频中寻找蛛丝马迹，一些明显的线索很快就被发现，但谜题的入口仍然未知。</p>
+<p>直到第二天，有人在<a href="https://www.skland.com/article?id=1791684">森空岛版</a>的3:08附近，发现了一些非常暗淡的点状图案。</p>
+<blockquote>
+<p>没有特殊说明，本文档中使用的PV4画面以最清晰的<a href="https://weibo.com/6279793937/ObHllF4sU">微博2K版</a>为准。但由于该版疑似有压制问题导致这里的ITA2码看不清，因此这里使用<a href="https://www.skland.com/article?id=1791684">森空岛版</a>。</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E5%8E%9F%E5%9B%BE-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E5%8E%9F%E5%9B%BE-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg"></a></p>
+<p>截图并提亮后，可以发现这是ITA2码，也叫国际电报码，用于在电传打字机中的打孔纸带上存储信息。两边的大点也就代表着纸带上的孔，而中间的小点则是用于定位和判断纸带的方向。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E5%A4%84%E7%90%86-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E5%A4%84%E7%90%86-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg"></a></p>
+<p>ITA2 码有一共五位，中间用一个 · 隔开。通常来说最低为 1 在右侧，最高位 5 在左侧。也就是说如果竖着读，三个点放在左侧，两个点在右侧：</p>
+<blockquote>
+<p>一些特殊情况下也可能会反过来</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code>543 21
+000·00
+</code></pre></div>
+<p>而横着读的话就是两个点在上面，三个点在下面。</p>
+<p>将点视为 1，空白视为 0，将图像转换为数字：
+</p><div class="highlight"><pre><span></span><code>001·01
+100·00
+000·11
+011·00
+010·01
+110·01
+101·01
+101·00
+000·01
+010·10
+001·01
+001·10
+010·01
+000·01
+</code></pre></div><p></p>
+<p>随后按照方向对照查找表即可解码出文字：<code>standbyherside</code></p>
+<blockquote>
+<p>FS 与 LS 用于在字母与数字符号间切换。在当前我们无法得知使用哪种模式时，可以分别进行尝试。</p>
+</blockquote>
+<p>ITA2 码表：<sup id="fnref:ITA2"><a class="footnote-ref" href="#fn:ITA2">1</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>LSB on Right</th>
+<th>LSB on Left</th>
+<th>ITA2 字母</th>
+<th>ITA2 数字符号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>000·00</td>
+<td>00·000</td>
+<td>Null</td>
+<td>Null</td>
+</tr>
+<tr>
+<td>010·00</td>
+<td>00·010</td>
+<td>Carriage return</td>
+<td>Carriage return</td>
+</tr>
+<tr>
+<td>000·10</td>
+<td>01·000</td>
+<td>Line feed</td>
+<td>Line feed</td>
+</tr>
+<tr>
+<td>001·00</td>
+<td>00·100</td>
+<td>空格</td>
+<td>空格</td>
+</tr>
+<tr>
+<td>101·11</td>
+<td>11·101</td>
+<td>Q</td>
+<td>1</td>
+</tr>
+<tr>
+<td>100·11</td>
+<td>11·001</td>
+<td>W</td>
+<td>2</td>
+</tr>
+<tr>
+<td>000·01</td>
+<td>10·000</td>
+<td>E</td>
+<td>3</td>
+</tr>
+<tr>
+<td>010·10</td>
+<td>01·010</td>
+<td>R</td>
+<td>4</td>
+</tr>
+<tr>
+<td>100·00</td>
+<td>00·001</td>
+<td>T</td>
+<td>5</td>
+</tr>
+<tr>
+<td>101·01</td>
+<td>10·101</td>
+<td>Y</td>
+<td>6</td>
+</tr>
+<tr>
+<td>001·11</td>
+<td>11·100</td>
+<td>U</td>
+<td>7</td>
+</tr>
+<tr>
+<td>001·10</td>
+<td>01·100</td>
+<td>I</td>
+<td>8</td>
+</tr>
+<tr>
+<td>110·00</td>
+<td>00·011</td>
+<td>O</td>
+<td>9</td>
+</tr>
+<tr>
+<td>101·10</td>
+<td>01·101</td>
+<td>P</td>
+<td>0</td>
+</tr>
+<tr>
+<td>000·11</td>
+<td>11·000</td>
+<td>A</td>
+<td>–</td>
+</tr>
+<tr>
+<td>001·01</td>
+<td>10·100</td>
+<td>S</td>
+<td>'</td>
+</tr>
+<tr>
+<td>010·01</td>
+<td>10·010</td>
+<td>D</td>
+<td>WRU? <em>(Who are you?)</em></td>
+</tr>
+<tr>
+<td>011·01</td>
+<td>10·110</td>
+<td>F</td>
+<td>!</td>
+</tr>
+<tr>
+<td>110·10</td>
+<td>01·011</td>
+<td>G</td>
+<td>&amp;</td>
+</tr>
+<tr>
+<td>101·00</td>
+<td>00·101</td>
+<td>H</td>
+<td>£</td>
+</tr>
+<tr>
+<td>010·11</td>
+<td>11·010</td>
+<td>J</td>
+<td>Bell</td>
+</tr>
+<tr>
+<td>011·11</td>
+<td>11·110</td>
+<td>K</td>
+<td>(</td>
+</tr>
+<tr>
+<td>100·10</td>
+<td>01·001</td>
+<td>L</td>
+<td>)</td>
+</tr>
+<tr>
+<td>100·01</td>
+<td>10·001</td>
+<td>Z</td>
+<td>+</td>
+</tr>
+<tr>
+<td>111·01</td>
+<td>10·111</td>
+<td>X</td>
+<td>/</td>
+</tr>
+<tr>
+<td>011·10</td>
+<td>01·110</td>
+<td>C</td>
+<td>:</td>
+</tr>
+<tr>
+<td>111·10</td>
+<td>01·111</td>
+<td>V</td>
+<td>=</td>
+</tr>
+<tr>
+<td>110·01</td>
+<td>10·011</td>
+<td>B</td>
+<td>?</td>
+</tr>
+<tr>
+<td>011·00</td>
+<td>00·110</td>
+<td>N</td>
+<td>,</td>
+</tr>
+<tr>
+<td>111·00</td>
+<td>00·111</td>
+<td>M</td>
+<td>.</td>
+</tr>
+<tr>
+<td>110·11</td>
+<td>11·011</td>
+<td>FS（切换到数字符号）</td>
+<td><em>保留</em></td>
+</tr>
+<tr>
+<td>111·11</td>
+<td>11·111</td>
+<td><em>保留</em></td>
+<td>LS（切换到字母/删除）</td>
+</tr>
+</tbody>
+</table>
+<p>结合点状信息前面的 http:// 提示以及<a href="https://prts.wiki/w/ORACLE_DATABASE/index/pv3#线索01">之前解谜的经验</a>，将这段文字加到明日方舟官网链接的后面，即可进入<a href="https://ak.hypergryph.com/standbyherside/">解谜网站</a>。</p>
+<p>而进入网站的第二种方式<sup id="fnref:standbyherside-way2"><a class="footnote-ref" href="#fn:standbyherside-way2">2</a></sup>在几周后被解出，将视频2:30左右电视机上逐渐消失的黑色方块记录下来，将其叠加之后可以发现，其实这也是相同的ITA2码，只不过把点换成了方块。</p>
+<blockquote>
+<p>叠加后
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A03.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A03.jpg"></a></p>
+<p>叠加+打格
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A04.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A04.jpg"></a></p>
+<p>相同的 ITA2（中间多了空格做分隔）
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A05.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A05.jpg"></a></p>
+</blockquote>
+<p>进入<a href="https://ak.hypergryph.com/standbyherside/">网站</a>后，我们可以看到一个填字谜题，七条提示，以及一个可以用于输入用户名和密码的登陆窗口。</p>
+<p>一开始的字谜如下所示：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png" data-desc-position="bottom"><img alt="" src="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png"></a></p>
+<p>原始页面存档<a href="https://web.archive.org/web/20240428044227/https://ak.hypergryph.com/standbyherside/">见此</a></p>
+<p>但我们现在知道，实际上这时字谜是有误的，因此在当时解出用户名的过程有很多猜测的成分。关于这一点会在后面详细说明，现在我们先来看看这七条线索。</p>
+<h2 id="_3">线索<a class="headerlink" href="#_3" title="Permanent link">¶</a></h2>
+<h3 id="_4">线索一<a class="headerlink" href="#_4" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-1.b8e281.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-1.b8e281.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-1.b8e281.png">原始图片链接</a></p>
+<p>线索1是一张图片，图片的左下角有一段代码，而中心似乎是一个代表恒星的图案。将这段代码抄下来然后进行搜索，就能发现这是<a href="https://en.wikipedia.org/wiki/ALGOL#ALGOL_68_2">ALGOL语言打印Hello World的方式</a>，而这里的World被替换成了<a href="https://prts.wiki/w/阿米娅#模组">DWDB-221E</a>，“文明的存续”的项目编号。而且单词的长度正好与格子的长度一致，因此，我们可以将Algol填入其中。</p>
+<p>经过进一步的搜索，我们可以发现Algol不仅是一种计算机语言的名称，还是<a href="https://zh.wikipedia.org/wiki/大陵五">大陵五</a>的英文名。另外，在24年7月，这张图片还出现在了萨卡兹肉鸽的网页背景图中，而且与最终的图片有些区别。</p>
+<blockquote>
+<p>将线索与背景图叠加后：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/bg-bottom.376679%EF%BC%88%E5%8F%A0%E5%8A%A0%EF%BC%89.jpg" data-desc-position="bottom"><img alt="" src="../../img/bg-bottom.376679%EF%BC%88%E5%8F%A0%E5%8A%A0%EF%BC%89.jpg"></a></p>
+</blockquote>
+<p>按照<a href="https://weibo.com/2103451920/On4PFhObE">画师在微博上的说法</a>，可能使用的是这张图的早期版本。</p>
+<h3 id="_5">线索二<a class="headerlink" href="#_5" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-2.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-2.png"></a></p>
+<p>“the spine”，意思是脊髓、脊柱。而下面显然指的是视频中的一个时间点，因此我们回到视频中寻找。需要注意的是，这个时间点是B站版的时间，由于多了个片头，所以实际上是在微博版视频的1:53左右。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20250930_230334.948.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20250930_230334.948.jpg"></a></p>
+<p>在视频的左下角可以很明显的看到一处坐标：
+</p><div class="highlight"><pre><span></span><code>09h 27m 35.2433s
+-08° 39′ 30.969
+</code></pre></div>
+从格式可以看出这是天球坐标。<p></p>
+<details class="abstract">
+<summary>这里有一个关于天球与赤道坐标系的简单介绍：</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E8%B5%A4%E9%81%93%E5%9D%90%E6%A0%87%E7%B3%BB-%E7%A4%BA%E6%84%8F%E5%9B%BE.png" data-desc-position="bottom"><img alt="" src="../../img/%E8%B5%A4%E9%81%93%E5%9D%90%E6%A0%87%E7%B3%BB-%E7%A4%BA%E6%84%8F%E5%9B%BE.png"></a>
+<sup id="fnref:Equatorial-coordinate-system"><a class="footnote-ref" href="#fn:Equatorial-coordinate-system">3</a></sup></p>
+<p>与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。</p>
+<p>我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。</p>
+</details>
+<p>将坐标输入到 <a href="https://stellarium.org/zh_CN/">Stellarium</a> 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。</p>
+<h3 id="_6">线索三<a class="headerlink" href="#_6" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-3.640b28.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-3.640b28.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-3.640b28.png">原始图片链接</a></p>
+<p>提亮后可以看到一些用分号隔开的数字。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint-3.640b28-light.jpg" data-desc-position="bottom"><img alt="" src="../../img/hint-3.640b28-light.jpg"></a></p>
+<p>这种方式很容易让人联想到 <a href="">ASCII</a>，解码结果如下：
+</p><div class="highlight"><pre><span></span><code>49;48;48;48;48;48;66;67 -&gt; 100000BC
+50;48;50;48 -&gt; 2020
+110;101;119;32;98;114;97;110;99;104 -&gt; new branch
+</code></pre></div><p></p>
+<p>将图片和文字一起搜索就可以找到这篇叫<a href="https://www.researchgate.net/publication/348739456_Why_are_there_Seven_Sisters">“Why are there Seven Sisters?"</a>的文章，在文章中的图4可以找到线索三的原图。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/2101.09170-%E5%9B%BE%E7%89%87-5.jpg" data-desc-position="bottom"><img alt="" src="../../img/2101.09170-%E5%9B%BE%E7%89%87-5.jpg"></a></p>
+<p>通过阅读注释我们可以知道这张图片是作者模拟的昴宿七和昴宿增十二在公元前10万年和2020年在人眼中的视觉外观。这两颗恒星位于一个非常著名的星团内，即昴宿星团，也叫七姐妹星团。大部分视力正常的人仅可以裸眼看到昴星团中的六颗亮星：</p>
+<blockquote>
+<p>昴宿一、昴宿二、昴宿四、昴宿五、昴宿六、昴宿七<br>
+昴宿增十二肉眼通常不可见</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E6%98%B4%E6%98%9F%E5%9B%AD-7.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E6%98%B4%E6%98%9F%E5%9B%AD-7.jpg"></a></p>
+<p>然而，在世界上的许多文化中都有着一个关于昴星团“七姐妹”的传说，这篇文章的作者提出了一种可能的解释。星团中的恒星并不是静止的，而是在缓慢运动的。在公元前10万年昴宿七和昴宿增十二的视距离有8.4角分，可以被裸眼分辨。回到线索中，很明显，图片下面的<code>After 100000 yrs,they would not be able to tell you from me.</code>就是指的这件事。</p>
+<p>到现在，我们已经知道了这两颗恒星的名字，由于题目上有7个空格，因此这里应该填入<code>pleione</code>。</p>
+<p>然而线索中还有一个<code>new branch</code>没用到。经过寻找，在<a href="https://www.bilibili.com/video/BV1J1421R76R/?t=149">《明日方舟》五周年庆典活动宣传PV</a>中缪尔赛思皮肤新枝的右上角可以找到一些<a href="https://prts.wiki/w/泰拉文字#萨卡兹古文字">萨卡兹文字</a>（升变文字）：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/new%20branch.png" data-desc-position="bottom"><img alt="" src="../../img/new%20branch.png"></a></p>
+<p>与明日方舟中出现的其他文字类似，萨卡兹文是对拉丁字母和阿拉伯数字的单表替换。换句话说，这些文字实际上都是一种字体，且不区分大小写。因此我们只需要按照对照表就可以将其写成原本语言的形式，唯一需要注意的是这些文字有时会被倒置或者翻转过来书写。于是，我们就可以将上面这段文字写成<code>ib ahbyp</code>。</p>
+<blockquote>
+<p>萨卡兹文字对照表<sup id="fnref:terra-language"><a class="footnote-ref" href="#fn:terra-language">4</a></sup></p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%96%87%E5%AD%97%E8%A1%A8.png" data-desc-position="bottom"><img alt="" src="../../img/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%96%87%E5%AD%97%E8%A1%A8.png"></a></p>
+<blockquote>
+<p>在集成战略 水月与深蓝之树、探索者的银凇止境中出现的文字的字体可从集成战略的主题网站中抓包得到。但目前为止鹰角网络没有在网站中使用过萨卡兹文的字体，完整的文字在终末地en测试后被解出，<a href="https://github.com/lhclbt/Endfield_Font">字体项目</a>也是由玩家自制，并非官方版本。文字具体的考据内容可以在<a href="https://bbs.nga.cn/read.php?tid=39014251&amp;rand=85">这里</a>找到。</p>
+<p>萨卡兹文字与萨卡兹语是不同的，注意区分。上文中的“原本语言”可能是英语、拉丁语、萨卡兹语或其他可能的语言。</p>
+</blockquote>
+<p>原文的右上角还有一个盲文，表示的是数字7或者字母g。<sup id="fnref:Braille"><a class="footnote-ref" href="#fn:Braille">5</a></sup>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%9B%B2%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E7%9B%B2%E6%96%87.png"></a></p>
+<p>同样，谜面中的这些符号也是盲文。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png" data-desc-position="bottom"><img alt="" src="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png"></a></p>
+<blockquote>
+<p>与上文的ITA2码类似，盲文在表示字母或数字时需要一个换档码在字母模式与数字模式间切换。然而这里只有一个盲文，我们无法直接得知表示的是哪个。</p>
+</blockquote>
+<p>所以线索里的盲文到底代表7还是g呢？表示的是字母g的话似乎并没有什么特殊的地方，但如果表示的是数字7的话，这种一段乱码加一个数字的形式可以让我们联想到一种经典的古典密码：<a href="https://zh.wikipedia.org/wiki/凱撒密碼">凯撒密码</a>。凯撒密码将明文中的所有字母都在字母表上向后（或向前）按照一个固定数目进行偏移后替换形成密文，我们尝试将这些字母在字母表上+7或-7，分别得到两串字符：
+</p><div class="highlight"><pre><span></span><code>ib ahbyp
++7 pi hoifw
+-7 bu tauri
+</code></pre></div>
+搜索后可知后者是<a href="https://en.wikipedia.org/wiki/Pleione_(star)">昴宿增十二</a>的变星名称。因此我们可以进一步确定线索3的答案。<p></p>
+<h3 id="_7">线索四<a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-4.fcd1aa.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-4.fcd1aa.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-4.fcd1aa.png">原始图片链接</a></p>
+<p>将盒子侧面的数字<code>7243 8 29194 2 1</code>抄下来进行搜索，可以发现这是Blur乐队专辑Parklife的编号，专辑中共有16首歌曲。我们发现，之前几条线索的答案都是恒星，而这张专辑中恰好有一首名叫 <a href="https://163cn.tv/Mu0LyXy">Far out</a> 的歌中提到了许多星星。根据线索3的答案我们可以知道线索4的第二位应该是n，歌词中的 Antares 心宿二正好符合条件。</p>
+<p>但是图片周围还有一些数字没有用到，在F组之后在他们的谜题梳理<sup id="fnref:team-future-report#1"><a class="footnote-ref" href="#fn:team-future-report#1">9</a></sup>中给出了一个解释。找到该专辑的封底，将线索中带有数字16的箭头对准专辑中的第十六首歌，左边的箭头指向的就是第八首Far out：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/parklife_%E5%B0%81%E5%BA%95%E5%8F%A0%E5%8A%A0_3.17.1.png" data-desc-position="bottom"><img alt="" src="../../img/parklife_%E5%B0%81%E5%BA%95%E5%8F%A0%E5%8A%A0_3.17.1.png"></a></p>
+<p>而将图片左边的71/89视为16进制，将其转换为10进制后为113/137。因为在<a href="https://youtu.be/DTd5j6S337s?si=DLlYCh-kFGzYefnR&amp;t=73">YouTube电脑版</a>上这首歌总长为1:37，左侧的数字提示我们应该到1:13附近寻找答案。正好是我们上面找到的Antares附近。</p>
+<h3 id="_8">线索五<a class="headerlink" href="#_8" title="Permanent link">¶</a></h3>
+<p>线索五是一段<a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/audios/hint-5.8891a7.mp3">音频</a>。</p>
+<p>经过对比，与PV4 2:04附近的音频类似。逐帧查看这段视频，可以发现左下角的电视机上闪过一个红三角：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010014.857.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010014.857.jpg"></a></p>
+<p>这个电视机以及红三角的形式可以让我们联想到 YouTube 的标志。</p>
+<p>随后有一串字符<code>UC0jG8cS7Azclc9CyclG3iZg</code>出现了两帧：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010027.574.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010027.574.jpg"></a></p>
+<p>将字符串抄写下来在 YouTube 上进行搜索，可以找到这个名叫 <code>DM01Luk</code> 的频道，频道于2024年4月26日注册，只上传过一条<a href="https://youtube.com/shorts/p2Aw_H-tYBU?si=HCRyY-K79n640elt">视频</a>（搬运视频<a href="https://www.bilibili.com/video/BV1v7421f7HE/">见此</a>），在视频中的皮划艇上我们可以看到答案：CAPELLA，五车二。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Capella.jpg" data-desc-position="bottom"><img alt="" src="../../img/Capella.jpg"></a></p>
+<p>另外，网站中不断出现的这个小标志也是我们上文提到过的萨卡兹文字的D和M，右下角写着一个01。即频道名 <code>DM01Luk</code> 中的 DM01。</p>
+<blockquote>
+<p><code>deco.e59de0.png</code><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/deco.e59de0.png" data-desc-position="bottom"><img alt="" src="../../img/deco.e59de0.png"></a><br>
+<a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png">原始图片链接</a></p>
+</blockquote>
+<h3 id="_9">线索六<a class="headerlink" href="#_9" title="Permanent link">¶</a></h3>
+<p>根据线索6的格式可以看出这是HTML码，实际上这部分的HTML码与ASCII相同，按照前文的方法可以解出<a href="https://prts.wiki/w/CHAR#?_s=GG01">GG01</a>，推进之王的干员编号。回到PV中，在 1:57 附近推进之王的背影这里，闪过了一帧画面，画面最底部有一条横线，右下角写着 Ecliptic，即我们前面提到过的黄道。
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_135251.708.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_135251.708.jpg"></a></p>
+<p>画面中心有8个点，其中一个位于黄道上的点被标了出来：</p>
+<blockquote>
+<p>连线后
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%8B%AE%E5%AD%90%E5%BA%A7.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E7%8B%AE%E5%AD%90%E5%BA%A7.jpg"></a></p>
+</blockquote>
+<p>顺着黄道寻找，我们可以找到这颗位于狮子座的恒星，即轩辕十四，Regulus</p>
+<h3 id="_10">线索七<a class="headerlink" href="#_10" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-7.154c9a.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-7.154c9a.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-7.154c9a.png">原始图片链接</a></p>
+<p>左上角可见索书号<code>SCI QB 6 .B7215 1993 v.2</code>在谷歌图书上搜索即可找到<a href="https://www.google.com.hk/books/edition/Bonner_Durchmusterung/13TvAAAAMAAJ?hl=zh-CN&amp;gbpv=1&amp;dq=SCI+QB+6+.B7215+1993+v.2&amp;pg=PP1&amp;printsec=frontcover">这本书</a>。</p>
+<p>根据介绍我们可以发现这是由NASA修正后的波恩星表。线索中被高亮的这颗恒星位于第185页，左上角的+16代表这页星表为赤纬+16°到+17°之间的恒星，被高亮恒星前的1223为序号，即这颗恒星是位于赤纬+16°到+17°之间按照赤经从小到大排序的第1223颗恒星。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/BD%20p185.jpg" data-desc-position="bottom"><img alt="" src="../../img/BD%20p185.jpg"></a></p>
+<p>其波恩星表格式为<code>BD+16 1223</code> 这里的BD就代表波恩星表。</p>
+<p>随后我们可以直接搜索，也可以使用 <a href="http://simbad.cds.unistra.fr/simbad/sim-basic?Ident=BD%2B16+1223&amp;submit=SIMBAD+search">SIMBAD</a> 数据库查询。可得到答案为：gam(γ) Gem(Gemini) 即双子座γ星/井宿三，Alhena</p>
+<h2 id="_11">用户名与密码<a class="headerlink" href="#_11" title="Permanent link">¶</a></h2>
+<p>到现在，我们已经解出了全部的七条线索，可以将答案填写到表格中了：
+</p><div class="highlight"><pre><span></span><code>1: Algol
+2: Alphard
+3: Pleione
+4: Antares
+5: Capella
+6: Regulus
+7: Alhena
+</code></pre></div>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg"></a><p></p>
+<p>但如果你还记得，此时的题目还是错误的，按照当前的题目解出的<code>NUCARO</code>不是正确的答案。</p>
+<p>但好在很快有人猜到了用户名是<code>elcaro</code>，<code>oracle</code>的倒写。</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>这个输用户名的地方如果单独填用户名，密码留空的话会都提示错误，必须两个都填上（随便填一个密码）才能正确显示用户名正确与否。<br>
+（密码也是一样）</p>
+</div>
+<p>通过对比<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar">国际服</a>与<a href="https://github.com/Kengxxiao/ArknightsGameData">国服</a>的剧情文本，可以确认<code>Oracle</code>为<code>预言家</code>的英文翻译。</p>
+<blockquote>
+<p>通过对比<a href="https://www.bilibili.com/video/BV1ph4y1i7Ua/">《明日方舟：终末地》技术测试PV</a>中英文版本02:50的字幕可得到同样的结果  <br>
+“管理员？预言家？还是干脆叫你博士？”<br>
+“Endministrator? Oracle? Perhaps i can just call you ...the Doctor?”</p>
+</blockquote>
+<p>有了用户名，那密码怎么办呢？就在大家为了密码绞尽脑汁的时候，NGA上的一个用户突然发出了密码。<br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-10-20%20225649.png" data-desc-position="bottom"><img alt="" src="../../img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-10-20%20225649.png"></a><sup id="fnref:stage1password"><a class="footnote-ref" href="#fn:stage1password">6</a></sup></p>
+<blockquote>
+<p>光速销号</p>
+<p>至今我们也不知道发密码的人是谁。另外，在F组的一条<a href="https://www.skland.com/article?id=1917285">森空岛动态</a>下，有人回复“密码不是我们（FUTURE攻坚组）发的”。<sup id="fnref:future-skd-msg"><a class="footnote-ref" href="#fn:future-skd-msg">11</a></sup>  </p>
+</blockquote>
+<p>大家在惊讶和不解之余发现这个密码竟然真的可以登陆进网站，登录后会提示WELCOME BACK，前几位进入网站的用户可以登陆游戏账号并填写收货地址，填写成功后会显示“你的订单已被接收，正在处理中”此外，网站上的磁带图片的右上角经过处理可以勉强辨认出一些文字：</p>
+<p><sup id="fnref:be_aware_of_lynchpin"><a class="footnote-ref" href="#fn:be_aware_of_lynchpin">7</a></sup>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%A3%81%E5%B8%A6%E5%9B%BE%E7%89%87%E5%A4%84%E7%90%86.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E7%A3%81%E5%B8%A6%E5%9B%BE%E7%89%87%E5%A4%84%E7%90%86.jpg"></a></p>
+<p>不久之后网站进行了更新，首先对字谜进行了修改：</p>
+<blockquote>
+<p>修改前字谜
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg"></a></p>
+<p>修改后字谜
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%BF%AE%E6%94%B9%E5%90%8E%E5%AD%97%E8%B0%9C.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E4%BF%AE%E6%94%B9%E5%90%8E%E5%AD%97%E8%B0%9C.jpg"></a></p>
+</blockquote>
+<p>可以发现对密码中的第1、2位答案的位置进行了修改。修改后的字谜可以解出正确的用户名<code>ELCARO</code></p>
+<p>此外，登陆界面多出来了一行“忘记密码”选项，点击后会提示“如何判断一颗星星是在靠近还是远离我”：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81%E6%8F%90%E7%A4%BA.png" data-desc-position="bottom"><img alt="" src="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81%E6%8F%90%E7%A4%BA.png"></a></p>
+<blockquote>
+<p>网站刚更新时这个弹窗的样式有些问题，导致文字会被挤到左边。<sup id="fnref:forget-password"><a class="footnote-ref" href="#fn:forget-password">8</a></sup><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg" data-desc-position="bottom"><img alt="" src="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg"></a></p>
+</blockquote>
+<p>大家很快就想到了红移与蓝移，即多普勒效应，但一直没有搞清楚密码是如何得出的。不久之后，F组发布谜题梳理，给出了他们解出密码的过程。<sup id="fnref2:team-future-report#1"><a class="footnote-ref" href="#fn:team-future-report#1">9</a></sup></p>
+<p>将PV4 1:43处的光点视为摩尔斯电码，蓝色光点为分割符，将红光与白光分别视作点和划，可以解码出<code>66253657</code>或<code>11708102</code>：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_163726.041.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_163726.041.jpg"></a></p>
+<blockquote>
+<p>按照莫尔斯电码解码
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E5%AF%86%E7%A0%812.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E5%AF%86%E7%A0%812.jpg"></a></p>
+</blockquote>
+<p>经过尝试，后者是正确的密码，即明日方舟<a href="https://weibo.com/6279793937/Gpsm9oeUZ">回声测试微博</a>发布时间20180711的倒写。值得一提的是，在回声测试之中同样也有一场非常有意思的解谜活动，预告了可露希尔的登场<sup id="fnref:echo-puzzle"><a class="footnote-ref" href="#fn:echo-puzzle">10</a></sup>。</p>
+<p>此时再使用正确的用户名与密码登陆只会显示一条消息：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E7%99%BB%E9%99%86%E6%8F%90%E7%A4%BA.png" data-desc-position="bottom"><img alt="" src="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E7%99%BB%E9%99%86%E6%8F%90%E7%A4%BA.png"></a></p>
+<p>意为：
+</p><div class="highlight"><pre><span></span><code>正确，
+但你并没有将它们全部找出来，你是猜的
+伤心 :-(
+</code></pre></div><p></p>
+<div class="footnote">
+<hr>
+<ol>
+<li id="fn:ITA2">
+<p><a href="https://en.wikipedia.org/wiki/Baudot_code#ITA2">Baudot code-wikipedia</a>&nbsp;<a class="footnote-backref" href="#fnref:ITA2" title="Jump back to footnote 1 in the text">↩</a></p>
+</li>
+<li id="fn:standbyherside-way2">
+<p><a href="https://www.skland.com/article?id=1944750">交叉验证已确认-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:standbyherside-way2" title="Jump back to footnote 2 in the text">↩</a></p>
+</li>
+<li id="fn:Equatorial-coordinate-system">
+<p><a href="https://en.wikipedia.org/wiki/Equatorial_coordinate_system">Equatorial coordinate system-wikipedia</a>&nbsp;<a class="footnote-backref" href="#fnref:Equatorial-coordinate-system" title="Jump back to footnote 3 in the text">↩</a></p>
+</li>
+<li id="fn:terra-language">
+<p><a href="https://prts.wiki/w/泰拉文字">泰拉文字-PRTSwiki</a>&nbsp;<a class="footnote-backref" href="#fnref:terra-language" title="Jump back to footnote 4 in the text">↩</a></p>
+</li>
+<li id="fn:Braille">
+<p><a href="https://zh.wikipedia.org/wiki/盲文">盲文-维基百科</a>&nbsp;<a class="footnote-backref" href="#fnref:Braille" title="Jump back to footnote 5 in the text">↩</a></p>
+</li>
+<li id="fn:stage1password">
+<p>NGA 解谜主贴<a href="https://ngabbs.com/read.php?tid=40003975&amp;page=19#363">#363</a>&nbsp;<a class="footnote-backref" href="#fnref:stage1password" title="Jump back to footnote 6 in the text">↩</a></p>
+</li>
+<li id="fn:be_aware_of_lynchpin">
+<p>图片来自 NGA 解谜主贴<a href="https://ngabbs.com/read.php?tid=40003975&amp;page=31#612">#612</a>&nbsp;<a class="footnote-backref" href="#fnref:be_aware_of_lynchpin" title="Jump back to footnote 7 in the text">↩</a></p>
+</li>
+<li id="fn:forget-password">
+<p>图片来自 NGA 解谜主贴<a href="https://ngabbs.com/read.php?tid=40003975&amp;page=39#767">#767</a>&nbsp;<a class="footnote-backref" href="#fnref:forget-password" title="Jump back to footnote 8 in the text">↩</a></p>
+</li>
+<li id="fn:team-future-report#1">
+<p><a href="https://www.skland.com/article?id=1826960">明日方舟五周年PV-4谜题梳理-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:team-future-report#1" title="Jump back to footnote 9 in the text">↩</a><a class="footnote-backref" href="#fnref2:team-future-report#1" title="Jump back to footnote 9 in the text">↩</a></p>
+</li>
+<li id="fn:echo-puzzle">
+<p><a href="https://weibo.com/ttarticle/p/show?id=2309404301562762634017">给博士——一封来自″CLOSURE″的隐秘信件-微博-_GORIE</a>&nbsp;<a class="footnote-backref" href="#fnref:echo-puzzle" title="Jump back to footnote 10 in the text">↩</a></p>
+</li>
+<li id="fn:future-skd-msg">
+<p><a href="https://www.skland.com/article?id=1917285">邮件-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:future-skd-msg" title="Jump back to footnote 11 in the text">↩</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚">
+        
+          
+          <a href="../.." class="md-footer__link md-footer__link--prev" aria-label="上一页: README">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                README
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../stage2/" class="md-footer__link md-footer__link--next" aria-label="下一页: 第二阶段">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                第二阶段
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.footnote.tooltips", "navigation.footer", "content.code.copy", "navigation.top"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../../js/open_in_new_tab.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

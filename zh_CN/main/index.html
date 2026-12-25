@@ -1,0 +1,2405 @@
+<!DOCTYPE html><html lang="zh" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Arknights PV4 解谜解析文档">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>明日方舟 PV4 解谜文档 - Arknights PV4 解谜解析文档</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#pv4" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="Arknights PV4 解谜解析文档" class="md-header__button md-logo" aria-label="Arknights PV4 解谜解析文档" data-md-component="logo">
+      
+  <img src="../../logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Arknights PV4 解谜解析文档
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              明日方舟 PV4 解谜文档
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到明亮模式" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到明亮模式" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到黑暗模式" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到黑暗模式" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到系统偏好" type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="切换到系统偏好" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Arknights PV4 解谜解析文档" class="md-nav__button md-logo" aria-label="Arknights PV4 解谜解析文档" data-md-component="logo">
+      
+  <img src="../../logo.png" alt="logo">
+
+    </a>
+    Arknights PV4 解谜解析文档
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    README
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第一阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第三阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        谜题的入口
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="线索">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索一
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索二
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索三
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索四
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索五
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索六
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        线索七
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用户名与密码
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        包裹
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="包裹">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        彩蛋
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        磁带
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        纸片
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lynchpin-网站" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lynchpin 网站
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code49" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code49
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Code49">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#手动解码" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手动解码
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其他起始模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#使用程序解码" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        使用程序解码
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        迷茫与等待
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bymyside" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        bymyside
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        网页测试
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="网页测试">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#日服" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        日服
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        国际服
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        韩服
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        分支剧情
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="分支剧情">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#结果为白的剧情" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结果为白（分支01）的剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#结果为蓝的剧情" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结果为蓝（分支02）的剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其它服务器分支剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结尾
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        推荐阅读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#时间线" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        时间线
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其它
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="其它">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一阶段中的恒星
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lynchpin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lynchpin 网页的循环
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="pv4">明日方舟 PV4 解谜文档<a class="headerlink" href="#pv4" title="Permanent link">¶</a></h1>
+<div class="toc">
+<ul>
+<li><a href="#pv4">明日方舟 PV4 解谜文档</a><ul>
+<li><a href="#_1">谜题的入口</a></li>
+<li><a href="#_2">线索</a><ul>
+<li><a href="#_3">线索一</a></li>
+<li><a href="#_4">线索二</a></li>
+<li><a href="#_5">线索三</a></li>
+<li><a href="#_6">线索四</a></li>
+<li><a href="#_7">线索五</a></li>
+<li><a href="#_8">线索六</a></li>
+<li><a href="#_9">线索七</a></li>
+</ul>
+</li>
+<li><a href="#_10">用户名与密码</a></li>
+<li><a href="#_11">包裹</a><ul>
+<li><a href="#_12">彩蛋</a></li>
+<li><a href="#_13">磁带</a></li>
+<li><a href="#_14">纸片</a></li>
+</ul>
+</li>
+<li><a href="#lynchpin-网站">Lynchpin 网站</a></li>
+<li><a href="#code49">Code49</a><ul>
+<li><a href="#手动解码">手动解码</a></li>
+<li><a href="#_15">其他起始模式</a></li>
+<li><a href="#使用程序解码">使用程序解码</a></li>
+</ul>
+</li>
+<li><a href="#_16">迷茫与等待</a></li>
+<li><a href="#bymyside">bymyside</a></li>
+<li><a href="#_17">网页测试</a><ul>
+<li><a href="#日服">日服</a></li>
+<li><a href="#_18">国际服</a></li>
+<li><a href="#_19">韩服</a></li>
+</ul>
+</li>
+<li><a href="#_20">分支剧情</a><ul>
+<li><a href="#结果为白的剧情">结果为白（分支01）的剧情</a></li>
+<li><a href="#结果为蓝的剧情">结果为蓝（分支02）的剧情</a></li>
+<li><a href="#_21">其它服务器分支剧情</a></li>
+</ul>
+</li>
+<li><a href="#_22">结尾</a></li>
+<li><a href="#_23">推荐阅读</a></li>
+<li><a href="#时间线">时间线</a></li>
+<li><a href="#_24">其它</a><ul>
+<li><a href="#_25">一阶段中的恒星</a></li>
+<li><a href="#lynchpin">Lynchpin 网页的循环</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<h2 id="_1">谜题的入口<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
+<p>2024年4月27日，明日方舟发布了<a href="https://www.bilibili.com/video/BV1VC411H78i/">游戏概念宣传PV-4</a>，由于有在PV中藏解谜的传统，大家立刻开始在视频中寻找蛛丝马迹，一些明显的线索很快就被发现，但谜题的入口仍然未知。</p>
+<p>直到第二天，有人在<a href="https://www.skland.com/article?id=1791684">森空岛版</a>的3:08附近，发现了一些非常暗淡的点状图案。</p>
+<blockquote>
+<p>没有特殊说明，本文档中使用的PV4画面以最清晰的<a href="https://weibo.com/6279793937/ObHllF4sU">微博2K版</a>为准。但由于该版疑似有压制问题导致这里的ITA2码看不清，因此这里使用<a href="https://www.skland.com/article?id=1791684">森空岛版</a>。</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E5%8E%9F%E5%9B%BE-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E5%8E%9F%E5%9B%BE-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg"></a></p>
+<p>截图并提亮后，可以发现这是ITA2码，也叫国际电报码，用于在电传打字机中的打孔纸带上存储信息。两边的大点也就代表着纸带上的孔，而中间的小点则是用于定位和判断纸带的方向。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E5%A4%84%E7%90%86-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E5%A4%84%E7%90%86-%E3%80%8A%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E3%80%8B%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E5%AE%A3%E4%BC%A0PV-4%20-%20%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20-%20%E6%A3%AE%E7%A9%BA%E5%B2%9B.ts_20250417_231409.663.jpg"></a></p>
+<p>ITA2 码有一共五位，中间用一个 · 隔开。通常来说最低为 1 在右侧，最高位 5 在左侧。也就是说如果竖着读，三个点放在左侧，两个点在右侧：</p>
+<blockquote>
+<p>一些特殊情况下也可能会反过来</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code>543 21
+000·00
+</code></pre></div>
+<p>而横着读的话就是两个点在上面，三个点在下面。</p>
+<p>将点视为 1，空白视为 0，将图像转换为数字：
+</p><div class="highlight"><pre><span></span><code>001·01
+100·00
+000·11
+011·00
+010·01
+110·01
+101·01
+101·00
+000·01
+010·10
+001·01
+001·10
+010·01
+000·01
+</code></pre></div><p></p>
+<p>随后按照方向对照查找表即可解码出文字：<code>standbyherside</code></p>
+<blockquote>
+<p>FS 与 LS 用于在字母与数字符号间切换。在当前我们无法得知使用哪种模式时，可以分别进行尝试。</p>
+</blockquote>
+<p>ITA2 码表：<sup id="fnref:ITA2"><a class="footnote-ref" href="#fn:ITA2">1</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>LSB on Right</th>
+<th>LSB on Left</th>
+<th>ITA2 字母</th>
+<th>ITA2 数字符号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>000·00</td>
+<td>00·000</td>
+<td>Null</td>
+<td>Null</td>
+</tr>
+<tr>
+<td>010·00</td>
+<td>00·010</td>
+<td>Carriage return</td>
+<td>Carriage return</td>
+</tr>
+<tr>
+<td>000·10</td>
+<td>01·000</td>
+<td>Line feed</td>
+<td>Line feed</td>
+</tr>
+<tr>
+<td>001·00</td>
+<td>00·100</td>
+<td>空格</td>
+<td>空格</td>
+</tr>
+<tr>
+<td>101·11</td>
+<td>11·101</td>
+<td>Q</td>
+<td>1</td>
+</tr>
+<tr>
+<td>100·11</td>
+<td>11·001</td>
+<td>W</td>
+<td>2</td>
+</tr>
+<tr>
+<td>000·01</td>
+<td>10·000</td>
+<td>E</td>
+<td>3</td>
+</tr>
+<tr>
+<td>010·10</td>
+<td>01·010</td>
+<td>R</td>
+<td>4</td>
+</tr>
+<tr>
+<td>100·00</td>
+<td>00·001</td>
+<td>T</td>
+<td>5</td>
+</tr>
+<tr>
+<td>101·01</td>
+<td>10·101</td>
+<td>Y</td>
+<td>6</td>
+</tr>
+<tr>
+<td>001·11</td>
+<td>11·100</td>
+<td>U</td>
+<td>7</td>
+</tr>
+<tr>
+<td>001·10</td>
+<td>01·100</td>
+<td>I</td>
+<td>8</td>
+</tr>
+<tr>
+<td>110·00</td>
+<td>00·011</td>
+<td>O</td>
+<td>9</td>
+</tr>
+<tr>
+<td>101·10</td>
+<td>01·101</td>
+<td>P</td>
+<td>0</td>
+</tr>
+<tr>
+<td>000·11</td>
+<td>11·000</td>
+<td>A</td>
+<td>–</td>
+</tr>
+<tr>
+<td>001·01</td>
+<td>10·100</td>
+<td>S</td>
+<td>'</td>
+</tr>
+<tr>
+<td>010·01</td>
+<td>10·010</td>
+<td>D</td>
+<td>WRU? <em>(Who are you?)</em></td>
+</tr>
+<tr>
+<td>011·01</td>
+<td>10·110</td>
+<td>F</td>
+<td>!</td>
+</tr>
+<tr>
+<td>110·10</td>
+<td>01·011</td>
+<td>G</td>
+<td>&amp;</td>
+</tr>
+<tr>
+<td>101·00</td>
+<td>00·101</td>
+<td>H</td>
+<td>£</td>
+</tr>
+<tr>
+<td>010·11</td>
+<td>11·010</td>
+<td>J</td>
+<td>Bell</td>
+</tr>
+<tr>
+<td>011·11</td>
+<td>11·110</td>
+<td>K</td>
+<td>(</td>
+</tr>
+<tr>
+<td>100·10</td>
+<td>01·001</td>
+<td>L</td>
+<td>)</td>
+</tr>
+<tr>
+<td>100·01</td>
+<td>10·001</td>
+<td>Z</td>
+<td>+</td>
+</tr>
+<tr>
+<td>111·01</td>
+<td>10·111</td>
+<td>X</td>
+<td>/</td>
+</tr>
+<tr>
+<td>011·10</td>
+<td>01·110</td>
+<td>C</td>
+<td>:</td>
+</tr>
+<tr>
+<td>111·10</td>
+<td>01·111</td>
+<td>V</td>
+<td>=</td>
+</tr>
+<tr>
+<td>110·01</td>
+<td>10·011</td>
+<td>B</td>
+<td>?</td>
+</tr>
+<tr>
+<td>011·00</td>
+<td>00·110</td>
+<td>N</td>
+<td>,</td>
+</tr>
+<tr>
+<td>111·00</td>
+<td>00·111</td>
+<td>M</td>
+<td>.</td>
+</tr>
+<tr>
+<td>110·11</td>
+<td>11·011</td>
+<td>FS（切换到数字符号）</td>
+<td><em>保留</em></td>
+</tr>
+<tr>
+<td>111·11</td>
+<td>11·111</td>
+<td><em>保留</em></td>
+<td>LS（切换到字母/删除）</td>
+</tr>
+</tbody>
+</table>
+<p>结合点状信息前面的 http:// 提示以及<a href="https://prts.wiki/w/ORACLE_DATABASE/index/pv3#线索01">之前解谜的经验</a>，将这段文字加到明日方舟官网链接的后面，即可进入<a href="https://ak.hypergryph.com/standbyherside/">解谜网站</a>。</p>
+<p>而进入网站的第二种方式<sup id="fnref:standbyherside-way2"><a class="footnote-ref" href="#fn:standbyherside-way2">2</a></sup>在几周后被解出，将视频2:30左右电视机上逐渐消失的黑色方块记录下来，将其叠加之后可以发现，其实这也是相同的ITA2码，只不过把点换成了方块。</p>
+<blockquote>
+<p>叠加后
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A03.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A03.jpg"></a></p>
+<p>叠加+打格
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A04.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A04.jpg"></a></p>
+<p>相同的 ITA2（中间多了空格做分隔）
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A05.jpg" data-desc-position="bottom"><img alt="" src="../../img/ITA2-%E7%94%B5%E8%A7%86%E6%A0%BC%E5%AD%90%E5%8F%A0%E5%8A%A05.jpg"></a></p>
+</blockquote>
+<p>进入<a href="https://ak.hypergryph.com/standbyherside/">网站</a>后，我们可以看到一个填字谜题，七条提示，以及一个可以用于输入用户名和密码的登陆窗口。</p>
+<p>一开始的字谜如下所示：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png" data-desc-position="bottom"><img alt="" src="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png"></a></p>
+<p>原始页面存档<a href="https://web.archive.org/web/20240428044227/https://ak.hypergryph.com/standbyherside/">见此</a></p>
+<p>但我们现在知道，实际上这时字谜是有误的，因此在当时解出用户名的过程有很多猜测的成分。关于这一点会在后面详细说明，现在我们先来看看这七条线索。</p>
+<h2 id="_2">线索<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
+<h3 id="_3">线索一<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-1.b8e281.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-1.b8e281.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-1.b8e281.png">原始图片链接</a></p>
+<p>线索1是一张图片，图片的左下角有一段代码，而中心似乎是一个代表恒星的图案。将这段代码抄下来然后进行搜索，就能发现这是<a href="https://en.wikipedia.org/wiki/ALGOL#ALGOL_68_2">ALGOL语言打印Hello World的方式</a>，而这里的World被替换成了<a href="https://prts.wiki/w/阿米娅#模组">DWDB-221E</a>，“文明的存续”的项目编号。而且单词的长度正好与格子的长度一致，因此，我们可以将Algol填入其中。</p>
+<p>经过进一步的搜索，我们可以发现Algol不仅是一种计算机语言的名称，还是<a href="https://zh.wikipedia.org/wiki/大陵五">大陵五</a>的英文名。另外，在24年7月，这张图片还出现在了萨卡兹肉鸽的网页背景图中，而且与最终的图片有些区别。</p>
+<blockquote>
+<p>将线索与背景图叠加后：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/bg-bottom.376679%EF%BC%88%E5%8F%A0%E5%8A%A0%EF%BC%89.jpg" data-desc-position="bottom"><img alt="" src="../../img/bg-bottom.376679%EF%BC%88%E5%8F%A0%E5%8A%A0%EF%BC%89.jpg"></a></p>
+</blockquote>
+<p>按照<a href="https://weibo.com/2103451920/On4PFhObE">画师在微博上的说法</a>，可能使用的是这张图的早期版本。</p>
+<h3 id="_4">线索二<a class="headerlink" href="#_4" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-2.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-2.png"></a></p>
+<p>“the spine”，意思是脊髓、脊柱。而下面显然指的是视频中的一个时间点，因此我们回到视频中寻找。需要注意的是，这个时间点是B站版的时间，由于多了个片头，所以实际上是在微博版视频的1:53左右。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20250930_230334.948.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20250930_230334.948.jpg"></a></p>
+<p>在视频的左下角可以很明显的看到一处坐标：
+</p><div class="highlight"><pre><span></span><code>09h 27m 35.2433s
+-08° 39′ 30.969
+</code></pre></div>
+从格式可以看出这是天球坐标。<p></p>
+<details class="abstract">
+<summary>这里有一个关于天球与赤道坐标系的简单介绍：</summary>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E8%B5%A4%E9%81%93%E5%9D%90%E6%A0%87%E7%B3%BB-%E7%A4%BA%E6%84%8F%E5%9B%BE.png" data-desc-position="bottom"><img alt="" src="../../img/%E8%B5%A4%E9%81%93%E5%9D%90%E6%A0%87%E7%B3%BB-%E7%A4%BA%E6%84%8F%E5%9B%BE.png"></a>
+<sup id="fnref:Equatorial-coordinate-system"><a class="footnote-ref" href="#fn:Equatorial-coordinate-system">3</a></sup></p>
+<p>与经纬度类似，在赤道坐标系中，使用赤经和赤纬来确定天体在天空中的位置。我们可以想象，将地面上的经纬度网格放大到天空中，形成包裹在地球外的一层球体，并将全部的星星都投影在这层球体上，我们叫它天球，之后将地球上的赤道、南北极点也投影到天球上，分别称为天赤道，北天极和南天极。</p>
+<p>我们知道，在赤道处的纬度为0°，向北或向南纬度逐渐变大，在两极点处到达90°。与之类似，赤纬指的就是天体与天赤道的夹角，向北为正，向南为负。而赤经相对复杂一些，我们画出地球的公转轨道面，其与天球相交形成的圆称为黄道（也就是太阳在天空中穿行的视路径）。可以发现，黄道与天赤道形成了两个交点，太阳经过天赤道继续向北上升的点称为春分点，而另一侧就是秋分点。春分点就是赤经的零点，赤经使用时、分、秒作为单位，向东不断变大，一圈为24h。</p>
+</details>
+<p>将坐标输入到 <a href="https://stellarium.org/zh_CN/">Stellarium</a> 星图软件中或进行搜索就可以定位到这颗恒星了。即星宿一，Alphard。</p>
+<h3 id="_5">线索三<a class="headerlink" href="#_5" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-3.640b28.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-3.640b28.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-3.640b28.png">原始图片链接</a></p>
+<p>提亮后可以看到一些用分号隔开的数字。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint-3.640b28-light.jpg" data-desc-position="bottom"><img alt="" src="../../img/hint-3.640b28-light.jpg"></a></p>
+<p>这种方式很容易让人联想到 <a href="">ASCII</a>，解码结果如下：
+</p><div class="highlight"><pre><span></span><code>49;48;48;48;48;48;66;67 -&gt; 100000BC
+50;48;50;48 -&gt; 2020
+110;101;119;32;98;114;97;110;99;104 -&gt; new branch
+</code></pre></div><p></p>
+<p>将图片和文字一起搜索就可以找到这篇叫<a href="https://www.researchgate.net/publication/348739456_Why_are_there_Seven_Sisters">“Why are there Seven Sisters?"</a>的文章，在文章中的图4可以找到线索三的原图。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/2101.09170-%E5%9B%BE%E7%89%87-5.jpg" data-desc-position="bottom"><img alt="" src="../../img/2101.09170-%E5%9B%BE%E7%89%87-5.jpg"></a></p>
+<p>通过阅读注释我们可以知道这张图片是作者模拟的昴宿七和昴宿增十二在公元前10万年和2020年在人眼中的视觉外观。这两颗恒星位于一个非常著名的星团内，即昴宿星团，也叫七姐妹星团。大部分视力正常的人仅可以裸眼看到昴星团中的六颗亮星：</p>
+<blockquote>
+<p>昴宿一、昴宿二、昴宿四、昴宿五、昴宿六、昴宿七<br>
+昴宿增十二肉眼通常不可见</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E6%98%B4%E6%98%9F%E5%9B%AD-7.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E6%98%B4%E6%98%9F%E5%9B%AD-7.jpg"></a></p>
+<p>然而，在世界上的许多文化中都有着一个关于昴星团“七姐妹”的传说，这篇文章的作者提出了一种可能的解释。星团中的恒星并不是静止的，而是在缓慢运动的。在公元前10万年昴宿七和昴宿增十二的视距离有8.4角分，可以被裸眼分辨。回到线索中，很明显，图片下面的<code>After 100000 yrs,they would not be able to tell you from me.</code>就是指的这件事。</p>
+<p>到现在，我们已经知道了这两颗恒星的名字，由于题目上有7个空格，因此这里应该填入<code>pleione</code>。</p>
+<p>然而线索中还有一个<code>new branch</code>没用到。经过寻找，在<a href="https://www.bilibili.com/video/BV1J1421R76R/?t=149">《明日方舟》五周年庆典活动宣传PV</a>中缪尔赛思皮肤新枝的右上角可以找到一些<a href="https://prts.wiki/w/泰拉文字#萨卡兹古文字">萨卡兹文字</a>（升变文字）：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/new%20branch.png" data-desc-position="bottom"><img alt="" src="../../img/new%20branch.png"></a></p>
+<p>与明日方舟中出现的其他文字类似，萨卡兹文是对拉丁字母和阿拉伯数字的单表替换。换句话说，这些文字实际上都是一种字体，且不区分大小写。因此我们只需要按照对照表就可以将其写成原本语言的形式，唯一需要注意的是这些文字有时会被倒置或者翻转过来书写。于是，我们就可以将上面这段文字写成<code>ib ahbyp</code>。</p>
+<blockquote>
+<p>萨卡兹文字对照表<sup id="fnref:terra-language"><a class="footnote-ref" href="#fn:terra-language">4</a></sup></p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%96%87%E5%AD%97%E8%A1%A8.png" data-desc-position="bottom"><img alt="" src="../../img/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%96%87%E5%AD%97%E8%A1%A8.png"></a></p>
+<blockquote>
+<p>在集成战略 水月与深蓝之树、探索者的银凇止境中出现的文字的字体可从集成战略的主题网站中抓包得到。但目前为止鹰角网络没有在网站中使用过萨卡兹文的字体，完整的文字在终末地en测试后被解出，<a href="https://github.com/lhclbt/Endfield_Font">字体项目</a>也是由玩家自制，并非官方版本。文字具体的考据内容可以在<a href="https://bbs.nga.cn/read.php?tid=39014251&amp;rand=85">这里</a>找到。</p>
+<p>萨卡兹文字与萨卡兹语是不同的，注意区分。上文中的“原本语言”可能是英语、拉丁语、萨卡兹语或其他可能的语言。</p>
+</blockquote>
+<p>原文的右上角还有一个盲文，表示的是数字7或者字母g。<sup id="fnref:Braille"><a class="footnote-ref" href="#fn:Braille">5</a></sup>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%9B%B2%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E7%9B%B2%E6%96%87.png"></a></p>
+<p>同样，谜面中的这些符号也是盲文。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png" data-desc-position="bottom"><img alt="" src="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-aq3tK1fT1kSgw-sg.png"></a></p>
+<blockquote>
+<p>与上文的ITA2码类似，盲文在表示字母或数字时需要一个换档码在字母模式与数字模式间切换。然而这里只有一个盲文，我们无法直接得知表示的是哪个。</p>
+</blockquote>
+<p>所以线索里的盲文到底代表7还是g呢？表示的是字母g的话似乎并没有什么特殊的地方，但如果表示的是数字7的话，这种一段乱码加一个数字的形式可以让我们联想到一种经典的古典密码：<a href="https://zh.wikipedia.org/wiki/凱撒密碼">凯撒密码</a>。凯撒密码将明文中的所有字母都在字母表上向后（或向前）按照一个固定数目进行偏移后替换形成密文，我们尝试将这些字母在字母表上+7或-7，分别得到两串字符：
+</p><div class="highlight"><pre><span></span><code>ib ahbyp
++7 pi hoifw
+-7 bu tauri
+</code></pre></div>
+搜索后可知后者是<a href="https://en.wikipedia.org/wiki/Pleione_(star)">昴宿增十二</a>的变星名称。因此我们可以进一步确定线索3的答案。<p></p>
+<h3 id="_6">线索四<a class="headerlink" href="#_6" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-4.fcd1aa.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-4.fcd1aa.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-4.fcd1aa.png">原始图片链接</a></p>
+<p>将盒子侧面的数字<code>7243 8 29194 2 1</code>抄下来进行搜索，可以发现这是Blur乐队专辑Parklife的编号，专辑中共有16首歌曲。我们发现，之前几条线索的答案都是恒星，而这张专辑中恰好有一首名叫 <a href="https://163cn.tv/Mu0LyXy">Far out</a> 的歌中提到了许多星星。根据线索3的答案我们可以知道线索4的第二位应该是n，歌词中的 Antares 心宿二正好符合条件。</p>
+<p>但是图片周围还有一些数字没有用到，在F组之后在他们的谜题梳理<sup id="fnref:team-future-report#1"><a class="footnote-ref" href="#fn:team-future-report#1">9</a></sup>中给出了一个解释。找到该专辑的封底，将线索中带有数字16的箭头对准专辑中的第十六首歌，左边的箭头指向的就是第八首Far out：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/parklife_%E5%B0%81%E5%BA%95%E5%8F%A0%E5%8A%A0_3.17.1.png" data-desc-position="bottom"><img alt="" src="../../img/parklife_%E5%B0%81%E5%BA%95%E5%8F%A0%E5%8A%A0_3.17.1.png"></a></p>
+<p>而将图片左边的71/89视为16进制，将其转换为10进制后为113/137。因为在<a href="https://youtu.be/DTd5j6S337s?si=DLlYCh-kFGzYefnR&amp;t=73">YouTube电脑版</a>上这首歌总长为1:37，左侧的数字提示我们应该到1:13附近寻找答案。正好是我们上面找到的Antares附近。</p>
+<h3 id="_7">线索五<a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<p>线索五是一段<a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/audios/hint-5.8891a7.mp3">音频</a>。</p>
+<p>经过对比，与PV4 2:04附近的音频类似。逐帧查看这段视频，可以发现左下角的电视机上闪过一个红三角：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010014.857.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010014.857.jpg"></a></p>
+<p>这个电视机以及红三角的形式可以让我们联想到 YouTube 的标志。</p>
+<p>随后有一串字符<code>UC0jG8cS7Azclc9CyclG3iZg</code>出现了两帧：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010027.574.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_010027.574.jpg"></a></p>
+<p>将字符串抄写下来在 YouTube 上进行搜索，可以找到这个名叫 <code>DM01Luk</code> 的频道，频道于2024年4月26日注册，只上传过一条<a href="https://youtube.com/shorts/p2Aw_H-tYBU?si=HCRyY-K79n640elt">视频</a>（搬运视频<a href="https://www.bilibili.com/video/BV1v7421f7HE/">见此</a>），在视频中的皮划艇上我们可以看到答案：CAPELLA，五车二。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Capella.jpg" data-desc-position="bottom"><img alt="" src="../../img/Capella.jpg"></a></p>
+<p>另外，网站中不断出现的这个小标志也是我们上文提到过的萨卡兹文字的D和M，右下角写着一个01。即频道名 <code>DM01Luk</code> 中的 DM01。</p>
+<blockquote>
+<p><code>deco.e59de0.png</code><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/deco.e59de0.png" data-desc-position="bottom"><img alt="" src="../../img/deco.e59de0.png"></a><br>
+<a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/deco.e59de0.png">原始图片链接</a></p>
+</blockquote>
+<h3 id="_8">线索六<a class="headerlink" href="#_8" title="Permanent link">¶</a></h3>
+<p>根据线索6的格式可以看出这是HTML码，实际上这部分的HTML码与ASCII相同，按照前文的方法可以解出<a href="https://prts.wiki/w/CHAR#?_s=GG01">GG01</a>，推进之王的干员编号。回到PV中，在 1:57 附近推进之王的背影这里，闪过了一帧画面，画面最底部有一条横线，右下角写着 Ecliptic，即我们前面提到过的黄道。
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_135251.708.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_135251.708.jpg"></a></p>
+<p>画面中心有8个点，其中一个位于黄道上的点被标了出来：</p>
+<blockquote>
+<p>连线后
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%8B%AE%E5%AD%90%E5%BA%A7.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E7%8B%AE%E5%AD%90%E5%BA%A7.jpg"></a></p>
+</blockquote>
+<p>顺着黄道寻找，我们可以找到这颗位于狮子座的恒星，即轩辕十四，Regulus</p>
+<h3 id="_9">线索七<a class="headerlink" href="#_9" title="Permanent link">¶</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/hint/hint-7.154c9a.png" data-desc-position="bottom"><img alt="" src="../../img/hint/hint-7.154c9a.png"></a></p>
+<p><a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/images/hint-7.154c9a.png">原始图片链接</a></p>
+<p>左上角可见索书号<code>SCI QB 6 .B7215 1993 v.2</code>在谷歌图书上搜索即可找到<a href="https://www.google.com.hk/books/edition/Bonner_Durchmusterung/13TvAAAAMAAJ?hl=zh-CN&amp;gbpv=1&amp;dq=SCI+QB+6+.B7215+1993+v.2&amp;pg=PP1&amp;printsec=frontcover">这本书</a>。</p>
+<p>根据介绍我们可以发现这是由NASA修正后的波恩星表。线索中被高亮的这颗恒星位于第185页，左上角的+16代表这页星表为赤纬+16°到+17°之间的恒星，被高亮恒星前的1223为序号，即这颗恒星是位于赤纬+16°到+17°之间按照赤经从小到大排序的第1223颗恒星。</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/BD%20p185.jpg" data-desc-position="bottom"><img alt="" src="../../img/BD%20p185.jpg"></a></p>
+<p>其波恩星表格式为<code>BD+16 1223</code> 这里的BD就代表波恩星表。</p>
+<p>随后我们可以直接搜索，也可以使用 <a href="http://simbad.cds.unistra.fr/simbad/sim-basic?Ident=BD%2B16+1223&amp;submit=SIMBAD+search">SIMBAD</a> 数据库查询。可得到答案为：gam(γ) Gem(Gemini) 即双子座γ星/井宿三，Alhena</p>
+<h2 id="_10">用户名与密码<a class="headerlink" href="#_10" title="Permanent link">¶</a></h2>
+<p>到现在，我们已经解出了全部的七条线索，可以将答案填写到表格中了：
+</p><div class="highlight"><pre><span></span><code>1: Algol
+2: Alphard
+3: Pleione
+4: Antares
+5: Capella
+6: Regulus
+7: Alhena
+</code></pre></div>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg"></a><p></p>
+<p>但如果你还记得，此时的题目还是错误的，按照当前的题目解出的<code>NUCARO</code>不是正确的答案。</p>
+<p>但好在很快有人猜到了用户名是<code>elcaro</code>，<code>oracle</code>的倒写。</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>这个输用户名的地方如果单独填用户名，密码留空的话会都提示错误，必须两个都填上（随便填一个密码）才能正确显示用户名正确与否。<br>
+（密码也是一样）</p>
+</div>
+<p>通过对比<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar">国际服</a>与<a href="https://github.com/Kengxxiao/ArknightsGameData">国服</a>的剧情文本，可以确认<code>Oracle</code>为<code>预言家</code>的英文翻译。</p>
+<blockquote>
+<p>通过对比<a href="https://www.bilibili.com/video/BV1ph4y1i7Ua/">《明日方舟：终末地》技术测试PV</a>中英文版本02:50的字幕可得到同样的结果  <br>
+“管理员？预言家？还是干脆叫你博士？”<br>
+“Endministrator? Oracle? Perhaps i can just call you ...the Doctor?”</p>
+</blockquote>
+<p>有了用户名，那密码怎么办呢？就在大家为了密码绞尽脑汁的时候，NGA上的一个用户突然发出了密码。
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-10-20%20225649.png" data-desc-position="bottom"><img alt="" src="../../img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-10-20%20225649.png"></a><sup id="fnref:stage1password"><a class="footnote-ref" href="#fn:stage1password">6</a></sup></p>
+<blockquote>
+<p>光速销号</p>
+<p>至今我们也不知道发密码的人是谁。另外，在F组的一条<a href="https://www.skland.com/article?id=1917285">森空岛动态</a>下，有人回复“密码不是我们（FUTURE攻坚组）发的”。<sup id="fnref2:future-skd-msg"><a class="footnote-ref" href="#fn:future-skd-msg">11</a></sup>  </p>
+</blockquote>
+<p>大家在惊讶和不解之余发现这个密码竟然真的可以登陆进网站，登录后会提示WELCOME BACK，前几位进入网站的用户可以登陆游戏账号并填写收货地址，填写成功后会显示“你的订单已被接收，正在处理中”此外，网站上的磁带图片的右上角经过处理可以勉强辨认出一些文字：</p>
+<p><sup id="fnref:be_aware_of_lynchpin"><a class="footnote-ref" href="#fn:be_aware_of_lynchpin">7</a></sup>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%A3%81%E5%B8%A6%E5%9B%BE%E7%89%87%E5%A4%84%E7%90%86.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E7%A3%81%E5%B8%A6%E5%9B%BE%E7%89%87%E5%A4%84%E7%90%86.jpg"></a></p>
+<p>不久之后网站进行了更新，首先对字谜进行了修改：</p>
+<blockquote>
+<p>修改前字谜
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E4%BF%AE%E6%94%B9%E5%89%8D%E5%AD%97%E8%B0%9C.jpg"></a></p>
+<p>修改后字谜
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%BF%AE%E6%94%B9%E5%90%8E%E5%AD%97%E8%B0%9C.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E4%BF%AE%E6%94%B9%E5%90%8E%E5%AD%97%E8%B0%9C.jpg"></a></p>
+</blockquote>
+<p>可以发现对密码中的第1、2位答案的位置进行了修改。修改后的字谜可以解出正确的用户名<code>ELCARO</code></p>
+<p>此外，登陆界面多出来了一行“忘记密码”选项，点击后会提示“如何判断一颗星星是在靠近还是远离我”：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81%E6%8F%90%E7%A4%BA.png" data-desc-position="bottom"><img alt="" src="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81%E6%8F%90%E7%A4%BA.png"></a></p>
+<blockquote>
+<p>网站刚更新时这个弹窗的样式有些问题，导致文字会被挤到左边。<sup id="fnref:forget-password"><a class="footnote-ref" href="#fn:forget-password">8</a></sup><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg" data-desc-position="bottom"><img alt="" src="https://img.nga.cn/attachments/mon_202404/28/-klbw3Q19e-ifsuK1bT3cSki-gx.jpg"></a></p>
+</blockquote>
+<p>大家很快就想到了红移与蓝移，即多普勒效应，但一直没有搞清楚密码是如何得出的。不久之后，F组发布谜题梳理，给出了他们解出密码的过程。<sup id="fnref2:team-future-report#1"><a class="footnote-ref" href="#fn:team-future-report#1">9</a></sup></p>
+<p>将PV4 1:43处的光点视为摩尔斯电码，蓝色光点为分割符，将红光与白光分别视作点和划，可以解码出<code>66253657</code>或<code>11708102</code>：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_163726.041.jpg" data-desc-position="bottom"><img alt="" src="../../img/%40%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9FArknights%20%E7%9A%84%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5%20-%20%E5%BE%AE%E5%8D%9A.mp4_20251002_163726.041.jpg"></a></p>
+<blockquote>
+<p>按照莫尔斯电码解码
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E5%AF%86%E7%A0%812.jpg" data-desc-position="bottom"><img alt="" src="../../img/%E5%AF%86%E7%A0%812.jpg"></a></p>
+</blockquote>
+<p>经过尝试，后者是正确的密码，即明日方舟<a href="https://weibo.com/6279793937/Gpsm9oeUZ">回声测试微博</a>发布时间20180711的倒写。值得一提的是，在回声测试之中同样也有一场非常有意思的解谜活动，预告了可露希尔的登场<sup id="fnref:echo-puzzle"><a class="footnote-ref" href="#fn:echo-puzzle">10</a></sup>。</p>
+<p>此时再使用正确的用户名与密码登陆只会显示一条消息：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E7%99%BB%E9%99%86%E6%8F%90%E7%A4%BA.png" data-desc-position="bottom"><img alt="" src="../../img/%E4%B8%80%E9%98%B6%E6%AE%B5%E7%BD%91%E7%AB%99%E7%99%BB%E9%99%86%E6%8F%90%E7%A4%BA.png"></a></p>
+<p>意为：
+</p><div class="highlight"><pre><span></span><code>正确，
+但你并没有将它们全部找出来，你是猜的
+伤心 :-(
+</code></pre></div><p></p>
+<h2 id="_11">包裹<a class="headerlink" href="#_11" title="Permanent link">¶</a></h2>
+<p>经过漫长的等待，2024年5月10号开始有部分填写了收件信息的博士收到快递确认的短信。16号，快递逐渐到货，邮件内有一盘磁带和一张蓝色纸片。</p>
+<p>然而，似乎并不是所有进入了网站并填写信息的人都收到了包裹（来源请求），鹰角根据什么因素来选择尚不明确。FUTURE攻坚组解出用户名和密码的时间应该比 NGA 上早，然而同样在F组的森空岛动态<sup id="fnref:future-skd-msg"><a class="footnote-ref" href="#fn:future-skd-msg">11</a></sup>下，有人回复证实只有一人收到了包裹。表明鹰角并不是单纯的按照进入网站的顺序发包裹的。</p>
+<p>鹰角一共发出了多少份包裹同样无法完全统计，根据后文中拼接Code49的部分共有14种不同的卡片可以得知，鹰角发出的包裹总数一定在14份以上。根据文档中收录的图片猜测，鹰角可能每种卡片发2个左右，也就是大概有28～30人左右收到了鹰角的包裹。（需要更多信息，希望能有收到的人补充）</p>
+<p>包裹及卡片上并没有明显的荧光标记存在。<sup id="fnref:mark"><a class="footnote-ref" href="#fn:mark">14</a></sup></p>
+<h3 id="_12">彩蛋<a class="headerlink" href="#_12" title="Permanent link">¶</a></h3>
+<p>在全部包裹中，有一个特殊包裹由森空岛用户 Carbon_Dioxide 收到，包裹内除了与其他包裹相同的卡片及磁带外，还有一盘皇后乐队的《'39》磁带。<br>
+原始内容可以在<a href="https://www.skland.com/article?id=1949572">这里</a>找到。</p>
+<h3 id="_13">磁带<a class="headerlink" href="#_13" title="Permanent link">¶</a></h3>
+<p>包裹中的磁带中有一段录音，A面与B面的内容相同。一开始由磁带机转录的音频可以在<a href="https://www.bilibili.com/video/BV1fM4m1C7jz/">F组的视频</a>或<a href="https://www.bilibili.com/video/BV1dM4m1k7TK/">这里</a>找到。此外，在24年6月6号后登录一阶段网站就可以听到<a href="https://web.hycdn.cn/arknights/puzzle/standbyherside/assets/audios/memo_oracle.b9bb9d.wav">录音</a>。</p>
+<p>录音的文件名为<code>memo_oracle.b9bb9d.wav</code>因此可推测录音的内容为预言家的回忆/备忘录。</p>
+<p>转录的录音文字内容如下：</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>录音转录的文字/数字内容并非官方提供，仅供参考。<br>
+比如一开始大家基本都认为第二段中的人叫“洛”，但根据后来的内容<sup id="fnref:lu"><a class="footnote-ref" href="#fn:lu">12</a></sup>我们知道实际上应该是“陆”。区位码可能的朗读错误会在后文说明。</p>
+</div>
+<hr>
+<p>The Custodian<br>
+TT 9th March 209 16:29<br>
+我还记得最后一次和你辩论的时候，你说自己绝对不会再和蠢人共事，就算这个蠢人是宇宙里最后一个还在尝试挽救文明的人。现在看来我也是一个蠢人，但我绝不是最后一个试图再做点什么的人。想必这个时候你已经和家人做了告别，但他们还不知道你不会进入石棺。我们都清楚，保存者计划没有得到很多支持，原因不是这项计划没法拯救所有人，而是必须有人为此付出残忍的牺牲。你会独自度过漫长的时光，而我会等待阳光从轨道反射镜中散去，熄灭我面前的这盏灯。弗里斯顿，泰拉上的最后一个蠢人向你告别。</p>
+<p>The Fosterer<br>
+TT 23rd December 228 2:16<br>
+陆，很抱歉没能及时回复你，但这是一个迟到的好消息。你在深蓝之树的那几位几公里长的大朋友，他们活体组织样本的环境适应性分析已经全部完成。从分析结果来看，他们能从毁灭中幸存下来，但他们也需要很多时间，才能成为播撒新希望的航船。陆，请不要认为你的成功对我们来说为时已晚，让他们活下去吧。这些美丽的海洋生灵，没有必要加入我们的毁灭。未来，也许他们会带上我们留下的一点点尘埃，向冰冷的虚空，迈出一步。</p>
+<p>The Security<br>
+TT 16th January 229 9:46<br>
+艾德，这是我最后一次向你说明我的看法。很快，所有的人造天体都会成为轨道上的墓碑，再也没人可以对他们发号施令，你也一样。我还记得你的小副业，那家开在拖船里的老餐馆，没有合成设备，只有围裙和烤炉，而你是最后一个知道怎么宰杀动物，怎么把它们加工成食物的人。你总是反对我们遗忘，所以艾德，我希望你能够理解我们需要的不是胜利，是存续。天堂支点的确是一件强大的武器，但我们的敌人无法被武器打倒。设置……没有意义。</p>
+<p>The Lumberer<br>
+TT<br>
+请想象一片不完美的树林（3015），昆虫与飞鸟并不常见，也没有狩猎的野兽在其中漫步（4472）。有时，两棵原本相差无几的树苗，一棵夭折于幼年，另一棵却长出了繁盛的树冠（3667）。有时某些树木会投下恶意的影子，让它们的邻居在阴影中枯萎（5552）。这些都算不上多么可怕的事，毕竟它们只是树木而已（2826）。但是在这片树林里，住着一位伐木工（5220），伐木工勤劳地挥动着斧子，树木在他面前一一倒下（4215）。无论它们的枝杈是否蓬勃，果实是否甜美，叶片在阳光下是什么颜色（3631）。没有哪棵树了解这位伐木工的来历（1774），那些古老的树木早已沉寂（5049）。也没有哪棵树能阻止伐木工挥动斧子，再盘根错节的枝干也会被劈开（3012）。你相信吗？竟然有这样一片树林，这样一位伐木工（2436）。好，我们继续（1767）。这一天，伐木工照常举起了斧子，又一棵树在他面前倒下（4764）。可伐木工转身离去后，树桩里溢出了树脂，把断裂的枝干粘合在一起（4837）。伐木工清理出的空地再一次长满了树木，而且还不止于此（0333）。透明的树脂吞没了这片只存在于故事中的树林（0345），你眼前很快就只剩下一枚漂亮的琥珀（0365）。没有随风而动的树木和伐木工的斧子，也没有分形、函数与哲学的纤维在湿润的土壤中生长（0110）。现在，我需要你记住这枚琥珀的样子（0317），它真的很美（0316）。</p>
+<hr>
+<p>音频最后一段背景音中出现的四位数字转录如下：</p>
+<p><code>3015 4472 3667 5552 2826 5220 4215 3631 1774 5049 3012 2436 1767 4764 4837 0333 0345 0365 0110 0317 0316</code></p>
+<p>这种方式很容易让我们想到汉字电报码与汉字区位码，经过尝试，这段数字为汉字区位码。区位码的码表可以在 <a href="https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=5664A728BD9D523DE3B99BC37AC7A2CC">GB/T 2312-1980</a> 中找到。要解码区位码，将四位的区位码从中间分为两个两位数，分别称为区码和位码，然后在表中按行和列查找即可。</p>
+<p>其中有部分数字难以听清，无法确认具体数字，但可根据前后文判断：
+</p><div class="highlight"><pre><span></span><code>5226? 院 -&gt; 5220 源
+</code></pre></div><p></p>
+<p>解码后的文字如下： 
+</p><div class="highlight"><pre><span></span><code>警惕你自己源石目标已粳改便相信ＡＭａ—１０
+</code></pre></div><p></p>
+<p>另外，也有一些数字解码后的文字似乎有一些问题，我们无法确认是否为朗读错误，但可根据前后文修改：
+</p><div class="highlight"><pre><span></span><code>3012 粳 -&gt; 3013 经
+1767 便 -&gt; 1768 变
+</code></pre></div><p></p>
+<p>修正后的文字如下：<br>
+</p><div class="highlight"><pre><span></span><code>警惕你自己源石目标已经改变相信ＡＭａ—１０
+</code></pre></div><p></p>
+<h3 id="_14">纸片<a class="headerlink" href="#_14" title="Permanent link">¶</a></h3>
+<p>纸片分为两组，一组图案为黑底，另一组为白底。每组7种，共14种。</p>
+<blockquote>
+<p>黑底</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%BA%B8%E7%89%87/1.1-.png" data-desc-position="bottom"><img alt="" src="../../img/%E7%BA%B8%E7%89%87/1.1-.png"></a></p>
+<blockquote>
+<p>白底</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%BA%B8%E7%89%87/1.2-.jpeg" data-desc-position="bottom"><img alt="" src="../../img/%E7%BA%B8%E7%89%87/1.2-.jpeg"></a></p>
+<blockquote>
+<p>纸片照片来自<a href="https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw">这里</a>，<a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs/tree/master/docs/img/纸片">本仓库</a>中仅包含部分较为清晰的14张。<br>
+文件名命名规则：.1的是黑底 .2的是白底；+为诗词面 -论文面 <br>
+黑底、白底指的是 Code49 码的背景。  </p>
+</blockquote>
+<p>其中一面上印有一段巴勃罗·聂鲁达西班牙语诗句，黑底为单行的版本，白底则是多行的版本：</p>
+<blockquote>
+<p>单行</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%BA%B8%E7%89%87/1.2%2B.jpeg" data-desc-position="bottom"><img alt="" src="../../img/%E7%BA%B8%E7%89%87/1.2%2B.jpeg"></a></p>
+<blockquote>
+<p>翻译来自 FUTURE攻坚组<sup id="fnref:team-future-report#2"><a class="footnote-ref" href="#fn:team-future-report#2">13</a></sup></p>
+</blockquote>
+<p>Pero la noche llega y comienza a cantarme.<br>
+La luna hace girar su rodaje de sueño.<br>
+<strong>Me miran con tus ojos las estrellas más grandes.</strong><br>
+Y como yo te amo, los pinos en el viento, <br>
+quieren cantar tu nombre con sus hojas de alambre.  </p>
+<p>但夜来临，并开始对我歌唱。<br>
+月亮转动它梦的圆盘。<br>
+<strong>最大的那些星星藉你的眼睛望着我。</strong>（节选此句）<br>
+而因为我爱你，风中的松树<br>
+要用它们的针叶歌唱你的名。  </p>
+<blockquote>
+<p>多行</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%BA%B8%E7%89%87/3.1%2B.jpeg" data-desc-position="bottom"><img alt="" src="../../img/%E7%BA%B8%E7%89%87/3.1%2B.jpeg"></a></p>
+<p>y vi de pronto
+el cielo<br>
+desgranado<br>
+y abierto,<br>
+planetas,<br>
+plantaciones palpitantes,<br>
+la sombra perforada,acribillada<br>
+por flechas, fuego y flores,<br>
+la noche arrolladora, el universo.  </p>
+<p>突然看到苍穹<br>
+破裂<br>
+行星打开<br>
+悸动的种植园<br>
+黑幕被钉满了<br>
+羽箭、火焰和鲜花<br>
+那迷醉人的夜晚，那宇宙！  </p>
+<p>卡片的另一面印有黑色不规则图案以及一篇文章的片段，将其组合后可以看到完整的文章。</p>
+<blockquote>
+<p>原文<sup id="fnref2:team-future-report#2"><a class="footnote-ref" href="#fn:team-future-report#2">13</a></sup></p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/lynchpin%E5%8E%9F%E6%96%87.jpg" data-desc-position="bottom"><img alt="" src="../../img/lynchpin%E5%8E%9F%E6%96%87.jpg"></a></p>
+<blockquote>
+<p>翻译后的译文，仅供参考<sup id="fnref3:team-future-report#2"><a class="footnote-ref" href="#fn:team-future-report#2">13</a></sup></p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/lynchpin%E8%AF%91%E6%96%87.jpg" data-desc-position="bottom"><img alt="" src="../../img/lynchpin%E8%AF%91%E6%96%87.jpg"></a></p>
+<p>卡片上同样没有明显的荧光标记内容。<sup id="fnref2:mark"><a class="footnote-ref" href="#fn:mark">14</a></sup>  </p>
+<h2 id="lynchpin-网站">Lynchpin 网站<a class="headerlink" href="#lynchpin-网站" title="Permanent link">¶</a></h2>
+<p>同样，将上文中的文章标题 lynchpin 加到明日方舟官网后面，可以得到<a href="https://ak.hypergryph.com/lynchpin">第二个网站</a>。网站中有一个圆和一个进度条，还播放着一段奇怪的背景音。</p>
+<p>背景音名为<code>noise.1f5fdb.mp3</code>，基本可以确认与磁带录音中的背景音相同。频谱图经过提亮后可以见到一些点状图案:
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/lynchpin%E8%83%8C%E6%99%AF%E9%9F%B3%E9%A2%91%E8%B0%B1.png" data-desc-position="bottom"><img alt="" src="../../img/lynchpin%E8%83%8C%E6%99%AF%E9%9F%B3%E9%A2%91%E8%B0%B1.png"></a></p>
+<p>目前无法确认音频中是否存在信息。其他尝试从音频中解出信息的尝试均没有结果，包括音频隐写和图案分析等。</p>
+<blockquote>
+<p>网站进度条的横竖取决于浏览器的缩放情况</p>
+</blockquote>
+<p>在16号大家第一次打开网站时，进度为 15% ，在之后几天的零点，数字按照15%、24%、33%、34%变化，当时大家对这些数字提出了很多猜想，但都没有得到证实。然而之后两天的数字都为35%，由于这几天解谜一直没什么进展，大家一度以为数字代表的是解谜的进度，然而22号进度条直接归了0，推翻了很多猜想。之后两天的数字为4%、12%，然后在25号又回到了15%。之后，这串数字一直按照15%、24%、33%、34%、35%、35%、0%、4%、12%的顺序不断循环。</p>
+<blockquote>
+<p>除<a href="#bymyside">问卷网站</a>开启的后一天进度重置为0%外，循环没有其他变化。</p>
+</blockquote>
+<p>网站显示的进度条数字由<a href="https://ak.hypergryph.com/lynchpin/api/meta">这个</a> API 决定：
+</p><div class="highlight"><pre><span></span><code><span class="c1">// https://ak.hypergryph.com/lynchpin/api/meta</span>
+<span class="p">{</span>
+<span class="w">  </span><span class="nt">"code"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"data"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"progress"</span><span class="p">:</span><span class="w"> </span><span class="mi">33</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"msg"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+<span class="p">}</span>
+</code></pre></div><p></p>
+<p>至今的进度条数字记录<a href="https://github.com/Leo-455/lynchpin_log">见此</a></p>
+<h2 id="code49">Code49<a class="headerlink" href="#code49" title="Permanent link">¶</a></h2>
+<blockquote>
+<p>本章参考资料<sup id="fnref:uss-49"><a class="footnote-ref" href="#fn:uss-49">15</a></sup> <sup id="fnref:barcode-book"><a class="footnote-ref" href="#fn:barcode-book">16</a></sup></p>
+</blockquote>
+<p>回到卡片上，除去文字外，卡片上还印有一些条状图案。经过对比，我们可以发现这是Code49条码。如今Code49可以说是一种非常罕见的条码了，在网络上关于Code49的资料并不多，以至于没有现成的解码工具可以使用，所以我们不得不手动进行解码。</p>
+<blockquote>
+<p>Code49 示意图<sup id="fnref:Barcode"><a class="footnote-ref" href="#fn:Barcode">17</a></sup><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code_49_wikipedia.png" data-desc-position="bottom"><img alt="" src="../../img/Code_49_wikipedia.png"></a></p>
+</blockquote>
+<p>在Code49中，最左边有一个单位长度的竖线加一个单位长度的空白作为起始符，在最右边有4个单位长度的竖线作为终止符。 <strong>行（Row）</strong> 与行之间使用一个单位长度的横线隔开，组成2到8行的条码，在这里共有6行。每行共有18个 <strong>黑条（Bar）</strong> 和17个 <strong>空白（Space）</strong>，共有70个单位长度。在每行中，除去起始符与终止符，每16个单位长度为一个 <strong>词（Word）</strong> ，一行共有4个词。每个词以一个黑条起始，以一个空白结束，每个词中黑条和空白加起来共有8个。每个词中包含两个 <strong>字符（Character）</strong> 。</p>
+<blockquote>
+<p>本章中有较多专有名词，它们的简称为英文首字母的大写：<br>
+行：R，词：W，字符：C  <br>
+记住它们的意思有助于理解本章的内容。</p>
+</blockquote>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49%E7%BB%93%E6%9E%84%E7%A4%BA%E6%84%8F%E5%9B%BE.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49%E7%BB%93%E6%9E%84%E7%A4%BA%E6%84%8F%E5%9B%BE.jpg"></a>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49%E7%BB%93%E6%9E%84%E7%A4%BA%E6%84%8F%E5%9B%BE2.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49%E7%BB%93%E6%9E%84%E7%A4%BA%E6%84%8F%E5%9B%BE2.jpg"></a></p>
+<h3 id="手动解码">手动解码<a class="headerlink" href="#手动解码" title="Permanent link">¶</a></h3>
+<p>解码的第一步是将条码读取为数据。我们要做的是数出每个黑条和空白的宽度，也就是占用多少个单位长度。以第一行第一个词为例，首先是一个单位长度的黑条，记为1；接下来是4个单位长度的空白，记为4；之后是3个单位长度的黑条，记为3；1个单位长度的空白，记为1；2个单位长度的黑条，记为2；1个单位长度的空白，记为1；3个单位长度的黑条，记为3；一个单位长度的空白，记为1：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49%E6%95%B0%E6%8D%AE%E8%AF%BB%E5%87%BA%E7%A4%BA%E6%84%8F%E5%9B%BE.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49%E6%95%B0%E6%8D%AE%E8%AF%BB%E5%87%BA%E7%A4%BA%E6%84%8F%E5%9B%BE.jpg"></a></p>
+<p>因此，我们读取出的第一行第一个词的数据是1，4，3，1，2，1，3，1。以此类推读出全部的24个词的数据如下（包括起始与终止符）：</p>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; &amp; W_{1} &amp; W_{2} &amp; W_{3} &amp; W_{4} &amp; &amp; \\
+    R_{1}  &amp;  11 &amp; 14312131 &amp; 41152111 &amp; 31114321 &amp; 12413131 &amp; 4 \\
+    R_{2}  &amp;  11 &amp; 22161121 &amp; 14112511 &amp; 11225122 &amp; 31131421 &amp; 4 \\
+    R_{3}  &amp;  11 &amp; 12323221 &amp; 24112123 &amp; 32131231 &amp; 33232111 &amp; 4 \\
+    R_{4}  &amp;  11 &amp; 25131121 &amp; 12421141 &amp; 12215212 &amp; 41321311 &amp; 4 \\
+    R_{5}  &amp;  11 &amp; 12312151 &amp; 12125212 &amp; 11113243 &amp; 42221311 &amp; 4 \\
+    R_{6}  &amp;  11 &amp; 22421131 &amp; 12113134 &amp; 21211153 &amp; 14111215 &amp; 4
+\end{bmatrix}
+\]</div>
+<p>接下来，我们需要确定每个词读出的数据（pattern）的奇偶性并将其转换为值（value）。Code49中每个词的奇偶性由这张表格确定:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49%E8%AF%8D%E5%A5%87%E5%81%B6%E6%80%A7%E8%A1%A8%E6%A0%BC.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49%E8%AF%8D%E5%A5%87%E5%81%B6%E6%80%A7%E8%A1%A8%E6%A0%BC.jpg"></a></p>
+<p>因此，第一行的4个词的奇偶性分别为奇（odd）偶（even）偶奇。第二、三、四、五行中的词以此类推。由于这张Code49条码只有6行，所以第六行就是最后一行，全部4个词均为偶性:</p>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; W_{1} &amp; W_{2} &amp; W_{3} &amp; W_{4} &amp; \\
+    R_{1}  &amp; 奇 &amp; 偶 &amp; 偶 &amp; 奇 \\
+    R_{2}  &amp; 偶 &amp; 奇 &amp; 偶 &amp; 奇 \\
+    R_{3}  &amp; 奇 &amp; 奇 &amp; 偶 &amp; 偶 \\
+    R_{4}  &amp; 偶 &amp; 偶 &amp; 奇 &amp; 奇 \\
+    R_{5}  &amp; 奇 &amp; 偶 &amp; 奇 &amp; 偶 \\
+    R_{6}  &amp; 偶 &amp; 偶 &amp; 偶 &amp; 偶
+\end{bmatrix}
+\]</div>
+<p>接下来我们就可以在对照表中查找数据对应的值了。由于这张表格有整整8页，直接查找起来较为困难，在<a href="#使用程序解码">使用程序解码</a>章节会介绍使用程序直接查找的方法，这里先介绍手动查找的方式。<br>
+以第一行为例，第一个词为奇性词，因此要在Odd列中查找第一个词的数据，经过查找，可以发现其对应的值是1220：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/1220.jpg" data-desc-position="bottom"><img alt="" src="../../img/1220.jpg"></a></p>
+<p>第二个词为偶性词，在Even列中查找，可以发现其对应的值是1563：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/1563.jpg" data-desc-position="bottom"><img alt="" src="../../img/1563.jpg"></a></p>
+<p>以此类推，将所有数据转换为其对应的值如下：</p>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; W_{1} &amp; W_{2} &amp; W_{3} &amp; W_{4} &amp; \\
+    R_{1}  &amp; 1220 &amp; 1563 &amp; 730 &amp; 1355 \\
+    R_{2}  &amp; 2168 &amp; 2180 &amp; 2179 &amp; 2195 \\
+    R_{3}  &amp; 1465 &amp; 534 &amp; 632 &amp; 1437 \\
+    R_{4}  &amp; 1906 &amp; 583 &amp; 926 &amp; 1153 \\
+    R_{5}  &amp; 2166 &amp; 2183 &amp; 2190 &amp; 2358 \\
+    R_{6}  &amp; 2400 &amp; 73 &amp; 835 &amp; 1643
+\end{bmatrix}
+\]</div>
+<p>第三步，将得到的值除以49，分别求得商和余数。同样以第一行为例，第一个词的值为1220，除以49之后的商为24，余数为44：</p>
+<div class="arithmatex">\[
+1220
+\]</div>
+<div class="arithmatex">\[
+C_{11} = 1220 \div 49 = 24
+\]</div>
+<div class="arithmatex">\[
+C_{12} = 1220 \bmod 49 = 44
+\]</div>
+<p>第二个词为1563，除以49的商为31，余数为44：</p>
+<div class="arithmatex">\[
+1563
+\]</div>
+<div class="arithmatex">\[
+C_{13} = 1563 \div 49 = 31
+\]</div>
+<div class="arithmatex">\[
+C_{14} = 1563 \bmod 49 = 44 
+\]</div>
+<p>以此类推得到全部值的商与余数如下：</p>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; C_{1} &amp; C_{2} &amp; C_{3} &amp; C_{4} &amp; C_{5} &amp; C_{6} &amp; C_{7} &amp; C_{8} \\
+    R_{1} &amp; 24 &amp; 44 &amp; 31 &amp; 44 &amp; 14 &amp; 44 &amp; 27 &amp; 32 \\
+    R_{2} &amp; 44 &amp; 12 &amp; 44 &amp; 24 &amp; 44 &amp; 23 &amp; 44 &amp; 39 \\
+    R_{3} &amp; 29 &amp; 44 &amp; 10 &amp; 44 &amp; 12 &amp; 44 &amp; 29 &amp; 16 \\
+    R_{4} &amp; 38 &amp; 44 &amp; 11 &amp; 44 &amp; 18 &amp; 44 &amp; 23 &amp; 26 \\
+    R_{5} &amp; 44 &amp; 10 &amp; 44 &amp; 27 &amp; 44 &amp; 34 &amp; 48 &amp; 6 \\
+    R_{6} &amp; 48 &amp; 48 &amp; 1  &amp; 24 &amp; 17 &amp; 2  &amp; 33 &amp; 26
+\end{bmatrix}
+\]</div>
+<p>接下来我们需要去除数据中的校验码。Code49中每一行的最后一个字符 <span class="arithmatex">\(C_{18}\)</span> ~ <span class="arithmatex">\(C_{r8}\)</span> 为校验字符，其计算方法是将这一行前面全部的商与余数之和除以49求得余数，这个余数就是该行的校验字符：</p>
+<div class="arithmatex">\[ (24 + 44 + 31 + 44 + 14 + 44 + 27)\bmod49 = 228\bmod49 = 32 \]</div>
+<p>此外，Code49还有包含整个条码的校验词。在行数小于等于6的Code49中，最后一行的第二个词 <span class="arithmatex">\(W_{r2}\)</span>、第三个词 <span class="arithmatex">\(W_{r3}\)</span> 为整个条码的校验词，在行数为7或8的条码中，最后一行的前三个词 <span class="arithmatex">\(W_{r1} W_{r2} W_{r3}\)</span> 都是校验词。其计算方法由这三条公式定义：</p>
+<div class="arithmatex">\[ W_{r1} = (Z_{00}C_{r7} + \sum_{i=1}^{r-1}\sum_{j=1}^{4}Z_{ij}W_{ij})\bmod 2401 \]</div>
+<div class="arithmatex">\[ W_{r2} = (Y_{00}C_{r7} + \sum_{i=1}^{r-1}\sum_{j=1}^{4}Y_{ij}W_{ij} + Y_{r1}W_{r1})\bmod 2401 \]</div>
+<div class="arithmatex">\[ W_{r3} = (X_{00}C_{r7} + \sum_{i=1}^{r-1}\sum_{j=1}^{4}X_{ij}W_{ij} + X_{r1}W_{r1} + X_{r2}W_{r2})\bmod 2401 \]</div>
+<p>其将条码中的词按权重表进行加权后求和并与2401求余后得到。</p>
+<blockquote>
+<p>别被公式唬住，其实算起来并不难，只有加法乘法和取余。</p>
+</blockquote>
+<p>回忆一下这些单词的含义：<br>
+校验词所在行（这张条码中就是6）：<code>r</code>，词：<code>W</code>，字符：<code>C</code>，行号：<code>i</code>，列号：<code>j</code><br>
+<span class="arithmatex">\(\sum_{i=1}^{r-1}\)</span> 代表<code>i</code>从<code>1</code>开始加到<code>r-1</code>也就是<code>5</code><br>
+公式中剩下的 <code>X Y Z</code> 是权重因子，由查表得到：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49%E6%A0%A1%E9%AA%8C%E8%AF%8D%E6%9D%83%E9%87%8D%E8%A1%A8.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49%E6%A0%A1%E9%AA%8C%E8%AF%8D%E6%9D%83%E9%87%8D%E8%A1%A8.jpg"></a></p>
+<p>以这张条码的第一个校验词为例，其计算过程如下所示：</p>
+<div class="arithmatex">\[
+\begin{align}
+    W_{62} = &amp;(Y_{00}C_{67}+Y_{11}W_{11}+Y_{12}W_{12}+Y_{13}W_{13}+Y_{14}W_{14}  \\
+    &amp;+Y_{21}W_{21}+Y_{22}W_{22}+Y_{23}W_{23}+Y_{24}W_{24}  \\
+    &amp;+Y_{31}W_{31}+Y_{32}W_{32}+Y_{33}W_{33}+Y_{34}W_{34}  \\
+    &amp;+Y_{41}W_{41}+Y_{42}W_{42}+Y_{43}W_{43}+Y_{44}W_{44}  \\
+    &amp;+Y_{51}W_{51}+Y_{52}W_{52}+Y_{53}W_{53}+Y_{54}W_{54}+Y_{61}W_{61})\bmod 2401  \\
+    = &amp;(16 * 33+9 * 1220+31 * 1563+26 * 730+2 * 1355 \\
+    &amp;+12 * 2168+17 * 2180+23 * 2179+37 *2195 \\
+    &amp;+18 * 1465+22 * 534+6 * 632+27 * 1437 \\
+    &amp;+44 * 1906+15 * 583+43 * 926+39 * 1153 \\
+    &amp;+11 * 2166+13 * 2183+5 * 2190+41 * 2358+33 * 2400)\bmod2401 \\
+    = &amp;(773195)\bmod2401 = 73
+\end{align}
+\]</div>
+<p>最后一行的倒数第二个字符 <span class="arithmatex">\(C_{67}\)</span> 为一个特殊字符，其代表了Code49条码的 <strong>起始模式（Starting Mode）</strong> 。其计算方法为：</p>
+<div class="arithmatex">\[ C_{r7} = 7 * (R - 2) + M \]</div>
+<p>其中的<code>R</code>为条码的总行数，<code>M</code>为模式号。<br>
+由于这位字符对应的数据是33，行数为6，我们可以计算出这张条码使用的模式为模式5：</p>
+<div class="arithmatex">\[ 33 = 7 * (6 - 2) + 5 \]</div>
+<p>校验无误后，可以将数据中的校验字符、校验词与模式字符删除：</p>
+<blockquote>
+<p>NGA 上一开始解出的文字中包含一些无关字符就是因为没有去除校验字符。</p>
+</blockquote>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; C_{1} &amp; C_{2} &amp; C_{3} &amp; C_{4} &amp; C_{5} &amp; C_{6} &amp; C_{7} &amp; C_{8} \\
+    R_{1} &amp; 24 &amp; 44 &amp; 31 &amp; 44 &amp; 14 &amp; 44 &amp; 27 &amp;  \\
+    R_{2} &amp; 44 &amp; 12 &amp; 44 &amp; 24 &amp; 44 &amp; 23 &amp; 44 &amp;  \\
+    R_{3} &amp; 29 &amp; 44 &amp; 10 &amp; 44 &amp; 12 &amp; 44 &amp; 29 &amp;  \\
+    R_{4} &amp; 38 &amp; 44 &amp; 11 &amp; 44 &amp; 18 &amp; 44 &amp; 23 &amp;  \\
+    R_{5} &amp; 44 &amp; 10 &amp; 44 &amp; 27 &amp; 44 &amp; 34 &amp; 48 &amp;  \\
+    R_{6} &amp; 48 &amp; 48 &amp;   &amp;  &amp;  &amp;   &amp;  &amp; 
+\end{bmatrix}
+\]</div>
+<p>我们就可以使用Code49基本字符集表格将值转换为对应的字符了：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49%E5%AD%97%E7%AC%A6%E9%9B%86.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49%E5%AD%97%E7%AC%A6%E9%9B%86.jpg"></a></p>
+<p><code>'O', 'S2', 'V', 'S2', 'E', 'S2', 'R', 'S2', 'C', 'S2', 'O', 'S2', 'N', 'S2', 'T', 'S2', 'A', 'S2', 'C', 'S2', 'T', 'Sp', 'S2', 'B', 'S2', 'I', 'S2', 'N', 'S2', 'A', 'S2', 'R', 'S2', 'Y', '&lt;NS&gt;', '&lt;NS&gt;', '&lt;NS&gt;'</code></p>
+<p>我们前面提到过这张Code49条码为模式5，在模式5下，开头有一个隐含的S2字符，将其补全：</p>
+<p><code>'S2', 'O', 'S2', 'V', 'S2', 'E', 'S2', 'R', 'S2', 'C', 'S2', 'O', 'S2', 'N', 'S2', 'T', 'S2', 'A', 'S2', 'C', 'S2', 'T', 'Sp', 'S2', 'B', 'S2', 'I', 'S2', 'N', 'S2', 'A', 'S2', 'R', 'S2', 'Y', '&lt;NS&gt;', '&lt;NS&gt;', '&lt;NS&gt;'</code></p>
+<p>其中的<code>&lt;NS&gt;</code> (numeric shift) 即数字切换符有两个作用：</p>
+<ul>
+<li>与文章中提到的其它换挡码类似，用于在字符模式与数字模式间切换</li>
+<li>当不少于一个的<code>&lt;NS&gt;</code>紧跟着校验词时，其作用为占位符，不编码数据</li>
+</ul>
+<p>其中的<code>S2</code>是用来将字符转义为其他字符，以实现对完整ASCII字符的编码。因此解码的最后一步就是按照Code49 ASCII字符集表格将字符转换为ASCII字符：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Code49ASCII.jpg" data-desc-position="bottom"><img alt="" src="../../img/Code49ASCII.jpg"></a></p>
+<p>我们也就得到了这张Code49中编码的信息：<br>
+<code>overcontact binary</code> 过接双星。</p>
+<blockquote>
+<p><code>overcontact binary</code> 在网上可以找到多种翻译，不过在<a href="https://nadc.china-vo.org/astrodict/termdetails?id=21108">国家天文数据中心</a>的网站上查询到的中文是“过接双星”，因此本文中统一使用这一翻译。</p>
+</blockquote>
+<h3 id="_15">其他起始模式<a class="headerlink" href="#_15" title="Permanent link">¶</a></h3>
+<p>除上文介绍的模式5外，Code49还有其它5种模式：</p>
+<table>
+<thead>
+<tr>
+<th>模式号 M</th>
+<th>起始模式 (Starting Mode)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>字母数字模式 (Alphanumeric Mode)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>串联型字母数据模式 (Concatenate Alphanumeric Mode)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>数字模式 (Numeric Mode)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>组模式 (Group Alphanumeric Mode)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>变换字符S1，字母数字模式 (Alphanumeric Mode, Shift 1)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>变换字符S2，字母数字模式 (Alphanumeric Mode, Shift 2)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>保留 (Reserved)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>字母数字模式 (M=0)：以字母数字式编码起始。即上文中的Code49基本字符集 Table6，若遇到<code>&lt;NS&gt;</code>时切换为数字模式</li>
+<li>串联型字母数据模式 (M=1)：以字母数字式编码起始，不断扫描多张条码，每一张新条码的数据会加到上一条的末尾</li>
+<li>数字模式 (M=2)：以数字编码模式起始，若遇到<code>&lt;NS&gt;</code>时切换为字母数字模式</li>
+<li>组模式：以字母数字式编码起始，将多个条码的数据使用组方式连接，并可以保证无论扫描顺序如何，数据都可保持正确的顺序</li>
+<li>变换字符S1，字母数字模式：以字母数字式编码起始，开头带有一个隐含的<code>S1</code></li>
+<li>变换字符S2，字母数字模式：以字母数字式编码起始，开头带有一个隐含的<code>S2</code></li>
+</ul>
+<blockquote>
+<p>组模式与数字模式的编码方式本文不涉及，若有需要可参考原始资料</p>
+</blockquote>
+<h3 id="使用程序解码">使用程序解码<a class="headerlink" href="#使用程序解码" title="Permanent link">¶</a></h3>
+<p>上述 Code49 的解码过程较为复杂，所以我们可以使用程序进行辅助。<br>
+在收到包裹的当天，FUTURE 攻坚组就基于<a href="https://github.com/lukecyca/code49">lukecyca/code49</a>编写了<a href="https://github.com/theTeamFuture/code49-decoder">theTeamFuture/code49-decoder</a>用于 Code49 解码。不过 FUTURE 攻坚组的程序是以模式0进行解码的，因此解码的结果是全大写的。此外解码的过程中忽略了校验词等，因此解码下文中的第三阶段条码时会出现数据缺失的问题。</p>
+<p>基于以上原因，我在 FUTURE 攻坚组程序的基础上继续开发了<a href="https://github.com/Leo-455/code49-decoder">Leo-455/code49-decoder</a>，加入了对模式5的支持和校验词检查。</p>
+<p>首先我们仍需要手动将条码读取为数据并输入进<code>txt</code>文件中，运行程序后，将会按照上文手动解码的步骤输出过程和结果：</p>
+<div class="highlight"><pre><span></span><code>Value:
+Row1: [1220, 1563, 730, 1355]
+Row2: [2168, 2180, 2179, 2195]
+Row3: [1465, 534, 632, 1437]
+Row4: [1906, 583, 926, 1153]
+Row5: [2166, 2183, 2190, 2358]
+Row6: [2400, 73, 835, 1643]
+
+Character Value:
+Row1: [24, 44, 31, 44, 14, 44, 27, 32] Correct!
+Row2: [44, 12, 44, 24, 44, 23, 44, 39] Correct!
+Row3: [29, 44, 10, 44, 12, 44, 29, 16] Correct!
+Row4: [38, 44, 11, 44, 18, 44, 23, 26] Correct!
+Row5: [44, 10, 44, 27, 44, 34, 48, 6] Correct!
+Row6: [48, 48, 1, 24, 17, 2, 33, 26] Correct!
+
+Total Code Check: Correct!
+
+Mode:5
+
+Code Character(Without Check Characters):
+['S2', 'O', 'S2', 'V', 'S2', 'E', 'S2', 'R', 'S2', 'C', 'S2', 'O', 'S2', 'N', 'S2', 'T', 'S2', 'A', 'S2', 'C', 'S2', 'T', 'Sp', 'S2', 'B', 'S2', 'I', 'S2', 'N', 'S2', 'A', 'S2', 'R', 'S2', 'Y', '&lt;NS&gt;', '&lt;NS&gt;', '&lt;NS&gt;']
+
+decode SUCCESS!
+Result:
+overcontact binary
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>程序的具体用法请参考<a href="https://github.com/Leo-455/code49-decoder">文档</a><br>
+需要注意的是这个程序还目前还很不完善，仅支持字母编码，不支持数字编码，因此仅部分支持模式0、4、5，其它模式均不支持。</p>
+</div>
+<p>上文中提到将数据转化为值的表由于过长难以手动查找，在<a href="https://github.com/lukecyca/code49/blob/master/code49/__init__.py">这里</a>可以找到其数字化版本。数据的值就是其在相应列表中的索引。</p>
+<h2 id="_16">迷茫与等待<a class="headerlink" href="#_16" title="Permanent link">¶</a></h2>
+<p>到这里，我们虽然解出了很多信息，但整场解谜还有太多的疑问没能得到解答，没人知道解谜是否结束。在之后的时间里，大家提出了很多猜想，从木星幻方到脑电波，pv4的几乎每一帧都被分析过了，但都没有什么进展。时间一天天的过去，除了偶尔有新PV发布的时候，大家逐渐的将解谜忘在脑后了，只有lynchpin页面的数字仍然在一天一天不停的循环着。</p>
+<h2 id="bymyside">bymyside<a class="headerlink" href="#bymyside" title="Permanent link">¶</a></h2>
+<p>2025年2月14日，游戏<a href="https://www.bilibili.com/opus/1033650228486471687">热更新</a>之后，主线任务完成后的图片被替换了。</p>
+<blockquote>
+<p>图片路径 <code>Android\spritepack\ui_main_mission_bg_0</code><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear_2025.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear_2025.png"></a></p>
+</blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>解包出的图片与游戏中的图片比例不同</p>
+</div>
+<p>如果你还有印象，之前的图片是回声测试解谜<sup id="fnref2:echo-puzzle"><a class="footnote-ref" href="#fn:echo-puzzle">10</a></sup>中用过的一条线索：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear.png"></a></p>
+<p>显然，这张新图片中也隐藏着一些信息。</p>
+<p>仔细观察这张图片，图中似乎是PV4中的一段。而Thank you for your support这段文字下面隐约能看到一些符号，处理后可以看出，是我们前面提到过的盲文。
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE.png"></a></p>
+<p>中间的第三四个符号难以看清，但可根据前后文猜测：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE%2B%E6%89%93%E6%A0%BC.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE%2B%E6%89%93%E6%A0%BC.png"></a></p>
+<!--与一阶段中的”standbyherside”相呼应。这样的处理在PV3也同样出现过-->
+
+<div class="highlight"><pre><span></span><code>⠃⠽⠍⠽⠎⠊⠙⠑
+bymyside
+</code></pre></div>
+<p>继续观察这张图片，图片的左右两边还分布着被切成了两半的 Code49 的条码。首先将其拼接并读取出数据：</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Code49 具体的解码过程在<a href="#code49">上文</a>中已经详细描述过，这里不再赘述。</p>
+</div>
+<blockquote>
+<p>拼接
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/stage3_c49.png" data-desc-position="bottom"><img alt="" src="../../img/stage3_c49.png"></a></p>
+<p>拼接+打格
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/stage3_c49_%E6%89%93%E6%A0%BC.png" data-desc-position="bottom"><img alt="" src="../../img/stage3_c49_%E6%89%93%E6%A0%BC.png"></a></p>
+</blockquote>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; &amp; W_{1} &amp; W_{2} &amp; W_{3} &amp; W_{4} &amp; &amp; \\
+    R_{1}  &amp;  11 &amp; 13412122 &amp; 31212214 &amp; 12111433 &amp; 42112321 &amp; 4 \\
+    R_{2}  &amp;  11 &amp; 21225211 &amp; 12312331 &amp; 12152122 &amp; 31131421 &amp; 4 \\
+    R_{3}  &amp;  11 &amp; 11241142 &amp; 11151232 &amp; 11311315 &amp; 41131141 &amp; 4
+\end{bmatrix}
+\]</div>
+<p>手动或使用程序解码后可得到相同的答案 <code>bymyside</code></p>
+<p>同样，将这段文字加到官网后面即可得到<a href="https://ak.hypergryph.com/bymyside">第三个网站</a>，里面有一个与一阶段类似的登录入口，但没有其他信息。<br>
+经过尝试，用户名为<code>VFTS352</code>，密码为<code>48399110</code></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用户名大小写不敏感</p>
+</div>
+<blockquote>
+<p>用户名在刚解出<a href="#手动解码">过接双星</a>的时候大家就注意到它了，因为这颗星还是挺有名的，如果搜过接双星或者overcontact binary基本上前几个结果就是它。<br>
+密码在还不知道lynchpin页面的百分数是循环的时候，很多人就猜到信息会不会是这些数字的差，因此百分数循环完一次的时候这串数字也就解出来了。<br>
+所以实际上这两串文本都是早早就有了，只是当时大家并不知道这就是网站的用户名和密码。因此很快就被试出来了。</p>
+</blockquote>
+<p>VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是被发现的最大最热的过接双星。<br>
+双星指的是互绕公共质量中心作周期性轨道运动的两个恒星级天体系统（广义上的双星还包括视双星）即两颗恒星互相围绕着对方运动。而在过接双星中，这两颗恒星的距离很近，以至于它们的大气连接在了一起，形成一个让人印象深刻的形如漏斗的形状：<sup id="fnref:vfts352_paper"><a class="footnote-ref" href="#fn:vfts352_paper">19</a></sup> <sup id="fnref:vfts352_news"><a class="footnote-ref" href="#fn:vfts352_news">18</a></sup>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/eso1540a.jpg" data-desc-position="bottom"><img alt="" src="../../img/eso1540a.jpg"></a></p>
+<p>而密码则是 lynchpin 网站不断循环的百分数的增量。</p>
+<p>登录成功后会跳转回lynchpin网站，这时我们可以发现网站的页面变了。在背景上有两个圆环在运动，似乎是双星系统的一种表示。除此之外，在四周还有四个闪烁的圆，在上面使用的图片中同样可以看到。而最特别的一点则是这个网站需要登录你的游戏账号。登陆后是一个心理测试。</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>跳转后会附带一个名为<code>puzzle</code>的 Cookie 。清除 Cookie 后即可回到原来的 lynchpin 页面。</p>
+</div>
+<h2 id="_17">网页测试<a class="headerlink" href="#_17" title="Permanent link">¶</a></h2>
+<p>网页测试的全部内容如下：</p>
+<blockquote>
+<p>原始内容可以通过抓包得到。<br>
+<code>https://ak.hypergryph.com/lynchpin/api/detail</code>
+存档在<a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs/blob/master/docs/lynchpin_test_api_zh.json">这里</a></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options T</th>
+<th>选项 options F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1</td>
+<td>最近发生的许多事情都令你感到疑惑，并且难以接受。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>你认为自己被他人赋予了难以看到希望的使命。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>你怀疑自己很长一段时间以来的判断和选择出现了错误，并且认为自己是时候放弃一些事情了。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>感谢您的配合，\n接下来，我将询问你对一些具体观念的看法，以此来检验你的判断与逻辑能力。\n准备好了吗？</td>
+<td>我会坦诚相告。</td>
+</tr>
+</tbody>
+</table>
+<p><font color="#f44739"></font></p><font color="#f44739">
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options T</th>
+<th>选项 options F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q4</td>
+<td>个体生命的价值会因其认知与行为能力而有所区别。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td>存续是文明的第一目的。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>在上一条问题的前提下，文明的价值同样可以被衡量比较。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q7</td>
+<td>文明的目的间接构成了其中每一个个体生命的行为准则。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q8</td>
+<td>在上一条问题的前提下，文明的准则，是个体生命对抗注定的毁灭与虚无的唯一答案。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q9</td>
+<td>生物生命不是唯一的生命形态。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q10</td>
+<td>没有实现概率的希望是一种谎言。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+</tbody>
+</table>
+</font><p><font color="#f44739"></font></p>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options 0</th>
+<th>1</th>
+<th>0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G2 Q10T</td>
+<td>那你现在又在坚持什么呢？</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>G2 Q10F</td>
+<td>这就是你现在坚持这些荒唐举动的理由吗？</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>G3 0</td>
+<td>你开始产生戒备了？</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>G3 1</td>
+<td>请不要怀有无必要的戒备，我更希望你将这当作一场正常的谈心。\n现在，请仔细回想自己过往的一切，然后回答对以下问题的看法。\n请敞开心扉，好吗？</td>
+<td>同意</td>
+<td>不同意</td>
+<td>好的</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options T</th>
+<th>选项 options F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q11</td>
+<td>有理由的背叛应当被原谅。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q12</td>
+<td>并非出于自私的隐瞒不该被当作一种欺骗。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q13</td>
+<td>你会理解我的。</td>
+<td>同意</td>
+<td>我会有自己的选择 <em>（隐藏一段时间后出现）</em></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G4</td>
+<td>测试结束，感谢你的配合。\n请相信，你所做的一切选择都是有意义的。</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p>通过<code>"due": "q10",</code>可猜到 G2 显示的结果取决于 Q10 的 T/F 。经过试验可验证猜测正确：
+</p><div class="highlight"><pre><span></span><code><span class="nt">"g2"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"due"</span><span class="p">:</span><span class="w"> </span><span class="s2">"q10"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"contents"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"那你现在又在坚持什么呢？"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"f"</span><span class="p">:</span><span class="w"> </span><span class="s2">"这就是你现在坚持这些荒唐举动的理由吗？"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span>
+<span class="w">      </span><span class="p">},</span>
+</code></pre></div><p></p>
+<p>从响应中的<code>"affect": true,</code>字段可猜到，结果页面的七个 T/F 为 Q4-Q10 的答题结果。经过试验可验证猜测正确：
+</p><div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"q4"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"个体生命的价值会因其认知与行为能力而有所区别。 "</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"affect"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"同意"</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"不同意"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">},</span>
+</code></pre></div><p></p>
+<p>如果你的T多，界面背景为白色，F多则为蓝色。下方的黑白条同样代表着T与F的比例。</p>
+<blockquote>
+<p>网页最早有bug导致T多显示为蓝色，如果你有这种情况，现在刷新一下就能显示正确的颜色。</p>
+</blockquote>
+<p>从这个 API 可查询到答题结果：
+</p><div class="highlight"><pre><span></span><code><span class="c1">// https://ak.hypergryph.com/lynchpin/api/status</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="nt">"code"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"data"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"selection"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"q1"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q2"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q3"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q4"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q5"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q6"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q7"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q8"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q9"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q10"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q11"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q12"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q13"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"myResult"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"rank"</span><span class="p">:</span><span class="w"> </span><span class="mi">35924</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">"msg"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+<span class="p">}</span>
+</code></pre></div>
+其中结果为白的 value 为 true ，蓝的为 false 。<p></p>
+<p><code>"rank": 35924</code>为页面下面的序号，基本可以确认为答题顺序。</p>
+<p>页面中间的单词<code>synchronized</code>意为“已同步”。</p>
+<h3 id="日服">日服<a class="headerlink" href="#日服" title="Permanent link">¶</a></h3>
+<p>2025年8月7日，日服X（推特）官号发布了一条<a href="https://x.com/ArknightsStaff/status/1953361577669013973?s=20">推文</a>：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E6%97%A5%E6%9C%8D%E6%8E%A8%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E6%97%A5%E6%9C%8D%E6%8E%A8%E6%96%87.png"></a></p>
+<p>同时附带了一张图片：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Gxu8ADmawAA9S73.jpg" data-desc-position="bottom"><img alt="" src="../../img/Gxu8ADmawAA9S73.jpg"></a></p>
+<p>图片下部的莫尔斯电码为：
+</p><div class="highlight"><pre><span></span><code>.-/.-./-.-/-./../--./..../-/.../.-.-.-/.---/.--./-..-./
+.-../-.--/-./-.-./..../.--./../-.
+</code></pre></div><p></p>
+<p>解码后的内容为：<code>ARKNIGHTS.JP/LYNCHPIN</code><br>
+指向日服的问卷网站 https://arknights.global/lynchpin</p>
+<p>题目内容<a href="https://www.bilibili.com/video/BV1EuKKeXE9Z?p=2">见此</a></p>
+<h3 id="_18">国际服<a class="headerlink" href="#_18" title="Permanent link">¶</a></h3>
+<p>2025年8月8日 (UTC +8)，国际服的X（推特）官号发布了一条类似的的<a href="https://x.com/ArknightsEN/status/1953667488258142458?s=20">推文</a>：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E5%9B%BD%E9%99%85%E6%9C%8D%E6%8E%A8%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E5%9B%BD%E9%99%85%E6%9C%8D%E6%8E%A8%E6%96%87.png"></a></p>
+<p>附带的图片基本相同：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/GxzGKtnbsAAwRyX.png" data-desc-position="bottom"><img alt="" src="../../img/GxzGKtnbsAAwRyX.png"></a></p>
+<p>图片下部的莫尔斯电码为：
+</p><div class="highlight"><pre><span></span><code>.-/.-./-.-/-./../--./..../-/.../.-.-.-/--./.-../---/-.../.-/.-..
+-..-./.-../-.--/-./-.-./..../.--./../-.
+</code></pre></div><p></p>
+<p>解码后内容为：<code>ARKNIGHTS.GLOBAL/LYNCHPIN</code><br>
+指向国际服的问卷网站 https://arknights.global/lynchpin</p>
+<p>题目内容<a href="https://www.bilibili.com/video/BV1EuKKeXE9Z?p=3">见此</a></p>
+<h3 id="_19">韩服<a class="headerlink" href="#_19" title="Permanent link">¶</a></h3>
+<p>韩服的<a href="https://x.com/ArknightsKorea/status/1953367403024531609?s=20">推文</a>也与2025年8月7日发布：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E9%9F%A9%E6%9C%8D%E6%8E%A8%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E9%9F%A9%E6%9C%8D%E6%8E%A8%E6%96%87.png"></a></p>
+<p>附带的图片也基本相同：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/GxuoQStawAAq2k4.jpg" data-desc-position="bottom"><img alt="" src="../../img/GxuoQStawAAq2k4.jpg"></a></p>
+<p>图片下部的莫尔斯电码为：
+</p><div class="highlight"><pre><span></span><code>.-/.-./-.-/-./../--./..../-/.../.-.-.-/-.-/.-./
+-..-./.-../-.--/-./-.-./..../.--./../-.
+</code></pre></div><p></p>
+<p>解码后内容为：<code>ARKNIGHTS.KR/LYNCHPIN</code></p>
+<p>甚至官方直接下场发了答案<br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%A6%81%E6%AD%A2%E8%87%AA%E5%AF%BC%E8%87%AA%E6%BC%94.png" data-desc-position="bottom"><img alt="" src="../../img/%E7%A6%81%E6%AD%A2%E8%87%AA%E5%AF%BC%E8%87%AA%E6%BC%94.png"></a></p>
+<h2 id="_20">分支剧情<a class="headerlink" href="#_20" title="Permanent link">¶</a></h2>
+<details class="info">
+<summary>该剧情分支的选择逻辑</summary>
+<p>在<a href="https://prts.wiki/w/15-17_“她”/END/SP1">这里</a>可以找到部分源码：</p>
+<div class="highlight"><pre><span></span><code>#FUNCTION story_lynchpin:
+  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+  IF date_flag == TRUE:
+    SUSPEND
+  INIT test_result = #_Lynchpin_Get_Test_Result()
+  IF test_result == VOID:
+    SUSPEND
+
+
+  IF test_result == "ACCEPT":
+    INIT lynchpin_accept
+    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+    #Set_Current_Story(lynchpin_accept)
+  ELSE IF test_result == "REJECT":
+    INIT lynchpin_reject
+    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+    #Set_Current_Story(lynchpin_reject)
+EXPORT_CHUNK story_lynchpin TO _story -&gt; story_content 
+</code></pre></div>
+<p>其中
+</p><div class="highlight"><pre><span></span><code>  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+  IF date_flag == TRUE:
+    SUSPEND
+</code></pre></div>
+似乎表明这一分支剧情仅在<code>2025-4-21 4:00</code>前展示，但不知为何，此时我们打开明日方舟仍能看到分支剧情。<p></p>
+<p>在下面这段中：
+</p><div class="highlight"><pre><span></span><code>  IF test_result == "ACCEPT":
+    INIT lynchpin_accept
+    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+    #Set_Current_Story(lynchpin_accept)
+  ELSE IF test_result == "REJECT":
+    INIT lynchpin_reject
+    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+    #Set_Current_Story(lynchpin_reject)
+</code></pre></div>
+结果为<a href="#结果为白的剧情">白</a>的是<code>lynchpin_accept</code>和<code>I_BELIEVE.PRIESTESS</code><p></p>
+<p>结果为<a href="#结果为蓝的剧情">蓝</a>的是<code>lynchpin_reject</code>和<code>I_REFUSE.PRIESTESS</code></p>
+<p>这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。</p>
+</details>
+<p>下面我们就分别看看这三种剧情：</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>仅包括差分部分的部分文字内容。</p>
+</div>
+<p>首先是没有做过测试的剧情，将会直接进入到甲板上与普瑞塞斯交战。（原始文件可以在<a href="https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end.txt">这里</a>找到）</p>
+<h4 id="结果为白的剧情">结果为白（分支01）的剧情<a class="headerlink" href="#结果为白的剧情" title="Permanent link">¶</a></h4>
+<blockquote>
+<p>原始文件可以在<a href="https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">这里</a>找到
+</p><div class="highlight"><pre><span></span><code>[name="普瑞赛斯"]你看上去有些低落，{@nickname}。
+[name="普瑞赛斯"]是什么原因呢？愿意与我分享吗？
+[name="预言家"]QHU9112，又一个褪色的星系。
+[name="预言家"]这是新一轮的涨潮，波及我们周围的仅仅是第一波前浪，祂的到来比我们预算的还要快一些。
+[name="预言家"]我们的时间不多了......
+[name="普瑞赛斯"]不过我们已经做好准备了，对吗？
+[name="普瑞赛斯"]我们已经种下了希望的种子，接下来，只需要静待它长出答案即可。
+[name="普瑞赛斯"]不要担心，就当作是一次寻常的休眠吧。除了时间要稍微漫长一点，和以往的时间旅行并无本质不同。
+[name="普瑞赛斯"]何况这一次，我会在你身边的。
+[name="普瑞赛斯"]我希望在跨越了寂静的永夜后，再次睁开眼时，还能第一时间看到你。
+[name="预言家"]可我们的辩论依然没有得出一个答案......
+[name="预言家"]源石是我们最后的希望，我们几乎别无他法。我们必须要明确谨慎地选择道路。
+[name="普瑞赛斯"]......
+普瑞赛斯轻轻拉起了身边人的手。
+她没有说出口的思绪，在这间思维共振室中化为有形的画面，那是一个个象征着欣喜与希望的图形。
+她的目光诚挚，没有丝毫阴霾。
+[name="普瑞赛斯"]{@nickname}，我从来没有忘记我们的辩题。我们之间也不应存在任何保留。
+[name="普瑞赛斯"]看，当我们谈及属于我们的未来时，这就是我心中所想。我们应该是怀着同样的期待的。
+[name="普瑞赛斯"]嵌于我们思维中的同样的灰质销钉，也是将我们连接在一起的纽带。
+[name="普瑞赛斯"]你我的思维因此得以紧密相连，直到我们的意识随整个宇宙共同寂灭。
+[name="普瑞赛斯"]我们的思想交互碰撞，争论不休，却正因如此，我们才最能理解彼此的本性。
+[name="普瑞赛斯"]我很确信，对未来怀有期冀是我们的秉性，我们是彼此在这片虚无的星海中的锚点。
+[name="预言家"]哪怕我们对于源石的分歧终究无法统一？我们所选择的道路终究无法共存......
+[name="预言家"]普瑞赛斯，我不确定......
+[name="普瑞赛斯"]既然如此，我们就继续等待吧。
+[name="普瑞赛斯"]你现在还不愿意进入休眠，没有关系，我们还有一些时间。
+[name="普瑞赛斯"]我们可以一起阅览DWDB中保存的典籍，宇宙间也还有不少可供我们解读的死去的行星留下的诗句。
+[multiline(name="普瑞赛斯")]在你自己下定决心之前，我都不会强求你——
+[multiline(name="普瑞赛斯",end=true)]我永远不会将自己的意志强加于你。
+[name="普瑞赛斯"]{@nickname}，我会等待，等到你自己做出与我站在一起的选择。
+[name="预言家"]普瑞赛斯......
+[name="普瑞赛斯"]放轻松一点，{@nickname}，最近的观测工作让你过于疲惫了。
+[name="普瑞赛斯"]闭上眼休息一会吧，我来帮你播放一段遥远的恒星用引力弹奏的和弦，你会有一个好梦的。
+[Sticker(id="st1", multi = true, text="&lt;color=#000000&gt;晚安，{@nickname}。&lt;/color&gt;", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="&lt;color=#000000&gt;直到时间的尽头，我们跨过了归于静寂的宇宙。&lt;/color&gt;", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="&lt;color=#000000&gt;\n\n我会在那个世界等你。&lt;/color&gt;", block = true)]
+</code></pre></div><p></p>
+</blockquote>
+<h4 id="结果为蓝的剧情">结果为蓝（分支02）的剧情<a class="headerlink" href="#结果为蓝的剧情" title="Permanent link">¶</a></h4>
+<blockquote>
+<p>原始文件可以在<a href="https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">这里</a>找到
+</p><div class="highlight"><pre><span></span><code>[name="预言家"]我们已经走出去很远了，恐怕再继续探索，也没有太大的意义了。
+[name="预言家"]离我进入休眠已经过去了一万个自然日，泰拉的变化依然有限。
+[name="预言家"]来自塔卫二的生命的火种还没有壮大。我往日的同伴，他们埋下的那几颗希望的种子，也迟迟没有发芽的迹象。
+[name="AMa-10"]（表示沮丧的动作） 
+[name="预言家"]失望吗？不......对这个结果，我也早有预期就是了。
+[name="预言家"]我错估了一切发展的进度，这是一个错误的时间，我所能做的事也十分有限。
+[name="预言家"]时间......我需要更多的时间。
+[name="预言家"]我不能继续浪费这具身体的寿命了，我必须要回那座石棺继续沉睡，等待更成熟的时机。
+[name="预言家"]......我不得不承认，我违背了诺言，这的确是一种背叛。
+[name="预言家"]只是因为我依然热爱着生命，我没有办法做出希望以外的选择。
+[name="预言家"]但是恐怕，她已经预料到了我提前苏醒的举动。
+[name="预言家"]我在我休眠的石棺中，发现了修改灰质销钉的程序。
+[name="AMa-10"]（表示疑问的动作）
+[name="预言家"]那是诞生在失落时代的技术，用以坚定我们的思维还有信念，若非如此，许多人的意志恐怕不足以支撑过那段没有尽头的绝望。
+[name="预言家"]我和她共同度过了那段时间......
+[name="预言家"]毫无疑问，她是最了解我的人，也是最理解我的人。也正因如此，与她的分歧，是我最深的遗憾。
+[name="预言家"]她预料到了我的举动，隐藏在石棺中的程序随着我的苏醒而启动。它会修改我的认知，还有“辩论”的目的......
+[name="预言家"]而我必须回到那座唯一的石棺来延续我的生命，尽管那意味着......
+[name="预言家"]......我的时间不多了。
+[name="预言家"]AMa-10......
+[name="预言家"]不，我不应该再这样称呼你了。
+[name="预言家"]这是一个代号，一种机械造物的代号。我应该给你起一个真正的名字。
+[name="预言家"]方解石......光线在晶体中折射出两种不同的偏振光，那是很美丽的现象，和你很像。
+[name="预言家"]Calcite......Kal'tsit......就叫你凯尔希吧。你喜欢这个名字吗？
+[name="AMa-10"]（表示喜悦的动作） 
+[name="预言家"]还有一些我来不及做到的事，我希望，能由你代我去完成。
+[name="预言家"]......
+[name="预言家"]凯尔希，我希望你能去保护这片大地上的生命。
+[name="预言家"]新生的文明总是脆弱，艰难的环境却绝不会因此多半分仁慈。
+[name="预言家"]插手文明的发展是一种傲慢，但我们的机会已经不多了，我也不知道这是否是我们仅有的机会。
+[name="预言家"]文明循环往复，总是不可避免地重复歧路。他们会陷入暴力的争斗，无法自证的思维陷阱，自我怀疑的绝路......
+[name="预言家"]这些事情都没有办法避免，但只是一点微小的偏差就足以让一个文明万劫不复。文明存在本身就是一种奇迹......
+[name="预言家"]所以凯尔希，我希望你可以去指引他们。
+[name="预言家"]双生循环的结构可以让你拥有近乎无限的生命，你可以陪伴拙稚的文明发展，你可以运用你的知识，去引导他们走上可以前行的道路。
+[name="预言家"]这是一项艰难的使命，但是你或许可以做到，你应该——
+一阵沉默。
+富于激情的演说戛然而止，预言家沉默地看了看眼前纤细精巧的机械生命，又看了看远处半隐藏在风沙中的群山。
+[name="预言家"]......
+[name="预言家"]不......
+[name="预言家"]......忘了我刚才说的吧，凯尔希，忘了它们。
+[name="预言家"]走吧。凯尔希。先去周围看看，再去远一些的山那头看看。去寻找生命的痕迹，去寻找存在的形式。
+[name="预言家"]......我得回去了。等到你需要的时候，就唤醒我吧。
+[name="预言家"]凯尔希，我希望你去做的事，或者说，我赋予你的使命，只有一个。
+[name="预言家"]去找到你自己吧。
+[name="预言家"]去寻找生命的痕迹，去寻找希望与未来。
+[name="预言家"]凯尔希......自己去得出答案吧。
+[Subtitle(text="......凯尔希。", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="你已经寻找到自己生命的意义了吗？", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+</code></pre></div><p></p>
+</blockquote>
+<h3 id="_21">其它服务器分支剧情<a class="headerlink" href="#_21" title="Permanent link">¶</a></h3>
+<blockquote>
+<p>原始文本链接：</p>
+</blockquote>
+<ul>
+<li>国际服：<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end.txt">原始</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">蓝色</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">白色</a>  </li>
+<li>日服：<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end.txt">原始</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">蓝色</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">白色</a>  </li>
+<li>韩服：<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end.txt">原始</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">蓝色</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">白色</a>  </li>
+</ul>
+<h2 id="_22">结尾<a class="headerlink" href="#_22" title="Permanent link">¶</a></h2>
+<p>到这里，PV4解谜的大部分内容都有了答案，这场耗时将近一年的解谜活动落下了帷幕。这次解谜算是迄今为止明日方舟规模最大的一次解谜活动，乐趣与难度并存，可以说是十分成功的。这也是第一次解谜的内容对游戏中出现的剧情产生影响。除此之外，解谜中仍然存在一些无法解释的内容，比如<a href="#lynchpin-网站">上文</a>提到过lynchpin网页背景噪声中疑似隐藏的信息等等。至于PV4本身也有很多很有意思的内容，比如开头电视机上的文字等等。</p>
+<h2 id="_23">推荐阅读<a class="headerlink" href="#_23" title="Permanent link">¶</a></h2>
+<blockquote>
+<p>推荐不分先后顺序</p>
+</blockquote>
+<ul>
+<li><a href="https://ngabbs.com/read.php?tid=40003975">NGA 解谜主贴</a> 基本完整记录了解谜的全过程，不过由于楼层数太高，全看完恐怕有些困难。可以根据<a href="#时间线">时间</a>进行检索。  </li>
+<li><a href="https://prts.wiki/w/ORACLE_DATABASE/index">PRTS wiki</a> PRTS 上关于这次与之前解谜的介绍。</li>
+<li><a href="https://www.skland.com/article?id=1826960">明日方舟五周年PV-4谜题梳理</a> / <a href="https://www.skland.com/article?id=1943793">PV4第二阶段解谜中期报告#1</a> FUTURE 攻坚组的解谜报告。</li>
+<li><a href="https://docs.qq.com/doc/DQ0tuTU53VExGemNp">明日方舟NGA社区解密群 经验总结</a> 有关于 ITA2、Code49和一些常见编解码与加密技术的介绍。</li>
+<li><a href="https://ngabbs.com/read.php?tid=25809449">[ITA2氵] 教你肉眼阅读国际电报码——大解码表计划 (ITA2篇)</a> 关于 ITA2 的介绍。</li>
+<li><a href="https://ngabbs.com/read.php?tid=25594553">[盲文氵] 教你看懂盲文——大解码表计划 (布莱叶盲文篇)</a> 关于盲文的介绍。</li>
+<li><a href="https://ngabbs.com/read.php?tid=25356636">[条形码氵] 教你肉眼扫描条形码——大解码表计划 (Code39篇)</a> 关于 Code39 条码的介绍，尽管这次解谜中没出现，但在之前的一些彩蛋中出现过。</li>
+<li><a href="https://docs.qq.com/sheet/DZmFvZkpPUGtVR1Fl">PV4解密假说收集</a> / <a href="https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw">PV4解密包裹图片+录音汇总.</a> 社区共享文档</li>
+</ul>
+<h2 id="时间线">时间线<a class="headerlink" href="#时间线" title="Permanent link">¶</a></h2>
+<p>本章会简要介绍上文 PV4 解谜中主要节点的<strong>大致</strong>时间点</p>
+<ul>
+<li><code>2024-04-27 21:20</code> PV4 视频发布</li>
+<li><code>2024-04-27 晚上</code> 明显线索被发现</li>
+<li><code>2024-04-28 12:22</code> 解谜网站被发现（NGA 主贴发布）</li>
+<li><code>2024-04-28 13:40</code> NGA 解出用户名，进入网站</li>
+<li><code>2024-04-28 14:38</code> 网站更新</li>
+<li><code>2024-04-28 17:00</code> FUTURE 攻坚组发布《明日方舟五周年PV-4谜题梳理》<sup id="fnref3:team-future-report#1"><a class="footnote-ref" href="#fn:team-future-report#1">9</a></sup></li>
+<li><code>2024-05-10</code> 收到快递确认短信</li>
+<li><code>2024-05-16 09:00</code> 开始收到包裹</li>
+<li><code>2024-05-16 23:00</code> 解出 <code>overcontact binary</code></li>
+<li><code>2024-05-17 10:00</code> 卡片基本到齐</li>
+<li><code>2024-05-18</code> 进入<code>standbyherside</code>网站的第二种方式被发现
+<sup id="fnref2:standbyherside-way2"><a class="footnote-ref" href="#fn:standbyherside-way2">2</a></sup></li>
+<li><code>2024-05-19</code> FUTURE 攻坚组发布《PV4第二阶段解谜中期报告#1》<sup id="fnref4:team-future-report#2"><a class="footnote-ref" href="#fn:team-future-report#2">13</a></sup></li>
+<li><code>2025-02-14 16:10</code> 主线任务完成图片被替换</li>
+<li><code>2025-02-14 17:00</code> 解出问卷网站</li>
+<li><code>2025-02-14 17:45</code> 进入问卷网站</li>
+<li><code>2025-08-07</code> 外服<a href="#日服">推文</a>发布</li>
+</ul>
+<h2 id="_24">其它<a class="headerlink" href="#_24" title="Permanent link">¶</a></h2>
+<p>这部分收录了一些附加信息和无法被证实的内容与猜想。</p>
+<h3 id="_25">一阶段中的恒星<a class="headerlink" href="#_25" title="Permanent link">¶</a></h3>
+<p>一阶段线索中的恒星全部是双星系统，在整场解密中“双星”这一意象出现了很多次。当然，这也有可能仅仅是巧合，毕竟双星系统是宇宙中最常见的恒星系统。</p>
+<h3 id="lynchpin">Lynchpin 网页的循环<a class="headerlink" href="#lynchpin" title="Permanent link">¶</a></h3>
+<p>现在我们知道了网页上显示的数字是循环的，随之而来的问题是，循环究竟是从哪里开始的？<br>
+我个人认为就是从 0% 开始的，因为</p>
+<ol>
+<li>在后面解三阶段的密码时，是从 0%开始算的。  </li>
+<li>三阶段网站更新后的第二天，循环被重置回了 0%  </li>
+</ol>
+<div class="footnote">
+<hr>
+<ol>
+<li id="fn:ITA2">
+<p><a href="https://en.wikipedia.org/wiki/Baudot_code#ITA2">Baudot code-wikipedia</a>&nbsp;<a class="footnote-backref" href="#fnref:ITA2" title="Jump back to footnote 1 in the text">↩</a></p>
+</li>
+<li id="fn:standbyherside-way2">
+<p><a href="https://www.skland.com/article?id=1944750">交叉验证已确认-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:standbyherside-way2" title="Jump back to footnote 2 in the text">↩</a><a class="footnote-backref" href="#fnref2:standbyherside-way2" title="Jump back to footnote 2 in the text">↩</a></p>
+</li>
+<li id="fn:Equatorial-coordinate-system">
+<p><a href="https://en.wikipedia.org/wiki/Equatorial_coordinate_system">Equatorial coordinate system-wikipedia</a>&nbsp;<a class="footnote-backref" href="#fnref:Equatorial-coordinate-system" title="Jump back to footnote 3 in the text">↩</a></p>
+</li>
+<li id="fn:terra-language">
+<p><a href="https://prts.wiki/w/泰拉文字">泰拉文字-PRTSwiki</a>&nbsp;<a class="footnote-backref" href="#fnref:terra-language" title="Jump back to footnote 4 in the text">↩</a></p>
+</li>
+<li id="fn:Braille">
+<p><a href="https://zh.wikipedia.org/wiki/盲文">盲文-维基百科</a>&nbsp;<a class="footnote-backref" href="#fnref:Braille" title="Jump back to footnote 5 in the text">↩</a></p>
+</li>
+<li id="fn:stage1password">
+<p>NGA 解谜主贴<a href="https://ngabbs.com/read.php?tid=40003975&amp;page=19#363">#363</a>&nbsp;<a class="footnote-backref" href="#fnref:stage1password" title="Jump back to footnote 6 in the text">↩</a></p>
+</li>
+<li id="fn:be_aware_of_lynchpin">
+<p>图片来自 NGA 解谜主贴<a href="https://ngabbs.com/read.php?tid=40003975&amp;page=31#612">#612</a>&nbsp;<a class="footnote-backref" href="#fnref:be_aware_of_lynchpin" title="Jump back to footnote 7 in the text">↩</a></p>
+</li>
+<li id="fn:forget-password">
+<p>图片来自 NGA 解谜主贴<a href="https://ngabbs.com/read.php?tid=40003975&amp;page=39#767">#767</a>&nbsp;<a class="footnote-backref" href="#fnref:forget-password" title="Jump back to footnote 8 in the text">↩</a></p>
+</li>
+<li id="fn:team-future-report#1">
+<p><a href="https://www.skland.com/article?id=1826960">明日方舟五周年PV-4谜题梳理-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:team-future-report#1" title="Jump back to footnote 9 in the text">↩</a><a class="footnote-backref" href="#fnref2:team-future-report#1" title="Jump back to footnote 9 in the text">↩</a><a class="footnote-backref" href="#fnref3:team-future-report#1" title="Jump back to footnote 9 in the text">↩</a></p>
+</li>
+<li id="fn:echo-puzzle">
+<p><a href="https://weibo.com/ttarticle/p/show?id=2309404301562762634017">给博士——一封来自″CLOSURE″的隐秘信件-微博-_GORIE</a>&nbsp;<a class="footnote-backref" href="#fnref:echo-puzzle" title="Jump back to footnote 10 in the text">↩</a><a class="footnote-backref" href="#fnref2:echo-puzzle" title="Jump back to footnote 10 in the text">↩</a></p>
+</li>
+<li id="fn:future-skd-msg">
+<p><a href="https://www.skland.com/article?id=1917285">邮件-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:future-skd-msg" title="Jump back to footnote 11 in the text">↩</a><a class="footnote-backref" href="#fnref2:future-skd-msg" title="Jump back to footnote 11 in the text">↩</a></p>
+</li>
+<li id="fn:lu">
+<p>最早出现是在<a href="https://www.bilibili.com/opus/1035234985480552470">集成回顾「潮起潮又起」</a> 中，藏品“养育者基因种”中提到：<code>陆对这一模型很有信心</code><br>
+  后来在15-8行动前提到：<code>[name="预言家"]（未知语言）对了，陆发来了讯息，深蓝之树也难得有了突破。很快她又可以来看我们了。</code>&nbsp;<a class="footnote-backref" href="#fnref:lu" title="Jump back to footnote 12 in the text">↩</a></p>
+</li>
+<li id="fn:team-future-report#2">
+<p><a href="https://www.skland.com/article?id=1943793">PV4第二阶段解谜中期报告#1-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:team-future-report#2" title="Jump back to footnote 13 in the text">↩</a><a class="footnote-backref" href="#fnref2:team-future-report#2" title="Jump back to footnote 13 in the text">↩</a><a class="footnote-backref" href="#fnref3:team-future-report#2" title="Jump back to footnote 13 in the text">↩</a><a class="footnote-backref" href="#fnref4:team-future-report#2" title="Jump back to footnote 13 in the text">↩</a></p>
+</li>
+<li id="fn:mark">
+<p>NGA解谜楼 <a href="https://ngabbs.com/read.php?tid=40003975&amp;page=250#4983">#4983</a>   <a href="https://ngabbs.com/read.php?tid=40003975&amp;page=257#5126">#5126</a>&nbsp;<a class="footnote-backref" href="#fnref:mark" title="Jump back to footnote 14 in the text">↩</a><a class="footnote-backref" href="#fnref2:mark" title="Jump back to footnote 14 in the text">↩</a></p>
+</li>
+<li id="fn:uss-49">
+<p><a href="https://www.expresscorp.com/wp-content/uploads/2023/02/USS-49.pdf">USS-49</a>&nbsp;<a class="footnote-backref" href="#fnref:uss-49" title="Jump back to footnote 15 in the text">↩</a></p>
+</li>
+<li id="fn:barcode-book">
+<p>条形码技术应用-李金哲，朱俊英编著-辽宁科学技术出版社，1991. （<a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs/blob/master/README.md#资源网盘">资源网盘</a>里有PDF）&nbsp;<a class="footnote-backref" href="#fnref:barcode-book" title="Jump back to footnote 16 in the text">↩</a></p>
+</li>
+<li id="fn:Barcode">
+<p><a href="https://en.wikipedia.org/wiki/Barcode">Barcode-wikipedia</a>&nbsp;<a class="footnote-backref" href="#fnref:Barcode" title="Jump back to footnote 17 in the text">↩</a></p>
+</li>
+<li id="fn:vfts352_news">
+<p><a href="https://www.eso.org/public/news/eso1540/">DISCOVERY OF THE MASSIVE OVERCONTACT BINARY VFTS 352-ESO</a>&nbsp;<a class="footnote-backref" href="#fnref:vfts352_news" title="Jump back to footnote 18 in the text">↩</a></p>
+</li>
+<li id="fn:vfts352_paper">
+<p><a href="https://iopscience.iop.org/article/10.1088/0004-637X/812/2/102">DOI 10.1088/0004-637X/812/2/102</a>&nbsp;<a class="footnote-backref" href="#fnref:vfts352_paper" title="Jump back to footnote 19 in the text">↩</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.footnote.tooltips", "navigation.footer", "content.code.copy", "navigation.top"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../../js/open_in_new_tab.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
