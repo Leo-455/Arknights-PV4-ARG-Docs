@@ -1,0 +1,1506 @@
+<!DOCTYPE html><html lang="zh" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Arknights PV4 解谜解析文档">
+      
+      
+      
+      
+        <link rel="prev" href="../stage2/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>第三阶段 - Arknights PV4 解谜解析文档</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="Arknights PV4 解谜解析文档" class="md-header__button md-logo" aria-label="Arknights PV4 解谜解析文档" data-md-component="logo">
+      
+  <img src="../../logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Arknights PV4 解谜解析文档
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              第三阶段
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到明亮模式" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到明亮模式" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到黑暗模式" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到黑暗模式" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="切换到系统偏好" type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="切换到系统偏好" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Arknights PV4 解谜解析文档" class="md-nav__button md-logo" aria-label="Arknights PV4 解谜解析文档" data-md-component="logo">
+      
+  <img src="../../logo.png" alt="logo">
+
+    </a>
+    Arknights PV4 解谜解析文档
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    README
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第一阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stage2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第三阶段
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第三阶段
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#bymyside" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        bymyside
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        网页测试
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="网页测试">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#日服" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        日服
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        国际服
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        韩服
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        分支剧情
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="分支剧情">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#结果为白的剧情" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结果为白（分支01）的剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#结果为蓝的剧情" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结果为蓝（分支02）的剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其它服务器分支剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结尾
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        推荐阅读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#时间线" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        时间线
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其它
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="其它">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一阶段中的恒星
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lynchpin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lynchpin 网页的循环
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#bymyside" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        bymyside
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        网页测试
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="网页测试">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#日服" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        日服
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        国际服
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        韩服
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        分支剧情
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="分支剧情">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#结果为白的剧情" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结果为白（分支01）的剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#结果为蓝的剧情" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结果为蓝（分支02）的剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其它服务器分支剧情
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        结尾
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        推荐阅读
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#时间线" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        时间线
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        其它
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="其它">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一阶段中的恒星
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lynchpin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lynchpin 网页的循环
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">第三阶段<a class="headerlink" href="#_1" title="Permanent link">¶</a></h1>
+<h2 id="bymyside">bymyside<a class="headerlink" href="#bymyside" title="Permanent link">¶</a></h2>
+<p>2025年2月14日，游戏<a href="https://www.bilibili.com/opus/1033650228486471687">热更新</a>之后，主线任务完成后的图片被替换了。</p>
+<blockquote>
+<p>图片路径 <code>Android\spritepack\ui_main_mission_bg_0</code><br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear_2025.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear_2025.png"></a></p>
+</blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>解包出的图片与游戏中的图片比例不同</p>
+</div>
+<p>如果你还有印象，之前的图片是回声测试解谜[^echo-puzzle]中用过的一条线索：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear.png"></a></p>
+<p>显然，这张新图片中也隐藏着一些信息。</p>
+<p>仔细观察这张图片，图中似乎是PV4中的一段。而Thank you for your support这段文字下面隐约能看到一些符号，处理后可以看出，是我们前面提到过的盲文。
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE.png"></a></p>
+<p>中间的第三四个符号难以看清，但可根据前后文猜测：
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE%2B%E6%89%93%E6%A0%BC.png" data-desc-position="bottom"><img alt="" src="../../img/all_clear_2025_%E6%8F%90%E4%BA%AE%2B%E6%89%93%E6%A0%BC.png"></a></p>
+<!--与一阶段中的”standbyherside”相呼应。这样的处理在PV3也同样出现过-->
+
+<div class="highlight"><pre><span></span><code>⠃⠽⠍⠽⠎⠊⠙⠑
+bymyside
+</code></pre></div>
+<p>继续观察这张图片，图片的左右两边还分布着被切成了两半的 Code49 的条码。首先将其拼接并读取出数据：</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Code49 具体的解码过程在<a href="../stage2/#code49">上文</a>中已经详细描述过，这里不再赘述。</p>
+</div>
+<blockquote>
+<p>拼接
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/stage3_c49.png" data-desc-position="bottom"><img alt="" src="../../img/stage3_c49.png"></a></p>
+<p>拼接+打格
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/stage3_c49_%E6%89%93%E6%A0%BC.png" data-desc-position="bottom"><img alt="" src="../../img/stage3_c49_%E6%89%93%E6%A0%BC.png"></a></p>
+</blockquote>
+<div class="arithmatex">\[
+\begin{bmatrix}
+    &amp; &amp; W_{1} &amp; W_{2} &amp; W_{3} &amp; W_{4} &amp; &amp; \\
+    R_{1}  &amp;  11 &amp; 13412122 &amp; 31212214 &amp; 12111433 &amp; 42112321 &amp; 4 \\
+    R_{2}  &amp;  11 &amp; 21225211 &amp; 12312331 &amp; 12152122 &amp; 31131421 &amp; 4 \\
+    R_{3}  &amp;  11 &amp; 11241142 &amp; 11151232 &amp; 11311315 &amp; 41131141 &amp; 4
+\end{bmatrix}
+\]</div>
+<p>手动或使用程序解码后可得到相同的答案 <code>bymyside</code></p>
+<p>同样，将这段文字加到官网后面即可得到<a href="https://ak.hypergryph.com/bymyside">第三个网站</a>，里面有一个与一阶段类似的登录入口，但没有其他信息。<br>
+经过尝试，用户名为<code>VFTS352</code>，密码为<code>48399110</code></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用户名大小写不敏感</p>
+</div>
+<blockquote>
+<p>用户名在刚解出<a href="../stage2/#手动解码">过接双星</a>的时候大家就注意到它了，因为这颗星还是挺有名的，如果搜过接双星或者overcontact binary基本上前几个结果就是它。<br>
+密码在还不知道lynchpin页面的百分数是循环的时候，很多人就猜到信息会不会是这些数字的差，因此百分数循环完一次的时候这串数字也就解出来了。<br>
+所以实际上这两串文本都是早早就有了，只是当时大家并不知道这就是网站的用户名和密码。因此很快就被试出来了。</p>
+</blockquote>
+<p>VFTS352是一颗巨大的过接双星，于2015年被发现，在当时，它是被发现的最大最热的过接双星。<br>
+双星指的是互绕公共质量中心作周期性轨道运动的两个恒星级天体系统（广义上的双星还包括视双星）即两颗恒星互相围绕着对方运动。而在过接双星中，这两颗恒星的距离很近，以至于它们的大气连接在了一起，形成一个让人印象深刻的形如漏斗的形状：<sup id="fnref:vfts352_paper"><a class="footnote-ref" href="#fn:vfts352_paper">2</a></sup> <sup id="fnref:vfts352_news"><a class="footnote-ref" href="#fn:vfts352_news">1</a></sup>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/eso1540a.jpg" data-desc-position="bottom"><img alt="" src="../../img/eso1540a.jpg"></a></p>
+<p>而密码则是 lynchpin 网站不断循环的百分数的增量。</p>
+<p>登录成功后会跳转回lynchpin网站，这时我们可以发现网站的页面变了。在背景上有两个圆环在运动，似乎是双星系统的一种表示。除此之外，在四周还有四个闪烁的圆，在上面使用的图片中同样可以看到。而最特别的一点则是这个网站需要登录你的游戏账号。登陆后是一个心理测试。</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>跳转后会附带一个名为<code>puzzle</code>的 Cookie 。清除 Cookie 后即可回到原来的 lynchpin 页面。</p>
+</div>
+<h2 id="_2">网页测试<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
+<p>网页测试的全部内容如下：</p>
+<blockquote>
+<p>原始内容可以通过抓包得到。<br>
+<code>https://ak.hypergryph.com/lynchpin/api/detail</code>
+存档在<a href="https://github.com/Leo-455/Arknights-PV4-ARG-Docs/blob/master/docs/lynchpin_test_api_zh.json">这里</a></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options T</th>
+<th>选项 options F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1</td>
+<td>最近发生的许多事情都令你感到疑惑，并且难以接受。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>你认为自己被他人赋予了难以看到希望的使命。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>你怀疑自己很长一段时间以来的判断和选择出现了错误，并且认为自己是时候放弃一些事情了。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>感谢您的配合，\n接下来，我将询问你对一些具体观念的看法，以此来检验你的判断与逻辑能力。\n准备好了吗？</td>
+<td>我会坦诚相告。</td>
+</tr>
+</tbody>
+</table>
+<p><font color="#f44739"></font></p><font color="#f44739">
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options T</th>
+<th>选项 options F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q4</td>
+<td>个体生命的价值会因其认知与行为能力而有所区别。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td>存续是文明的第一目的。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>在上一条问题的前提下，文明的价值同样可以被衡量比较。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q7</td>
+<td>文明的目的间接构成了其中每一个个体生命的行为准则。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q8</td>
+<td>在上一条问题的前提下，文明的准则，是个体生命对抗注定的毁灭与虚无的唯一答案。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q9</td>
+<td>生物生命不是唯一的生命形态。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q10</td>
+<td>没有实现概率的希望是一种谎言。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+</tbody>
+</table>
+</font><p><font color="#f44739"></font></p>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options 0</th>
+<th>1</th>
+<th>0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G2 Q10T</td>
+<td>那你现在又在坚持什么呢？</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>G2 Q10F</td>
+<td>这就是你现在坚持这些荒唐举动的理由吗？</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>G3 0</td>
+<td>你开始产生戒备了？</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>G3 1</td>
+<td>请不要怀有无必要的戒备，我更希望你将这当作一场正常的谈心。\n现在，请仔细回想自己过往的一切，然后回答对以下问题的看法。\n请敞开心扉，好吗？</td>
+<td>同意</td>
+<td>不同意</td>
+<td>好的</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options T</th>
+<th>选项 options F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q11</td>
+<td>有理由的背叛应当被原谅。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q12</td>
+<td>并非出于自私的隐瞒不该被当作一种欺骗。</td>
+<td>同意</td>
+<td>不同意</td>
+</tr>
+<tr>
+<td>Q13</td>
+<td>你会理解我的。</td>
+<td>同意</td>
+<td>我会有自己的选择 <em>（隐藏一段时间后出现）</em></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>序号 key</th>
+<th>标题 content</th>
+<th>选项 options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G4</td>
+<td>测试结束，感谢你的配合。\n请相信，你所做的一切选择都是有意义的。</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p>通过<code>"due": "q10",</code>可猜到 G2 显示的结果取决于 Q10 的 T/F 。经过试验可验证猜测正确：
+</p><div class="highlight"><pre><span></span><code><span class="nt">"g2"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"due"</span><span class="p">:</span><span class="w"> </span><span class="s2">"q10"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"contents"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">          </span><span class="nt">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"那你现在又在坚持什么呢？"</span><span class="p">,</span>
+<span class="w">          </span><span class="nt">"f"</span><span class="p">:</span><span class="w"> </span><span class="s2">"这就是你现在坚持这些荒唐举动的理由吗？"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">[]</span>
+<span class="w">      </span><span class="p">},</span>
+</code></pre></div><p></p>
+<p>从响应中的<code>"affect": true,</code>字段可猜到，结果页面的七个 T/F 为 Q4-Q10 的答题结果。经过试验可验证猜测正确：
+</p><div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"q4"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"个体生命的价值会因其认知与行为能力而有所区别。 "</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"affect"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"同意"</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"不同意"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">},</span>
+</code></pre></div><p></p>
+<p>如果你的T多，界面背景为白色，F多则为蓝色。下方的黑白条同样代表着T与F的比例。</p>
+<blockquote>
+<p>网页最早有bug导致T多显示为蓝色，如果你有这种情况，现在刷新一下就能显示正确的颜色。</p>
+</blockquote>
+<p>从这个 API 可查询到答题结果：
+</p><div class="highlight"><pre><span></span><code><span class="c1">// https://ak.hypergryph.com/lynchpin/api/status</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="nt">"code"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"data"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"selection"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"q1"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q2"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q3"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q4"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q5"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q6"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q7"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q8"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q9"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q10"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q11"</span><span class="p">:</span><span class="w"> </span><span class="s2">"f"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q12"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"q13"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"myResult"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"value"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"rank"</span><span class="p">:</span><span class="w"> </span><span class="mi">35924</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">"msg"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+<span class="p">}</span>
+</code></pre></div>
+其中结果为白的 value 为 true ，蓝的为 false 。<p></p>
+<p><code>"rank": 35924</code>为页面下面的序号，基本可以确认为答题顺序。</p>
+<p>页面中间的单词<code>synchronized</code>意为“已同步”。</p>
+<h3 id="日服">日服<a class="headerlink" href="#日服" title="Permanent link">¶</a></h3>
+<p>2025年8月7日，日服X（推特）官号发布了一条<a href="https://x.com/ArknightsStaff/status/1953361577669013973?s=20">推文</a>：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E6%97%A5%E6%9C%8D%E6%8E%A8%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E6%97%A5%E6%9C%8D%E6%8E%A8%E6%96%87.png"></a></p>
+<p>同时附带了一张图片：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/Gxu8ADmawAA9S73.jpg" data-desc-position="bottom"><img alt="" src="../../img/Gxu8ADmawAA9S73.jpg"></a></p>
+<p>图片下部的莫尔斯电码为：
+</p><div class="highlight"><pre><span></span><code>.-/.-./-.-/-./../--./..../-/.../.-.-.-/.---/.--./-..-./
+.-../-.--/-./-.-./..../.--./../-.
+</code></pre></div><p></p>
+<p>解码后的内容为：<code>ARKNIGHTS.JP/LYNCHPIN</code><br>
+指向日服的问卷网站 https://arknights.global/lynchpin</p>
+<p>题目内容<a href="https://www.bilibili.com/video/BV1EuKKeXE9Z?p=2">见此</a></p>
+<h3 id="_3">国际服<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<p>2025年8月8日 (UTC +8)，国际服的X（推特）官号发布了一条类似的的<a href="https://x.com/ArknightsEN/status/1953667488258142458?s=20">推文</a>：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E5%9B%BD%E9%99%85%E6%9C%8D%E6%8E%A8%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E5%9B%BD%E9%99%85%E6%9C%8D%E6%8E%A8%E6%96%87.png"></a></p>
+<p>附带的图片基本相同：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/GxzGKtnbsAAwRyX.png" data-desc-position="bottom"><img alt="" src="../../img/GxzGKtnbsAAwRyX.png"></a></p>
+<p>图片下部的莫尔斯电码为：
+</p><div class="highlight"><pre><span></span><code>.-/.-./-.-/-./../--./..../-/.../.-.-.-/--./.-../---/-.../.-/.-..
+-..-./.-../-.--/-./-.-./..../.--./../-.
+</code></pre></div><p></p>
+<p>解码后内容为：<code>ARKNIGHTS.GLOBAL/LYNCHPIN</code><br>
+指向国际服的问卷网站 https://arknights.global/lynchpin</p>
+<p>题目内容<a href="https://www.bilibili.com/video/BV1EuKKeXE9Z?p=3">见此</a></p>
+<h3 id="_4">韩服<a class="headerlink" href="#_4" title="Permanent link">¶</a></h3>
+<p>韩服的<a href="https://x.com/ArknightsKorea/status/1953367403024531609?s=20">推文</a>也与2025年8月7日发布：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E9%9F%A9%E6%9C%8D%E6%8E%A8%E6%96%87.png" data-desc-position="bottom"><img alt="" src="../../img/%E9%9F%A9%E6%9C%8D%E6%8E%A8%E6%96%87.png"></a></p>
+<p>附带的图片也基本相同：</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/GxuoQStawAAq2k4.jpg" data-desc-position="bottom"><img alt="" src="../../img/GxuoQStawAAq2k4.jpg"></a></p>
+<p>图片下部的莫尔斯电码为：
+</p><div class="highlight"><pre><span></span><code>.-/.-./-.-/-./../--./..../-/.../.-.-.-/-.-/.-./
+-..-./.-../-.--/-./-.-./..../.--./../-.
+</code></pre></div><p></p>
+<p>解码后内容为：<code>ARKNIGHTS.KR/LYNCHPIN</code></p>
+<p>甚至官方直接下场发了答案<br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../img/%E7%A6%81%E6%AD%A2%E8%87%AA%E5%AF%BC%E8%87%AA%E6%BC%94.png" data-desc-position="bottom"><img alt="" src="../../img/%E7%A6%81%E6%AD%A2%E8%87%AA%E5%AF%BC%E8%87%AA%E6%BC%94.png"></a></p>
+<h2 id="_5">分支剧情<a class="headerlink" href="#_5" title="Permanent link">¶</a></h2>
+<details class="info">
+<summary>该剧情分支的选择逻辑</summary>
+<p>在<a href="https://prts.wiki/w/15-17_“她”/END/SP1">这里</a>可以找到部分源码：</p>
+<div class="highlight"><pre><span></span><code>#FUNCTION story_lynchpin:
+  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+  IF date_flag == TRUE:
+    SUSPEND
+  INIT test_result = #_Lynchpin_Get_Test_Result()
+  IF test_result == VOID:
+    SUSPEND
+
+
+  IF test_result == "ACCEPT":
+    INIT lynchpin_accept
+    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+    #Set_Current_Story(lynchpin_accept)
+  ELSE IF test_result == "REJECT":
+    INIT lynchpin_reject
+    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+    #Set_Current_Story(lynchpin_reject)
+EXPORT_CHUNK story_lynchpin TO _story -&gt; story_content 
+</code></pre></div>
+<p>其中
+</p><div class="highlight"><pre><span></span><code>  INIT date_flag = #If_Greater_Than(#Get_Current_Date(), "2025-4-21 4:00")
+  IF date_flag == TRUE:
+    SUSPEND
+</code></pre></div>
+似乎表明这一分支剧情仅在<code>2025-4-21 4:00</code>前展示，但不知为何，此时我们打开明日方舟仍能看到分支剧情。<p></p>
+<p>在下面这段中：
+</p><div class="highlight"><pre><span></span><code>  IF test_result == "ACCEPT":
+    INIT lynchpin_accept
+    lynchpin_accept = CHUNK_IMPORT("I_BELIEVE.PRIESTESS")
+    #Set_Current_Story(lynchpin_accept)
+  ELSE IF test_result == "REJECT":
+    INIT lynchpin_reject
+    lynchpin_reject = CHUNK_IMPORT("I_REFUSE.PRIESTESS")
+    #Set_Current_Story(lynchpin_reject)
+</code></pre></div>
+结果为<a href="#结果为白的剧情">白</a>的是<code>lynchpin_accept</code>和<code>I_BELIEVE.PRIESTESS</code><p></p>
+<p>结果为<a href="#结果为蓝的剧情">蓝</a>的是<code>lynchpin_reject</code>和<code>I_REFUSE.PRIESTESS</code></p>
+<p>这样看来白/蓝的结果代表的是玩家是否相信普瑞赛斯（当然，也有可能只是程序员随便起的名字）。</p>
+</details>
+<p>下面我们就分别看看这三种剧情：</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>仅包括差分部分的部分文字内容。</p>
+</div>
+<p>首先是没有做过测试的剧情，将会直接进入到甲板上与普瑞塞斯交战。（原始文件可以在<a href="https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end.txt">这里</a>找到）</p>
+<h4 id="结果为白的剧情">结果为白（分支01）的剧情<a class="headerlink" href="#结果为白的剧情" title="Permanent link">¶</a></h4>
+<blockquote>
+<p>原始文件可以在<a href="https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">这里</a>找到
+</p><div class="highlight"><pre><span></span><code>[name="普瑞赛斯"]你看上去有些低落，{@nickname}。
+[name="普瑞赛斯"]是什么原因呢？愿意与我分享吗？
+[name="预言家"]QHU9112，又一个褪色的星系。
+[name="预言家"]这是新一轮的涨潮，波及我们周围的仅仅是第一波前浪，祂的到来比我们预算的还要快一些。
+[name="预言家"]我们的时间不多了......
+[name="普瑞赛斯"]不过我们已经做好准备了，对吗？
+[name="普瑞赛斯"]我们已经种下了希望的种子，接下来，只需要静待它长出答案即可。
+[name="普瑞赛斯"]不要担心，就当作是一次寻常的休眠吧。除了时间要稍微漫长一点，和以往的时间旅行并无本质不同。
+[name="普瑞赛斯"]何况这一次，我会在你身边的。
+[name="普瑞赛斯"]我希望在跨越了寂静的永夜后，再次睁开眼时，还能第一时间看到你。
+[name="预言家"]可我们的辩论依然没有得出一个答案......
+[name="预言家"]源石是我们最后的希望，我们几乎别无他法。我们必须要明确谨慎地选择道路。
+[name="普瑞赛斯"]......
+普瑞赛斯轻轻拉起了身边人的手。
+她没有说出口的思绪，在这间思维共振室中化为有形的画面，那是一个个象征着欣喜与希望的图形。
+她的目光诚挚，没有丝毫阴霾。
+[name="普瑞赛斯"]{@nickname}，我从来没有忘记我们的辩题。我们之间也不应存在任何保留。
+[name="普瑞赛斯"]看，当我们谈及属于我们的未来时，这就是我心中所想。我们应该是怀着同样的期待的。
+[name="普瑞赛斯"]嵌于我们思维中的同样的灰质销钉，也是将我们连接在一起的纽带。
+[name="普瑞赛斯"]你我的思维因此得以紧密相连，直到我们的意识随整个宇宙共同寂灭。
+[name="普瑞赛斯"]我们的思想交互碰撞，争论不休，却正因如此，我们才最能理解彼此的本性。
+[name="普瑞赛斯"]我很确信，对未来怀有期冀是我们的秉性，我们是彼此在这片虚无的星海中的锚点。
+[name="预言家"]哪怕我们对于源石的分歧终究无法统一？我们所选择的道路终究无法共存......
+[name="预言家"]普瑞赛斯，我不确定......
+[name="普瑞赛斯"]既然如此，我们就继续等待吧。
+[name="普瑞赛斯"]你现在还不愿意进入休眠，没有关系，我们还有一些时间。
+[name="普瑞赛斯"]我们可以一起阅览DWDB中保存的典籍，宇宙间也还有不少可供我们解读的死去的行星留下的诗句。
+[multiline(name="普瑞赛斯")]在你自己下定决心之前，我都不会强求你——
+[multiline(name="普瑞赛斯",end=true)]我永远不会将自己的意志强加于你。
+[name="普瑞赛斯"]{@nickname}，我会等待，等到你自己做出与我站在一起的选择。
+[name="预言家"]普瑞赛斯......
+[name="普瑞赛斯"]放轻松一点，{@nickname}，最近的观测工作让你过于疲惫了。
+[name="普瑞赛斯"]闭上眼休息一会吧，我来帮你播放一段遥远的恒星用引力弹奏的和弦，你会有一个好梦的。
+[Sticker(id="st1", multi = true, text="&lt;color=#000000&gt;晚安，{@nickname}。&lt;/color&gt;", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="&lt;color=#000000&gt;直到时间的尽头，我们跨过了归于静寂的宇宙。&lt;/color&gt;", x=250,y=300, alignment="center", duration=1, size=24, delay=0.04, width=800)]
+[Sticker(id="st2", multi = true, text="&lt;color=#000000&gt;\n\n我会在那个世界等你。&lt;/color&gt;", block = true)]
+</code></pre></div><p></p>
+</blockquote>
+<h4 id="结果为蓝的剧情">结果为蓝（分支02）的剧情<a class="headerlink" href="#结果为蓝的剧情" title="Permanent link">¶</a></h4>
+<blockquote>
+<p>原始文件可以在<a href="https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">这里</a>找到
+</p><div class="highlight"><pre><span></span><code>[name="预言家"]我们已经走出去很远了，恐怕再继续探索，也没有太大的意义了。
+[name="预言家"]离我进入休眠已经过去了一万个自然日，泰拉的变化依然有限。
+[name="预言家"]来自塔卫二的生命的火种还没有壮大。我往日的同伴，他们埋下的那几颗希望的种子，也迟迟没有发芽的迹象。
+[name="AMa-10"]（表示沮丧的动作） 
+[name="预言家"]失望吗？不......对这个结果，我也早有预期就是了。
+[name="预言家"]我错估了一切发展的进度，这是一个错误的时间，我所能做的事也十分有限。
+[name="预言家"]时间......我需要更多的时间。
+[name="预言家"]我不能继续浪费这具身体的寿命了，我必须要回那座石棺继续沉睡，等待更成熟的时机。
+[name="预言家"]......我不得不承认，我违背了诺言，这的确是一种背叛。
+[name="预言家"]只是因为我依然热爱着生命，我没有办法做出希望以外的选择。
+[name="预言家"]但是恐怕，她已经预料到了我提前苏醒的举动。
+[name="预言家"]我在我休眠的石棺中，发现了修改灰质销钉的程序。
+[name="AMa-10"]（表示疑问的动作）
+[name="预言家"]那是诞生在失落时代的技术，用以坚定我们的思维还有信念，若非如此，许多人的意志恐怕不足以支撑过那段没有尽头的绝望。
+[name="预言家"]我和她共同度过了那段时间......
+[name="预言家"]毫无疑问，她是最了解我的人，也是最理解我的人。也正因如此，与她的分歧，是我最深的遗憾。
+[name="预言家"]她预料到了我的举动，隐藏在石棺中的程序随着我的苏醒而启动。它会修改我的认知，还有“辩论”的目的......
+[name="预言家"]而我必须回到那座唯一的石棺来延续我的生命，尽管那意味着......
+[name="预言家"]......我的时间不多了。
+[name="预言家"]AMa-10......
+[name="预言家"]不，我不应该再这样称呼你了。
+[name="预言家"]这是一个代号，一种机械造物的代号。我应该给你起一个真正的名字。
+[name="预言家"]方解石......光线在晶体中折射出两种不同的偏振光，那是很美丽的现象，和你很像。
+[name="预言家"]Calcite......Kal'tsit......就叫你凯尔希吧。你喜欢这个名字吗？
+[name="AMa-10"]（表示喜悦的动作） 
+[name="预言家"]还有一些我来不及做到的事，我希望，能由你代我去完成。
+[name="预言家"]......
+[name="预言家"]凯尔希，我希望你能去保护这片大地上的生命。
+[name="预言家"]新生的文明总是脆弱，艰难的环境却绝不会因此多半分仁慈。
+[name="预言家"]插手文明的发展是一种傲慢，但我们的机会已经不多了，我也不知道这是否是我们仅有的机会。
+[name="预言家"]文明循环往复，总是不可避免地重复歧路。他们会陷入暴力的争斗，无法自证的思维陷阱，自我怀疑的绝路......
+[name="预言家"]这些事情都没有办法避免，但只是一点微小的偏差就足以让一个文明万劫不复。文明存在本身就是一种奇迹......
+[name="预言家"]所以凯尔希，我希望你可以去指引他们。
+[name="预言家"]双生循环的结构可以让你拥有近乎无限的生命，你可以陪伴拙稚的文明发展，你可以运用你的知识，去引导他们走上可以前行的道路。
+[name="预言家"]这是一项艰难的使命，但是你或许可以做到，你应该——
+一阵沉默。
+富于激情的演说戛然而止，预言家沉默地看了看眼前纤细精巧的机械生命，又看了看远处半隐藏在风沙中的群山。
+[name="预言家"]......
+[name="预言家"]不......
+[name="预言家"]......忘了我刚才说的吧，凯尔希，忘了它们。
+[name="预言家"]走吧。凯尔希。先去周围看看，再去远一些的山那头看看。去寻找生命的痕迹，去寻找存在的形式。
+[name="预言家"]......我得回去了。等到你需要的时候，就唤醒我吧。
+[name="预言家"]凯尔希，我希望你去做的事，或者说，我赋予你的使命，只有一个。
+[name="预言家"]去找到你自己吧。
+[name="预言家"]去寻找生命的痕迹，去寻找希望与未来。
+[name="预言家"]凯尔希......自己去得出答案吧。
+[Subtitle(text="......凯尔希。", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="你已经寻找到自己生命的意义了吗？", x=300, y=350, alignment="center", size=24, delay=0.04, width=700)]
+</code></pre></div><p></p>
+</blockquote>
+<h3 id="_6">其它服务器分支剧情<a class="headerlink" href="#_6" title="Permanent link">¶</a></h3>
+<blockquote>
+<p>原始文本链接：</p>
+</blockquote>
+<ul>
+<li>国际服：<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end.txt">原始</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">蓝色</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/en_US/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">白色</a>  </li>
+<li>日服：<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end.txt">原始</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">蓝色</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ja_JP/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">白色</a>  </li>
+<li>韩服：<a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end.txt">原始</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end_variation01.txt">蓝色</a> / <a href="https://github.com/Kengxxiao/ArknightsGameData_YoStar/blob/main/ko_KR/gamedata/story/obt/main/level_main_15-15_end_variation02.txt">白色</a>  </li>
+</ul>
+<h2 id="_7">结尾<a class="headerlink" href="#_7" title="Permanent link">¶</a></h2>
+<p>到这里，PV4解谜的大部分内容都有了答案，这场耗时将近一年的解谜活动落下了帷幕。这次解谜算是迄今为止明日方舟规模最大的一次解谜活动，乐趣与难度并存，可以说是十分成功的。这也是第一次解谜的内容对游戏中出现的剧情产生影响。除此之外，解谜中仍然存在一些无法解释的内容，比如<a href="../stage2/#lynchpin-网站">上文</a>提到过lynchpin网页背景噪声中疑似隐藏的信息等等。至于PV4本身也有很多很有意思的内容，比如开头电视机上的文字等等。</p>
+<h2 id="_8">推荐阅读<a class="headerlink" href="#_8" title="Permanent link">¶</a></h2>
+<blockquote>
+<p>推荐不分先后顺序</p>
+</blockquote>
+<ul>
+<li><a href="https://ngabbs.com/read.php?tid=40003975">NGA 解谜主贴</a> 基本完整记录了解谜的全过程，不过由于楼层数太高，全看完恐怕有些困难。可以根据<a href="#时间线">时间</a>进行检索。  </li>
+<li><a href="https://prts.wiki/w/ORACLE_DATABASE/index">PRTS wiki</a> PRTS 上关于这次与之前解谜的介绍。</li>
+<li><a href="https://www.skland.com/article?id=1826960">明日方舟五周年PV-4谜题梳理</a> / <a href="https://www.skland.com/article?id=1943793">PV4第二阶段解谜中期报告#1</a> FUTURE 攻坚组的解谜报告。</li>
+<li><a href="https://docs.qq.com/doc/DQ0tuTU53VExGemNp">明日方舟NGA社区解密群 经验总结</a> 有关于 ITA2、Code49和一些常见编解码与加密技术的介绍。</li>
+<li><a href="https://ngabbs.com/read.php?tid=25809449">[ITA2氵] 教你肉眼阅读国际电报码——大解码表计划 (ITA2篇)</a> 关于 ITA2 的介绍。</li>
+<li><a href="https://ngabbs.com/read.php?tid=25594553">[盲文氵] 教你看懂盲文——大解码表计划 (布莱叶盲文篇)</a> 关于盲文的介绍。</li>
+<li><a href="https://ngabbs.com/read.php?tid=25356636">[条形码氵] 教你肉眼扫描条形码——大解码表计划 (Code39篇)</a> 关于 Code39 条码的介绍，尽管这次解谜中没出现，但在之前的一些彩蛋中出现过。</li>
+<li><a href="https://docs.qq.com/sheet/DZmFvZkpPUGtVR1Fl">PV4解密假说收集</a> / <a href="https://docs.qq.com/sheet/DUkVRbllrTmxqSkdw">PV4解密包裹图片+录音汇总.</a> 社区共享文档</li>
+</ul>
+<h2 id="时间线">时间线<a class="headerlink" href="#时间线" title="Permanent link">¶</a></h2>
+<p>本章会简要介绍上文 PV4 解谜中主要节点的<strong>大致</strong>时间点</p>
+<ul>
+<li><code>2024-04-27 21:20</code> PV4 视频发布</li>
+<li><code>2024-04-27 晚上</code> 明显线索被发现</li>
+<li><code>2024-04-28 12:22</code> 解谜网站被发现（NGA 主贴发布）</li>
+<li><code>2024-04-28 13:40</code> NGA 解出用户名，进入网站</li>
+<li><code>2024-04-28 14:38</code> 网站更新</li>
+<li><code>2024-04-28 17:00</code> FUTURE 攻坚组发布《明日方舟五周年PV-4谜题梳理》<sup id="fnref:team-future-report#1"><a class="footnote-ref" href="#fn:team-future-report#1">5</a></sup></li>
+<li><code>2024-05-10</code> 收到快递确认短信</li>
+<li><code>2024-05-16 09:00</code> 开始收到包裹</li>
+<li><code>2024-05-16 23:00</code> 解出 <code>overcontact binary</code></li>
+<li><code>2024-05-17 10:00</code> 卡片基本到齐</li>
+<li><code>2024-05-18</code> 进入<code>standbyherside</code>网站的第二种方式被发现<sup id="fnref:standbyherside-way2"><a class="footnote-ref" href="#fn:standbyherside-way2">4</a></sup></li>
+<li><code>2024-05-19</code> FUTURE 攻坚组发布《PV4第二阶段解谜中期报告#1》<sup id="fnref:team-future-report#2"><a class="footnote-ref" href="#fn:team-future-report#2">3</a></sup></li>
+<li><code>2025-02-14 16:10</code> 主线任务完成图片被替换</li>
+<li><code>2025-02-14 17:00</code> 解出问卷网站</li>
+<li><code>2025-02-14 17:45</code> 进入问卷网站</li>
+<li><code>2025-08-07</code> 外服<a href="#日服">推文</a>发布</li>
+</ul>
+<h2 id="_9">其它<a class="headerlink" href="#_9" title="Permanent link">¶</a></h2>
+<p>这部分收录了一些附加信息和无法被证实的内容与猜想。</p>
+<h3 id="_10">一阶段中的恒星<a class="headerlink" href="#_10" title="Permanent link">¶</a></h3>
+<p>一阶段线索中的恒星全部是双星系统，在整场解密中“双星”这一意象出现了很多次。当然，这也有可能仅仅是巧合，毕竟双星系统是宇宙中最常见的恒星系统。</p>
+<h3 id="lynchpin">Lynchpin 网页的循环<a class="headerlink" href="#lynchpin" title="Permanent link">¶</a></h3>
+<p>现在我们知道了网页上显示的数字是循环的，随之而来的问题是，循环究竟是从哪里开始的？<br>
+我个人认为就是从 0% 开始的，因为</p>
+<ol>
+<li>在后面解三阶段的密码时，是从 0%开始算的。  </li>
+<li>三阶段网站更新后的第二天，循环被重置回了 0%  </li>
+</ol>
+<div class="footnote">
+<hr>
+<ol>
+<li id="fn:vfts352_news">
+<p><a href="https://www.eso.org/public/news/eso1540/">DISCOVERY OF THE MASSIVE OVERCONTACT BINARY VFTS 352-ESO</a>&nbsp;<a class="footnote-backref" href="#fnref:vfts352_news" title="Jump back to footnote 1 in the text">↩</a></p>
+</li>
+<li id="fn:vfts352_paper">
+<p><a href="https://iopscience.iop.org/article/10.1088/0004-637X/812/2/102">DOI 10.1088/0004-637X/812/2/102</a>&nbsp;<a class="footnote-backref" href="#fnref:vfts352_paper" title="Jump back to footnote 2 in the text">↩</a></p>
+</li>
+<li id="fn:team-future-report#2">
+<p><a href="https://www.skland.com/article?id=1943793">PV4第二阶段解谜中期报告#1-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:team-future-report#2" title="Jump back to footnote 3 in the text">↩</a></p>
+</li>
+<li id="fn:standbyherside-way2">
+<p><a href="https://www.skland.com/article?id=1944750">交叉验证已确认-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:standbyherside-way2" title="Jump back to footnote 4 in the text">↩</a></p>
+</li>
+<li id="fn:team-future-report#1">
+<p><a href="https://www.skland.com/article?id=1826960">明日方舟五周年PV-4谜题梳理-森空岛-FUTURE攻坚组</a>&nbsp;<a class="footnote-backref" href="#fnref:team-future-report#1" title="Jump back to footnote 5 in the text">↩</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚">
+        
+          
+          <a href="../stage2/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 第二阶段">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                第二阶段
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.footnote.tooltips", "navigation.footer", "content.code.copy", "navigation.top"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../../js/open_in_new_tab.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
